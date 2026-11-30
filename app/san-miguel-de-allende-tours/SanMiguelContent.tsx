@@ -175,30 +175,36 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           </div>
 
 
-         {/* Inicio de section dos */}
+        {/* Inicio de section dos */}
 <section style={{
-  padding: '6rem 2rem 6rem 2rem',
-  marginTop: '3rem',
+  padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 4vw, 2rem)',
+  marginTop: 'clamp(1.5rem, 3vw, 3rem)',
   background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
   color: '#fff',
   fontFamily: 'sans-serif',
-  position: 'relative'
+  position: 'relative',
+  boxSizing: 'border-box',
+  width: '100%',
+  overflowX: 'hidden'
 }}>
   <div style={{
     maxWidth: '1100px',
-    margin: '0 auto'
+    margin: '0 auto',
+    width: '100%',
+    boxSizing: 'border-box'
   }}>
     
     {/* Título H2 en color naranja cobrizo exacto */}
-    <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+    <div style={{ textAlign: 'center', marginBottom: 'clamp(2rem, 4vw, 3rem)' }}>
       <h2 style={{
         fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+        fontSize: 'clamp(1.65rem, 4vw, 3rem)',
         color: 'var(--orange, #d97736)',
         textTransform: 'uppercase',
         letterSpacing: '0.05em',
         margin: '0 0 1rem 0',
-        lineHeight: 1.2
+        lineHeight: 1.2,
+        overflowWrap: 'break-word'
       }}>
         {lang === 'es' 
           ? 'Explora San Miguel de Allende con Guey Tours' 
@@ -218,19 +224,21 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       background: 'rgba(255, 255, 255, 0.02)',
       borderLeft: '4px solid var(--orange, #d97736)',
       borderRadius: '0 16px 16px 0',
-      padding: '2.5rem 3rem',
-      marginBottom: '3.5rem',
+      padding: 'clamp(1.35rem, 3.5vw, 2.5rem) clamp(1.25rem, 4vw, 3rem)',
+      marginBottom: 'clamp(2rem, 4vw, 3.5rem)',
       boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      backdropFilter: 'blur(10px)'
+      backdropFilter: 'blur(10px)',
+      boxSizing: 'border-box',
+      width: '100%'
     }}>
       <p style={{
         fontFamily: 'sans-serif',
         fontStyle: 'normal',
         fontWeight: '400',
         color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: '0 0 1.5rem 0'
+        fontSize: 'clamp(15.5px, 2vw, 18px)',
+        lineHeight: 1.7,
+        margin: '0 0 1.25rem 0'
       }}>
         {lang === 'es'
           ? 'Un viaje a San Miguel de Allende puede ser mucho más que caminar por sus calles históricas. Guey Tours ofrece experiencias diseñadas para ayudar a viajeros internacionales a descubrir los paisajes y alrededores de San Miguel a través de la aventura y la exploración.'
@@ -241,8 +249,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         fontStyle: 'normal',
         fontWeight: '400',
         color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
+        fontSize: 'clamp(15.5px, 2vw, 18px)',
+        lineHeight: 1.7,
         margin: 0
       }}>
         {lang === 'es'
@@ -254,9 +262,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     {/* Cuadrícula de tarjetas con las 6 experiencias */}
     <div style={{
       display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
-      gap: '1.5rem',
-      marginBottom: '3.5rem'
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+      gap: 'clamp(1rem, 2.5vw, 1.5rem)',
+      marginBottom: 'clamp(2rem, 4vw, 3.5rem)',
+      width: '100%',
+      boxSizing: 'border-box'
     }}>
       {[
         {
@@ -288,12 +298,15 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.03) 100%)',
           border: '1px solid rgba(217, 119, 54, 0.25)',
           borderRadius: '14px',
-          padding: '2rem 1.8rem',
+          padding: 'clamp(1.25rem, 2.5vw, 2rem) clamp(1.15rem, 2.5vw, 1.8rem)',
           boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
           display: 'flex',
           alignItems: 'center',
-          gap: '1.2rem',
-          transition: 'transform 0.3s ease, border-color 0.3s ease'
+          gap: '1rem',
+          transition: 'transform 0.3s ease, border-color 0.3s ease',
+          boxSizing: 'border-box',
+          width: '100%',
+          minWidth: 0
         }}>
           <div style={{
             minWidth: '38px',
@@ -306,7 +319,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             justifyContent: 'center',
             fontWeight: 'bold',
             fontSize: '0.9rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
+            border: '1px solid rgba(217, 119, 54, 0.4)',
+            flexShrink: 0
           }}>
             0{index + 1}
           </div>
@@ -315,8 +329,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             fontStyle: 'normal',
             fontWeight: '400',
             color: 'rgba(255, 255, 255, 0.85)',
-            fontSize: '18px',
-            lineHeight: 1.4
+            fontSize: 'clamp(16px, 2vw, 18px)',
+            lineHeight: 1.4,
+            overflowWrap: 'break-word'
           }}>
             {lang === 'es' ? item.es : item.en}
           </span>
@@ -329,17 +344,19 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       background: 'rgba(217, 119, 54, 0.07)',
       border: '1px solid rgba(217, 119, 54, 0.4)',
       borderRadius: '16px',
-      padding: '2.5rem 3rem',
+      padding: 'clamp(1.5rem, 3.5vw, 2.5rem) clamp(1.25rem, 4vw, 3rem)',
       boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      textAlign: 'center'
+      textAlign: 'center',
+      boxSizing: 'border-box',
+      width: '100%'
     }}>
       <p style={{
         fontFamily: 'sans-serif',
         fontStyle: 'normal',
         fontWeight: '400',
         color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
+        fontSize: 'clamp(15.5px, 2vw, 18px)',
+        lineHeight: 1.7,
         margin: 0
       }}>
         <strong style={{ 
