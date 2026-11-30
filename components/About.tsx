@@ -53,7 +53,7 @@ export default function About() {
               boxShadow: '0 4px 15px rgba(0,0,0,0.3)',
             }}>
               <img
-                src="/images/google-reviews.png"
+                src="/images/google-reviews.webp"
                 alt="150+ 5-Star Google Reviews"
                 style={{ width: '140px', display: 'block' }}
               />
