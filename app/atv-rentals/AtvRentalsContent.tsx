@@ -137,28 +137,31 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             </a>
           </div>
 
-          {/* Segunda sección: Dos columnas (Texto H2 + Imagen) */}
+         {/* Segunda sección: Dos columnas (Texto H2 + Imagen) */}
           <div style={{
             display: 'flex',
             flexDirection: 'row',
             flexWrap: 'wrap',
             alignItems: 'center',
-            gap: '3rem',
-            marginTop: '5rem',
+            gap: 'clamp(1.5rem, 4vw, 3rem)',
+            marginTop: 'clamp(3rem, 6vw, 5rem)',
             background: 'rgba(255, 255, 255, 0.02)',
-            padding: '3rem',
+            padding: 'clamp(1.25rem, 4vw, 3rem)',
             borderRadius: '16px',
-            border: '1px solid rgba(255, 255, 255, 0.08)'
+            border: '1px solid rgba(255, 255, 255, 0.08)',
+            boxSizing: 'border-box',
+            width: '100%'
           }}>
             {/* Columna de Texto H2 */}
-            <div style={{ flex: '1', minWidth: '300px', display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
+            <div style={{ flex: '1 1 min(100%, 300px)', minWidth: 0, display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
               <h2 style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.8rem',
+                fontSize: 'clamp(1.35rem, 2.5vw, 1.8rem)',
                 color: 'var(--orange, #d97736)',
                 textTransform: 'uppercase',
                 letterSpacing: '0.05em',
-                margin: 0
+                margin: 0,
+                overflowWrap: 'break-word'
               }}>
                 {lang === 'es' ? 'Renta de ATV en San Miguel de Allende' : 'ATV Rental in San Miguel de Allende'}
               </h2>
@@ -171,9 +174,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
               <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem' }}>
                 {lang === 'es' ? (
-                  <>Convenientemente ubicado cerca del centro de la ciudad, <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>Guey Tours</a> ofrece vehículos en excelente estado, equipo de seguridad completo y una reserva sencilla. Ya sea que necesites una cuatrimoto por unas horas o un día entero, tenemos gran disponibilidad y duraciones flexibles.</>
+                  <>Convenientemente ubicado cerca del centro de la ciudad, <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours</a> ofrece vehículos en excelente estado, equipo de seguridad completo y una reserva sencilla. Ya sea que necesites una cuatrimoto por unas horas o un día entero, tenemos gran disponibilidad y duraciones flexibles.</>
                 ) : (
-                  <>Conveniently located near the city center, <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>Guey Tours</a> provides well-maintained vehicles, full safety gear, and smooth booking. Whether you need a four wheeler rental for a few hours or an entire day, we offer high vehicle availability and flexible rental durations.</>
+                  <>Conveniently located near the city center, <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours</a> provides well-maintained vehicles, full safety gear, and smooth booking. Whether you need a four wheeler rental for a few hours or an entire day, we offer high vehicle availability and flexible rental durations.</>
                 )}
               </p>
 
@@ -185,10 +188,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             </div>
 
             {/* Columna de la Imagen */}
-            <div style={{ flex: '1', minWidth: '300px' }}>
+            <div style={{ flex: '1 1 min(100%, 300px)', minWidth: 0 }}>
               <div style={{
                 width: '100%',
-                height: '320px',
+                height: 'clamp(230px, 35vw, 320px)',
                 position: 'relative',
                 borderRadius: '12px',
                 overflow: 'hidden',
