@@ -917,7 +917,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         onMouseEnter={(e) => { e.currentTarget.style.background = 'var(--orange, #d97736)'; e.currentTarget.style.color = '#fff'; }}
         onMouseLeave={(e) => { e.currentTarget.style.background = 'transparent'; e.currentTarget.style.color = 'var(--orange, #d97736)'; }}
         >
-          {lang === 'es' ? 'Renta de RZR' : 'RZR Rentals'}
+          {lang === 'es' ? 'Tours en RZR' : 'Tours en RZR'}
         </a>
       </div>
     </div>
