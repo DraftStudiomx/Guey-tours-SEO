@@ -4,7 +4,7 @@ import { useLang } from '@/lib/i18n'
 import { useScrollReveal } from '@/lib/useScrollReveal'
 import { useRouter } from 'next/navigation'
 
-export default function Vehicles() {
+export default function Vehicles({ vehicles }: { vehicles?: any }) {
   const { lang } = useLang()
   const router = useRouter()
   useScrollReveal()
