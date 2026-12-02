@@ -845,7 +845,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       
       {/* Botón de ATV Rentals */}
       <div style={{ paddingTop: '0.3rem' }}>
-        <a href="https://www.gueytours.com/rzr-rentals" style={{
+        <a href="https://www.gueytours.com/#tours" style={{
           display: 'inline-block',
           background: 'transparent',
           color: 'var(--orange, #d97736)',
@@ -899,7 +899,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       
       {/* Botón de RZR Rentals */}
       <div style={{ paddingTop: '0.3rem' }}>
-        <a href="https://www.gueytours.com/rzr-rentals" style={{
+        <a href="https://www.gueytours.com/#tours" style={{
           display: 'inline-block',
           background: 'transparent',
           color: 'var(--orange, #d97736)',
@@ -953,7 +953,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       {/* Botón de Private Experiences */}
       <div style={{ paddingTop: '0.3rem' }}>
-        <a href="https://www.gueytours.com/private-tours" style={{
+        <a href="https://www.gueytours.com/#tours" style={{
           display: 'inline-block',
           background: 'transparent',
           color: 'var(--orange, #d97736)',
