@@ -162,7 +162,7 @@ export default async function EspanolHomePage() {
         <HeroEs />
         <AboutEs />
         <ToursEs />
-        <VehiclesEs />
+        <Vehicles vehicles={vehicles} />
         <WhyChooseUsEs />
         <TestimonialsEs testimonials={testimonials} />
         <MediaTabsViewer videos={videos} images={images} />
