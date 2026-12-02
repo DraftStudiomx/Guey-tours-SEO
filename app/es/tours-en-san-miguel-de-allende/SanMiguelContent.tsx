@@ -438,7 +438,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 <div><strong>Destacados:</strong> Senderos, paisajes y rutas panorámicas</div>
           </div>
           <div style={{ marginTop: 'auto', paddingTop: '1rem', textAlign: 'center' }}>
-            <a href="https://www.gueytours.com/es/renta-de-rzr" style={{
+            <a href="https://www.gueytours.com/es#tours" style={{
               display: 'inline-block',
               background: 'transparent',
               color: 'var(--orange, #d97736)',
@@ -520,7 +520,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 <div><strong>Destacados:</strong> Senderos, naturaleza y paisajes panorámicos</div>
           </div>
           <div style={{ marginTop: 'auto', paddingTop: '1rem', textAlign: 'center' }}>
-            <a href="https://www.gueytours.com/es/renta-de-rzr" style={{
+            <a href="https://www.gueytours.com/es#tours" style={{
               display: 'inline-block',
               background: 'transparent',
               color: 'var(--orange, #d97736)',
@@ -593,7 +593,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         Estas experiencias ofrecen un itinerario más personalizado y la flexibilidad de enfocarse en las actividades y lugares que más le interesan a tu grupo.
       </p>
       <div style={{ paddingTop: '0.5rem' }}>
-        <a href="https://www.gueytours.com/es/renta-de-rzr" style={{
+        <a href="https://www.gueytours.com/es#tours" style={{
           display: 'inline-block',
           background: 'transparent',
           color: 'var(--orange, #d97736)',
