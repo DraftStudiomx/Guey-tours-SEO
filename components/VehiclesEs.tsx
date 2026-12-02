@@ -34,7 +34,7 @@ const manualVehiclesEs: VehicleCard[] = [
     slug: 'defender',
     video_url: 'images/SEO-ES/Guey Tours-Can-Am Defender Verde para Tours en cuatrimoto en Grupo.mp4',
     name: 'Defender',
-    price: '$1900 MXN por hora',
+    price: '$2000 MXN por hora',
     description: 'En el paso 3 del proceso de reserva puedes elegir tu vehículo. Elige nuestro Defender: tiene capacidad para 6 personas y es muy cómodo. Este vehículo es perfecto para toda la familia. ¡Reserva el tuyo hoy!',
     videoTitle: 'Guey Tours: Can-Am Defender Verde para Tours en cuatrimoto en Grupo',
   },
