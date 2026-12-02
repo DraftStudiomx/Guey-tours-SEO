@@ -40,7 +40,7 @@ const manualVehiclesEs: VehicleCard[] = [
   },
 ]
 
-export default function VehiclesEs({ vehicles }: { vehicles?: any }) {
+export default function VehiclesEs() {
   const router = useRouter()
   useScrollReveal()
 
