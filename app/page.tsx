@@ -94,7 +94,7 @@ export default async function HomePage() {
         <Hero />
         <About /> {/* <--- Este debe ser el segundo elemento */}
         <Tours />
-        <Vehicles />
+        <Vehicles vehicles={vehicles} />
         <WhyChooseUs />
         <Testimonials testimonials={testimonials} />
         <MediaTabsViewer videos={videos} images={images} />
