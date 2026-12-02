@@ -64,8 +64,8 @@ export default function Vehicles({ vehicles }: { vehicles?: any }) {
       slug: 'defender',
       video_url: 'images/SEO/Guey Tours Defender ATV rentals for off-road group adventures.mp4', // <-- Coloca aquí la ruta real de tu video de Defender/RZR
       name: {
-        es: 'RZR Rentals',
-        en: 'RZR Rentals'
+        es: 'RZR Tour',
+        en: 'RZR Tour'
       },
       price: '$2,000 MXN For hour',
       experience: {
