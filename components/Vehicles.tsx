@@ -67,7 +67,7 @@ export default function Vehicles({ vehicles }: { vehicles?: any }) {
         es: 'RZR Rentals',
         en: 'RZR Rentals'
       },
-      price: '$1,900 MXN For hour',
+      price: '$2,000 MXN For hour',
       experience: {
         es: 'Tours en RZR side-by-side de alta velocidad y acceso a vehículos.',
         en: 'High-speed side-by-side RZR tours and vehicle access.'
