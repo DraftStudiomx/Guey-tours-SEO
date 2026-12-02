@@ -49,7 +49,7 @@ export default async function HomePage() {
                 name: '¿Cuánto cuesta un tour en cuatrimoto en San Miguel de Allende?',
                 acceptedAnswer: {
                   '@type': 'Answer',
-                  text: 'Los precios comienzan desde $625 MXN por persona según el vehículo y duración. Ofrecemos tours cortos, rutas al atardecer y experiencias privadas.',
+                  text: 'Los precios comienzan desde $750 MXN por persona según el vehículo y duración. Ofrecemos tours cortos, rutas al atardecer y experiencias privadas.',
                 },
               },
               {
