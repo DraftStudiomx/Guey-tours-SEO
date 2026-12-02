@@ -1368,7 +1368,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             target="_blank"
             rel="noopener noreferrer"
           >
-            RSZ rentals
+            Tours en RZR
           </a>{' '}
           para garantizar la máxima seguridad.
         </p>
