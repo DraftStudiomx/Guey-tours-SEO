@@ -809,7 +809,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         Las experiencias en RZR ofrecen otra forma emocionante de explorar la región. Con un vehículo todoterreno potente y rutas rodeadas de naturaleza, puedes experimentar los paisajes de San Miguel más allá de la ciudad.
       </p>
       <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '0.95rem' }}>
-        Si buscas específicamente opciones de renta de vehículos, explora las rentas de RZR disponibles en San Miguel de Allende.
+        Si buscas específicamente opciones de renta de vehículos, explora los tours de RZR disponibles en San Miguel de Allende.
       </p>
       
       {/* Botón de RZR Rentals */}
