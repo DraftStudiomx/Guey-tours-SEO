@@ -581,7 +581,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             <div><strong>{lang === 'es' ? 'Destacados:' : 'Highlights:'}</strong> {lang === 'es' ? 'Senderos, naturaleza y paisajes panorámicos' : 'Trails, nature and panoramic landscapes'}</div>
           </div>
           <div style={{ marginTop: 'auto', paddingTop: '1rem', textAlign: 'center' }}>
-            <a href="https://www.gueytours.com/rsz-rentals/" style={{
+            <a href="https://www.gueytours.com/#tours" style={{
               display: 'inline-block',
               background: 'transparent',
               color: 'var(--orange, #d97736)',
@@ -658,7 +658,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           : 'These experiences can offer a more personalized itinerary and the flexibility to focus on the activities and places that interest your group most.'}
       </p>
       <div style={{ paddingTop: '0.5rem' }}>
-        <a href="https://www.gueytours.com/rsz-rentals/" style={{
+        <a href="https://www.gueytours.com/#tours" style={{
           display: 'inline-block',
           background: 'transparent',
           color: 'var(--orange, #d97736)',
