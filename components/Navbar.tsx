@@ -77,11 +77,12 @@ export default function Navbar() {
   ]
 
   const allNavLinks = [
-    { label: t('nav.tours'), href: '/#tours', children: toursChildren },
+    { label: t('nav.tours'), href: '/#tours'},
     { label: 'PRIVATE EXPERIENCES', href: '/#private-experiences' },
     { label: t('nav.about'), href: '/#about' },
     { label: t('nav.gallery'), href: '/gallery' },
     { label: t('nav.testimonials'), href: '/#testimonials' },
+    { label: 'FEATURED', href: '/#featured', children: toursChildren },
     { label: t('nav.blog'), href: '/blog' },
     { label: 'FAQS', href: '/#faqs' },
     { label: t('nav.contact'), href: '/contact' },
