@@ -96,13 +96,13 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
 
   // Enlaces principales independientes y traducidos por idioma
   const allNavLinks = isEs ? [
-    { label: 'TOURS', href: '/es/#tours'},
-    { label: 'NOSOTROS', href: '/es/#about' },
+    { label: 'TOURS', href: '/es#tours'},
+    { label: 'NOSOTROS', href: '/es#about' },
     { label: 'GALERÍA', href: '/gallery' },
-    { label: 'TESTIMONIOS', href: '/es/#testimonials' },
+    { label: 'TESTIMONIOS', href: '/es#testimonials' },
     { label: 'DESTACADOS', href: '/es#tours', children: toursChildren },
     { label: 'BLOG', href: '/blog' },
-    { label: 'FAQS', href: '/es/#faqs' },
+    { label: 'FAQS', href: '/es#faqs' },
     { label: 'CONTACTO', href: '/contact' },
   ] : [
     { label: t('nav.tours'), href: '/#tours' },
