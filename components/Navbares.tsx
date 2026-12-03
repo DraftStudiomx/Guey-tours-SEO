@@ -98,8 +98,8 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
 
   // Enlaces principales independientes y traducidos por idioma
   const allNavLinks = isEs ? [
-    { label: 'TOURS', href: '/es/#tours', children: toursChildren },
-    { label: 'EXPERIENCIAS PRIVADAS', href: '/es/#private-experiences' },
+    { label: 'TOURS', href: '/es/#tours'},
+    { label: 'Destacados', href: '/es/#destacados', children: toursChildren },
     { label: 'NOSOTROS', href: '/es/#about' },
     { label: 'GALERÍA', href: '/es/gallery' },
     { label: 'TESTIMONIOS', href: '/es/#testimonials' },
@@ -108,11 +108,11 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'CONTACTO', href: '/es/contact' },
   ] : [
     { label: t('nav.tours'), href: '/#tours' },
-    //{ label: 'PRIVATE EXPERIENCES', href: '/#private-experiences' },
     { label: 'ABOUT', href: '/#about' },
     { label: t('nav.gallery'), href: '/gallery' },
     { label: t('nav.testimonials'), href: '/#testimonials' },
-    { label: 'BLOG', href: '/blog', children: toursChildren },
+    { label: 'Featured', href: '/es/#featured', children: toursChildren },
+    { label: 'BLOG', href: '/blog'},
     { label: 'FAQS', href: '/#faqs' },
     { label: t('nav.contact'), href: '/contact' },
   ]
