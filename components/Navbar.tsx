@@ -78,7 +78,6 @@ export default function Navbar() {
 
   const allNavLinks = [
     { label: t('nav.tours'), href: '/#tours'},
-    { label: 'PRIVATE EXPERIENCES', href: '/#private-experiences' },
     { label: t('nav.about'), href: '/#about' },
     { label: t('nav.gallery'), href: '/gallery' },
     { label: t('nav.testimonials'), href: '/#testimonials' },
