@@ -1341,7 +1341,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       </div>
 
-      {/* Tarjeta Inferior: Capacidades y RSZ tours */}
+      {/* Tarjeta Inferior: Capacidades y tours en RZR */}
       <div style={{
         marginTop: '1.8rem',
         background: 'rgba(20, 20, 20, 0.85)',
