@@ -1616,7 +1616,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           
         </div>
       </main>
-      <FooterES />
+      <FooterEs />
     </>
   )
 }
