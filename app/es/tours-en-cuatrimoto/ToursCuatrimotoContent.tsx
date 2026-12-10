@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Fleet of colorful quad bikes lined up for guided outdoor ATV tours.webp" 
-    alt="Group of tourists wearing safety helmets ready on a fleet of blue and red quad bikes during outdoor ATV tours." 
-    title=" Fleet of colorful quad bikes lined up for guided outdoor ATV tours"
+    src="/images/SEO-ES/Tours en cuatrimoto para vivir la aventura en San Miguel de Allende.webp" 
+    alt="Foto de turista disfrutando tours en cuatrimoto para vivir la aventura en San Miguel de Allende" 
+    title=" Tours en cuatrimoto para vivir la aventura en San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -93,7 +93,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     textTransform: 'uppercase',
     marginBottom: '0.5rem'
   }}>
-    --- {lang === 'es' ? 'Aventura en San Miguel de Allende' : 'Adventure in San Miguel de Allende'} ---
+    --- Aventura en San Miguel de Allende ---
   </div>
   
   <h1 style={{
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    {lang === 'es' ? 'Excursiones en cuatrimoto: Aventura en San Miguel de Allende' : 'ATV Tours: Adventure in San Miguel de Allende'}
+    Tours en cuatrimoto | Aventura en San Miguel de Allende
   </h1>
 
   <div style={{
@@ -120,19 +120,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>¡Bienvenidos a <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours!</a> Te llevamos a vivir la experiencia definitiva en recorridos en cuatrimoto (ATV) a través de los impresionantes paisajes de San Miguel de Allende. Si buscas una forma emocionante de explorar más allá de las calles del centro histórico, conducir nuestras cuatrimotos te permitirá descubrir caminos de terracería y vistas panorámicas inigualables.</>
-    ) : (
-      <>Welcome to <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours!</a> We take you on the ultimate ATV tours through the breathtaking landscapes of San Miguel de Allende. If you are looking for an exciting way to explore beyond the historic downtown streets, riding our quad bikes allows you to discover rugged dirt roads and scenic views like nowhere else.</>
-    )}
+    Si buscas salir de lo convencional en tu próxima escapada, nuestros tours en cuatrimoto son la mejor manera de sentir la adrenalina en San Miguel de Allende. 
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>¡Reserva tu viaje hoy mismo y prepárate para una descarga de adrenalina!</>
-    ) : (
-      <>Book your ride today and get ready for an adrenaline rush!</>
-    )}
+    En <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours</a> diseñamos rutas llenas de emoción para que explores caminos rurales, cañadas y paisajes naturales que no aparecen en las guías tradicionales, combinando diversión, historia y contacto directo con el entorno.
   </p>
 </div>
 
@@ -163,7 +155,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    {lang === 'es' ? 'Contáctanos' : 'Contact Us'}
+    Reserva tu aventura ahora
   </a>
 </div>
 
@@ -204,23 +196,17 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       margin: 0,
       wordBreak: 'break-word'
     }}>
-      {lang === 'es' ? 'Vive la experiencia de San Miguel de Allende en cuatrimoto.' : 'Experience San Miguel de Allende on an ATV'}
+      Vive San Miguel de Allende en cuatrimoto
     </h2>
 
     {/* NUEVO PÁRRAFO ABAJO DEL H2 */}
     <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' ? (
-        <>Conducir nuestros vehículos todoterreno (ATV) de alto rendimiento en San Miguel de Allende te permite acceder a rutas y senderos ocultos a los que los autobuses turísticos convencionales simplemente no pueden llegar.</>
-      ) : (
-        <>Riding our high-performance ATVs in San Miguel de Allende gives you access to hidden trail routes that traditional tourist buses simply cannot reach.</>
-      )}
+      Subirte a una de nuestras cuatrimotos en San Miguel de Allende transforma por completo tu visita. Lejos de los recorridos turísticos habituales por el centro, nuestros recorridos en cuatrimoto te llevan por miradores naturales, los alrededores de la Presa Allende y antiguos vestigios históricos donde el aire fresco y la naturaleza son protagonistas.
     </p>
 
     {/* TUS 3 PÁRRAFOS ORIGINALES */}
     <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' 
-        ? 'Este emocionante recorrido en cuatrimoto te sumerge en un entorno natural agreste, llevándote a través de cañones espectaculares y senderos montañosos históricos. Es una auténtica experiencia al aire libre, diseñada para viajeros que buscan emociones intensas, contacto con la naturaleza y recuerdos inolvidables.'
-        : 'This thrilling ATV ride immerses you in raw natural surroundings, taking you through dramatic canyons and historic mountain tracks. It is a genuine outdoor experience designed for travelers seeking hands-on excitement, nature, and unforgettable memories.'}
+     Es una aventura en cuatrimoto diseñada para que disfrutes cada kilómetro con libertad, emoción y vistas inigualables.
     </p>
   </div>
 
@@ -236,9 +222,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxShadow: '0 8px 24px rgba(0,0,0,0.5)'
     }}>
       <Image
-        src="/images/SEO/Single rider driving green quad through city street on ATV tours.webp" 
-        alt=" Person wearing a helmet riding a green quad down a narrow cobblestone street past colonial buildings on ATV tours."
-        title="Single rider driving green quad through city street on ATV tours"
+        src="/images/SEO-ES/Amigos disfrutando tours en cuatrimoto por San Miguel de Allende.webp" 
+        alt=" Foto de un grupo de amigos disfrutando tours en cuatrimoto por San Miguel de Allende"
+        title="Amigos disfrutando tours en cuatrimoto por San Miguel de Allende"
         fill
         style={{ objectFit: 'cover' }}
       />
@@ -248,299 +234,360 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
         
-        {/* INICIO SECTION - 4 TARJETAS ATV TOUR (2x2 sin imágenes) */}
-<section style={{
-  padding: '6rem 2rem',
-  background: '#0b0b0b',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  width: '100%'
-}}>
+       {/* INICIO SECTION - TOUR EN CUATRIMOTO EN SAN MIGUEL DE ALLENDE (CON IMAGEN) */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem)',
+    background: '#0b0b0b',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
   <style>{`
-    .atv4_grid {
+    .atv_layout_grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 2rem;
-      max-width: 1000px;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.5rem;
+      align-items: start;
+      max-width: 1160px;
       margin: 0 auto;
       box-sizing: border-box;
       width: 100%;
     }
-    @media (min-width: 768px) {
-      .atv4_grid {
-        grid-template-columns: repeat(2, 1fr) !important;
+    @media (min-width: 960px) {
+      .atv_layout_grid {
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
+        gap: 2.5rem;
       }
-    }
-    .atv4_card {
-      background: #1a1a1a;
-      border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 2.5rem 2rem;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-      box-sizing: border-box;
-      width: 100%;
-    }
-    .atv4_link {
-      color: var(--orange, #d97736);
-      text-decoration: none;
-      font-weight: 600;
-      transition: opacity 0.3s ease;
-    }
-    .atv4_link:hover {
-      opacity: 0.8;
+      .atv_media_sticky {
+        position: sticky;
+        top: 2rem;
+      }
     }
   `}</style>
 
-  <div style={{ maxWidth: '1100px', margin: '0 auto', boxSizing: 'border-box' }}>
-    
+  <div style={{ maxWidth: '1160px', margin: '0 auto', width: '100%', boxSizing: 'border-box' }}>
     {/* Título H2 y Párrafo Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2,
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' ? 'Tour en cuatrimoto en San Miguel de Allende' : 'ATV tour in San Miguel de Allende'}
+    <div style={{ textAlign: 'center', marginBottom: '3.5rem', boxSizing: 'border-box' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        Tour en cuatrimoto en San Miguel de Allende
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 2rem auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '17px',
-        lineHeight: '29px',
-        maxWidth: '850px',
-        margin: '0 auto',
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es'
-          ? 'Nuestro recorrido guiado en cuatrimoto por San Miguel de Allende ofrece una experiencia completa de 2 a 3 horas llena de acción y descubrimientos:'
-          : 'Our guided ATV tour San Miguel de Allende delivers a complete 2 to 3-hour journey packed with action and discovery:'}
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 2rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: '18px',
+          lineHeight: '30px',
+          maxWidth: '860px',
+          margin: '0 auto',
+          wordBreak: 'break-word'
+        }}
+      >
+        Cada tour en cuatrimotos en San Miguel de Allende está pensado para brindarte una experiencia completa, cómoda y segura dentro de nuestra oferta de tours en San Miguel de Allende:
       </p>
     </div>
 
-    {/* Cuadrícula 2x2 de Tarjetas */}
-    <div className="atv4_grid">
-      
-      {/* Tarjeta 1 */}
-      <div className="atv4_card">
-        <div>
-          <div style={{
-            display: 'inline-block',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            padding: '0.25rem 0.75rem',
-            borderRadius: '20px',
-            fontSize: '0.85rem',
-            fontWeight: 'bold',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.3)'
-          }}>
-            {lang === 'es' ? 'Equipo' : 'Equipment'}
-          </div>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: '0 0 1rem 0',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Equipo incluido y características' : 'Included Equipment & Features'}
+    {/* Layout Diferenciado: Detalles a la izquierda + Imagen enmarcada a la derecha */}
+    <div className="atv_layout_grid">
+      {/* Columna Izquierda: 5 Detalles del Tour */}
+      <div
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.25rem',
+          width: '100%',
+          minWidth: 0,
+          boxSizing: 'border-box'
+        }}
+      >
+        {/* 1. ¿Qué incluye? */}
+        <div
+          style={{
+            background: '#161616',
+            borderRadius: '14px',
+            border: '1px solid rgba(217, 119, 54, 0.28)',
+            borderLeft: '4px solid var(--orange, #d97736)',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              fontWeight: '400',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              margin: '0 0 0.5rem 0',
+              lineHeight: 1.3,
+              wordBreak: 'break-word'
+            }}
+          >
+            ¿Qué incluye?
           </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontStyle: 'normal',
-            fontWeight: '400',
-            color: 'rgba(255, 255, 255, 0.85)',
-            fontSize: '17px',
-            lineHeight: '29px',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es'
-              ? 'Equipo de seguridad completo, combustible y acceso a rutas privadas de ATV.'
-              : 'Full safety gear, fuel, and access to private ATV routes.'}
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Cuatrimoto de último modelo, casco certificado, equipo de protección, seguro de gastos médicos, agua y fotografías de cortesía tomadas por tu guía.
+          </p>
+        </div>
+
+        {/* 2. Duración */}
+        <div
+          style={{
+            background: '#161616',
+            borderRadius: '14px',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderLeft: '4px solid var(--orange, #d97736)',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              fontWeight: '400',
+              color: '#fff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              margin: '0 0 0.5rem 0',
+              lineHeight: 1.3,
+              wordBreak: 'break-word'
+            }}
+          >
+            Duración
+          </h3>
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Contamos con salidas de 2 a 3 horas según la ruta elegida.
+          </p>
+        </div>
+
+        {/* 3. Tipo de recorrido */}
+        <div
+          style={{
+            background: '#161616',
+            borderRadius: '14px',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderLeft: '4px solid var(--orange, #d97736)',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              fontWeight: '400',
+              color: '#fff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              margin: '0 0 0.5rem 0',
+              lineHeight: 1.3,
+              wordBreak: 'break-word'
+            }}
+          >
+            Tipo de recorrido
+          </h3>
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Travesías dinámicas por caminos de terracería, veredas rocosas, cruces de arroyo y tramos con lodo en temporada de lluvias.
+          </p>
+        </div>
+
+        {/* 4. Acompañamiento */}
+        <div
+          style={{
+            background: '#161616',
+            borderRadius: '14px',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderLeft: '4px solid var(--orange, #d97736)',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              fontWeight: '400',
+              color: '#fff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              margin: '0 0 0.5rem 0',
+              lineHeight: 1.3,
+              wordBreak: 'break-word'
+            }}
+          >
+            Acompañamiento
+          </h3>
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Un guía local bilingüe lidera todo el paseo en cuatrimoto, ajustando el ritmo del grupo y brindando asistencia constante.
+          </p>
+        </div>
+
+        {/* 5. Requisitos */}
+        <div
+          style={{
+            background: '#161616',
+            borderRadius: '14px',
+            border: '1px solid rgba(217, 119, 54, 0.28)',
+            borderLeft: '4px solid var(--orange, #d97736)',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              fontWeight: '400',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              margin: '0 0 0.5rem 0',
+              lineHeight: 1.3,
+              wordBreak: 'break-word'
+            }}
+          >
+            Requisitos
+          </h3>
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Seguir las indicaciones de seguridad y recibir nuestra inducción básica previa a la salida.
           </p>
         </div>
       </div>
 
-      {/* Tarjeta 2 */}
-      <div className="atv4_card">
-        <div>
-          <div style={{
-            display: 'inline-block',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            padding: '0.25rem 0.75rem',
-            borderRadius: '20px',
-            fontSize: '0.85rem',
-            fontWeight: 'bold',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.3)'
-          }}>
-            {lang === 'es' ? 'Guías' : 'Guides'}
-          </div>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: '0 0 1rem 0',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Acompañamiento experto' : 'Expert Escort'}
-          </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontStyle: 'normal',
-            fontWeight: '400',
-            color: 'rgba(255, 255, 255, 0.85)',
-            fontSize: '17px',
-            lineHeight: '29px',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es'
-              ? 'Guías amigables y bilingües que te acompañan durante todo el recorrido.'
-              : 'Friendly, English-speaking guides accompanying you throughout the entire trip.'}
-          </p>
+      {/* Columna Derecha: Imagen Destacada Enmarcada */}
+      <div
+        className="atv_media_sticky"
+        style={{
+          background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.08) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '18px',
+          padding: '1rem',
+          boxShadow: '0 16px 38px rgba(0,0,0,0.55)',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
+        <div
+          style={{
+            borderRadius: '12px',
+            overflow: 'hidden',
+            background: '#000',
+            width: '100%',
+            boxSizing: 'border-box'
+          }}
+        >
+          <img
+            src="/images/SEO-ES/Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto.webp"
+            alt="Foto de una familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
+            title="Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
+            style={{
+              display: 'block',
+              width: '100%',
+              height: 'clamp(260px, 38vw, 460px)',
+              objectFit: 'cover',
+              boxSizing: 'border-box'
+            }}
+          />
         </div>
       </div>
-
-      {/* Tarjeta 3 */}
-      <div className="atv4_card">
-        <div>
-          <div style={{
-            display: 'inline-block',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            padding: '0.25rem 0.75rem',
-            borderRadius: '20px',
-            fontSize: '0.85rem',
-            fontWeight: 'bold',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.3)'
-          }}>
-            {lang === 'es' ? 'Ruta' : 'Itinerary'}
-          </div>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: '0 0 1rem 0',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Itinerario panorámico' : 'Scenic Itinerary'}
-          </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontStyle: 'normal',
-            fontWeight: '400',
-            color: 'rgba(255, 255, 255, 0.85)',
-            fontSize: '17px',
-            lineHeight: '29px',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es'
-              ? 'Una combinación equilibrada de senderos de terracería técnicos, cruces de cañones y miradores panorámicos.'
-              : 'A balanced mix of technical dirt paths, canyon crossings, and panoramic lookouts.'}
-          </p>
-        </div>
-      </div>
-
-      {/* Tarjeta 4 */}
-      <div className="atv4_card">
-        <div>
-          <div style={{
-            display: 'inline-block',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            padding: '0.25rem 0.75rem',
-            borderRadius: '20px',
-            fontSize: '0.85rem',
-            fontWeight: 'bold',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.3)'
-          }}>
-            {lang === 'es' ? 'Requisitos' : 'Requirements'}
-          </div>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: '0 0 1rem 0',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Requisitos' : 'Requirements'}
-          </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontStyle: 'normal',
-            fontWeight: '400',
-            color: 'rgba(255, 255, 255, 0.85)',
-            fontSize: '17px',
-            lineHeight: '29px',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es'
-              ? 'Licencia de conducir vigente para los operadores y muchas ganas de vivir una emocionante aventura.'
-              : "A valid driver's license for operators and a passion for exciting adventure activities."}
-          </p>
-        </div>
-      </div>
-
     </div>
-
-    {/* Párrafo Final con URL integrada */}
-    <div style={{ textAlign: 'center', marginTop: '3.5rem', boxSizing: 'border-box' }}>
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '17px',
-        lineHeight: '29px',
-        maxWidth: '850px',
-        margin: '0 auto',
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' ? (
-          <>
-            Unirte a nuestro equipo es una de las mejores experiencias en <a href="https://www.gueytours.com/san-miguel-de-allende-tours" className="atv4_link">San Miguel de Allende</a> para visitantes internacionales que buscan un día lleno de acción al aire libre.
-          </>
-        ) : (
-          <>
-            Joining our team is one of the top-rated <a href="https://www.gueytours.com/san-miguel-de-allende-tours" className="atv4_link">San Miguel de Allende Tours</a> for international visitors looking for an action-packed day outdoors.
-          </>
-        )}
-      </p>
-    </div>
-
   </div>
 </section>
-{/* FIN SECTION - 4 TARJETAS ATV TOUR */}
+{/* FIN SECTION - TOUR EN CUATRIMOTO EN SAN MIGUEL DE ALLENDE */}
 
 
 
