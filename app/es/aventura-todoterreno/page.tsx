@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import SanMiguelContent from './Offroad'
+import Offroad from './Offroad'
 
 export const metadata: Metadata = {
   title: 'Aventura todoterreno en Guanajuato y más rutas | Guey Tours',
