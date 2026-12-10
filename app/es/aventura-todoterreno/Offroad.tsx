@@ -602,7 +602,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             style={{
               color: '#ffffff',
               fontSize: '1.25rem',
-              fontWeight: '700',
+              fontWeight: '400',
               margin: '0 0 0.75rem 0',
               fontFamily: 'var(--font-heading)',
               lineHeight: 1.3
@@ -655,7 +655,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             style={{
               color: '#ffffff',
               fontSize: '1.25rem',
-              fontWeight: '700',
+              fontWeight: '400',
               margin: '0 0 0.75rem 0',
               fontFamily: 'var(--font-heading)',
               lineHeight: 1.3
@@ -723,7 +723,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       }}
     >
       <img
-        src="/images/SEO-ES/Aventura todoterreno por calles de San Miguel de Allende"
+        src="/images/SEO-ES/Aventura todoterreno por calles de San Miguel de Allende.webp"
         alt="Fotografía de una aventura todoterreno por calles de San Miguel de Allende"
         title="Aventura todoterreno por calles de San Miguel de Allende"
         style={{
