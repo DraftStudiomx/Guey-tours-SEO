@@ -55,7 +55,7 @@ export default function AboutEs() {
               }}
             >
               <img
-                src="/images/google-reviews.png"
+                src="/images/google-reviews.webp"
                 alt="Más de 150 reseñas de 5 estrellas en Google"
                 style={{ width: '140px', display: 'block' }}
               />
