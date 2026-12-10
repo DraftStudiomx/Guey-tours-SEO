@@ -791,307 +791,397 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           
 
     
-      {/* Inicio de section tres (2x2 simétrico en escritorio y fluido en mobile) */}
-<section style={{
-  padding: '6rem 1.5rem',
-  marginTop: '3rem',
-  background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  overflow: 'hidden',
-  width: '100%'
-}}>
-  <style>{`
-    .sec3_grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-      max-width: 920px;
-      margin: 0 auto;
-      box-sizing: border-box;
-      width: 100%;
-    }
-    @media (min-width: 768px) {
-      .sec3_grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-  `}</style>
-
-  <div style={{
-    maxWidth: '1100px',
-    margin: '0 auto',
-    width: '100%',
-    boxSizing: 'border-box'
-  }}>
-    
+      {/* Inicio de section tres (2x2 + quinta tarjeta abajo ocupando el ancho) */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '1100px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
     {/* Título H2 */}
     <div style={{ textAlign: 'center', marginBottom: '3rem', boxSizing: 'border-box' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2,
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' 
-          ? 'Excursiones de aventura para todo tipo de viajero' 
-          : "Adventure tours for every type of traveler"}
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(2rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        Tours de aventura para diferentes tipos de viajeros
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
     </div>
 
     {/* Párrafo introductorio */}
-    <div style={{
-      background: 'rgba(255, 255, 255, 0.02)',
-      borderLeft: '4px solid var(--orange, #d97736)',
-      borderRadius: '0 16px 16px 0',
-      padding: 'clamp(1.5rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
-      marginBottom: '3.5rem',
-      boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      backdropFilter: 'blur(10px)',
-      boxSizing: 'border-box'
-    }}>
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0,
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es'
-          ? 'Ya sea que estés planeando un viaje en solitario, una escapada romántica o unas vacaciones en grupo, nuestras excursiones en Guanajuato se adaptan a tu estilo:'
-          : 'Whether you are planning a solo trip, a romantic getaway, or a group vacation, our excursions in Guanajuato adapt to your style:'}
+    <div
+      style={{
+        background: 'rgba(255, 255, 255, 0.02)',
+        borderLeft: '4px solid var(--orange, #d97736)',
+        borderRadius: '0 16px 16px 0',
+        padding: 'clamp(1.5rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
+        marginBottom: '3.5rem',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        backdropFilter: 'blur(10px)',
+        boxSizing: 'border-box'
+      }}
+    >
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: '18px',
+          lineHeight: '30px',
+          margin: 0,
+          wordBreak: 'break-word'
+        }}
+      >
+        Nuestras actividades en Guanajuato se adaptan a distintos planes y estilos de viaje para garantizar experiencias de viaje memorables:
       </p>
     </div>
 
-    {/* Cuadrícula exacta de 4 tarjetas en formato 2x2 */}
-    <div className="sec3_grid">
-      
-      {/* Tarjeta 1: Couples */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
+    {/* Cuadrícula de 4 tarjetas (2x2) + 5ta tarjeta abajo ocupando el espacio */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))',
+        gap: '2rem',
+        maxWidth: '920px',
+        margin: '0 auto',
         boxSizing: 'border-box',
         width: '100%'
-      }}>
+      }}
+    >
+      {/* Tarjeta 1: Parejas */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.3)',
+          borderRadius: '16px',
+          padding: '2.25rem 2rem',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
         <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Parejas' : 'Couples'}
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--orange, #d97736)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Parejas
           </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Parejas' : 'Couples'}
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              fontWeight: '400',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)',
+              wordBreak: 'break-word'
+            }}
+          >
+            Parejas
           </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' 
-              ? 'Comparte un paseo emocionante juntos mientras descubres miradores panorámicos y paisajes pintorescos.' 
-              : 'Share an exciting ride together while discovering scenic viewpoints and picturesque landscapes.'}
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Escapadas románticas con un toque de adrenalina y vistas espectaculares al atardecer.
           </p>
         </div>
       </div>
 
-      {/* Tarjeta 2: Friends & Groups */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      {/* Tarjeta 2: Amigos */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.3)',
+          borderRadius: '16px',
+          padding: '2.25rem 2rem',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
         <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Amigos y Grupos' : 'Friends & Groups'}
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--orange, #d97736)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Amigos
           </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Amigos y Grupos' : 'Friends & Groups'}
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              fontWeight: '400',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)',
+              wordBreak: 'break-word'
+            }}
+          >
+            Amigos
           </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' 
-              ? 'Desafíense mutuamente en pistas todoterreno y disfruten de una aventura grupal al aire libre inolvidable.' 
-              : 'Challenge each other on all-terrain tracks and enjoy an unforgettable group outdoor adventure.'}
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Jornadas llenas de diversión compartida explorando rutas dinámicas.
           </p>
         </div>
       </div>
 
-      {/* Tarjeta 3: Families */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      {/* Tarjeta 3: Familias */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.3)',
+          borderRadius: '16px',
+          padding: '2.25rem 2rem',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
         <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Familias' : 'Families'}
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--orange, #d97736)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Familias
           </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Familias' : 'Families'}
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              fontWeight: '400',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)',
+              wordBreak: 'break-word'
+            }}
+          >
+            Familias
           </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' 
-              ? 'Vive una diversión segura y guiada en vehículos de múltiples pasajeros aptos para niños mayores y adolescentes.' 
-              : 'Experience safe, guided fun in multi-passenger vehicles suitable for older kids and teens.'}
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Recorridos seguros y emocionantes cuando la edad y características de la actividad lo permiten.
           </p>
         </div>
       </div>
 
-      {/* Tarjeta 4: Nature & Thrill Seekers */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      {/* Tarjeta 4: Personas que buscan actividades al aire libre */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.3)',
+          borderRadius: '16px',
+          padding: '2.25rem 2rem',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
         <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Naturaleza y Adrenalina' : 'Nature & Thrill Seekers'}
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--orange, #d97736)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Aire Libre
           </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)',
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Amantes de la Naturaleza y Emociones' : 'Nature & Thrill Seekers'}
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              fontWeight: '400',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)',
+              wordBreak: 'break-word'
+            }}
+          >
+            Personas que buscan actividades al aire libre
           </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' 
-              ? 'Perfecto para viajeros que buscan cosas emocionantes que hacer en Guanajuato fuera de los límites de la ciudad.' 
-              : 'Perfect for travelers looking for exciting things to do in Guanajuato outside city limits.'}
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Viajeros activos que desean descubrir lugares para visitar en Guanajuato fuera del asfalto.
           </p>
         </div>
       </div>
 
+      {/* Tarjeta 5: Grupos (abajo ocupando el ancho completo) */}
+      <div
+        style={{
+          gridColumn: '1 / -1',
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.3)',
+          borderRadius: '16px',
+          padding: '2.25rem 2rem',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0,
+          width: '100%'
+        }}
+      >
+        <div>
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--orange, #d97736)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Grupos
+          </span>
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              fontWeight: '400',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)',
+              wordBreak: 'break-word'
+            }}
+          >
+            Grupos
+          </h3>
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Excursiones privadas y personalizadas para celebraciones especiales o viajes grupales.
+          </p>
+        </div>
+      </div>
     </div>
-
   </div>
 </section>
 {/* Fin de section tres */}
@@ -1103,236 +1193,260 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
           
 
-        {/* INICIO SECTION 5 */}
-<section style={{
-  padding: '6rem 2rem',
-  background: '#0b0b0b',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative'
-}}>
-  <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-    
+       {/* INICIO SECTION 5 */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem)',
+    background: '#0b0b0b',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div style={{ maxWidth: '1100px', margin: '0 auto', width: '100%', boxSizing: 'border-box' }}>
     {/* Título H2 y Párrafo Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2
-      }}>
-        {lang === 'es' ? '¿Por qué reservar tu tour con Guey Tours?' : 'Why book your tour with Guey Tours?'}
+    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        ¿Por qué hacer un tour con Guey Tours?
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 2rem auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-      <p style={{
-  fontFamily: 'sans-serif',
-  fontStyle: 'normal',
-  fontWeight: '400',
-  color: 'rgba(255, 255, 255, 0.85)',
-  fontSize: '18px',
-  lineHeight: 1.8,
-  maxWidth: '800px',
-  margin: '0 auto',
-  wordBreak: 'break-word'
-}}>
-  {lang === 'es' ? (
-    <>
-      En <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}>Guey Tours,</a> nos enfocamos en ofrecer recorridos de alta calidad, seguros y emocionantes en Guanajuato:
-    </>
-  ) : (
-    <>
-      At <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}>Guey Tours,</a> we focus on delivering high-quality, safe, and exciting Tours in Guanajuato:
-    </>
-  )}
-</p>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 2rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: '18px',
+          lineHeight: '30px',
+          maxWidth: '800px',
+          margin: '0 auto',
+          wordBreak: 'break-word'
+        }}
+      >
+        En{' '}
+        <a
+          href="https://www.gueytours.com/"
+          style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}
+        >
+          Guey Tours
+        </a>{' '}
+        cuidamos cada detalle para que tus tous en Guanajuato sean seguros, fluidos y auténticos:
+      </p>
     </div>
 
     {/* Contenedor de Tarjetas (Grid de 2x2) */}
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-      gap: '2rem',
-      justifyContent: 'center',
-      marginBottom: '4rem'
-    }}>
-      
-      {/* --- TARJETA 1: Local expertise (Destacada Color Naranja) --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Profundo conocimiento local' : 'Deep Local Knowledge'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Nuestros guías bilingües conocen las mejores rutas, los lugares secretos y los protocolos de seguridad.'
-            : 'Our bilingual guides know the best trails, secret spots, and safety protocols.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 2: Top-tier fleet (Negra) --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Flota de primer nivel' : 'Top-tier fleet'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Mantenemos vehículos de altas prestaciones, garantizando una conducción suave, segura y potente.'
-            : 'We maintain high-spec vehicles ensuring a smooth, safe, and powerful ride.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 3: Full support (Negra) --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Asistencia totalmente guiada' : 'Fully Guided Support'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Ofrecemos el equipo, las sesiones informativas y asistencia completa para que puedas conducir con total tranquilidad.'
-            : 'We provide gear, briefings, and full support so you can ride with complete peace of mind.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 4: Personalized attention (Destacada Color Naranja) --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Atención centrada en el cliente' : 'Customer-Centric Care'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Servicio dedicado y personalizado para brindar experiencias memorables a los viajeros internacionales en Guanajuato.'
-            : 'Dedicated service tailored to give international travelers memorable experiences in Guanajuato.'}
-        </p>
-      </div>
-
-    </div>
-
-    {/* Botón de Llamado a la Acción (CTA) */}
-    <div style={{ textAlign: 'center' }}>
-      <a
-        href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
-        target="_blank"
-        rel="noopener noreferrer"
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))',
+        gap: '2rem',
+        justifyContent: 'center',
+        width: '100%',
+        boxSizing: 'border-box'
+      }}
+    >
+      {/* --- TARJETA 1: Conocimiento de la zona (Destacada Color Naranja) --- */}
+      <div
         style={{
-          display: 'inline-block',
-          background: 'var(--orange, #d97736)',
-          color: '#ffffff',
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.1rem',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          fontWeight: '700',
-          padding: '1rem 2.5rem',
-          borderRadius: '50px',
-          textDecoration: 'none',
-          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.4)',
-          transition: 'all 0.3s ease'
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.4)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
         }}
       >
-        {lang === 'es' ? 'Reserva tu tour por Guanajuato hoy mismo.' : 'Book your Guanajuato tour today'}
-      </a>
-    </div>
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Conocimiento de la zona
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Operamos hasta 6 rutas distintas en San Miguel de Allende para mostrarte atractivos turísticos ocultos y paisajes únicos.
+        </p>
+      </div>
 
+      {/* --- TARJETA 2: Experiencias guiadas (Negra) --- */}
+      <div
+        style={{
+          background: '#000',
+          border: '1px solid rgba(255, 255, 255, 0.15)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Experiencias guiadas
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Nuestros guías locales bilingües (español e inglés) lideran cada ruta y toman fotografías de cortesía durante el trayecto.
+        </p>
+      </div>
+
+      {/* --- TARJETA 3: Vehículos y equipo (Negra) --- */}
+      <div
+        style={{
+          background: '#000',
+          border: '1px solid rgba(255, 255, 255, 0.15)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Vehículos y equipo
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Flota constantemente renovada con mantenimiento riguroso, cascos certificados, equipo de protección y seguro de gastos médicos incluido.
+        </p>
+      </div>
+
+      {/* --- TARJETA 4: Atención y acompañamiento durante el recorrido (Destacada Color Naranja) --- */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.4)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Atención y acompañamiento durante el recorrido
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Te brindamos inducción previa de manejo y soporte constante en todo el camino.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
 {/* FIN SECTION 5 */}
