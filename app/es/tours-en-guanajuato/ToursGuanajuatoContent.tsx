@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Scenic city tours Guanajuato along historic cobblestone streets.webp" 
-    alt="Charming illuminated street with colorful colonial buildings during evening walking tours Guanajuato with church dome." 
-    title="Scenic city tours Guanajuato along historic cobblestone streets"
+    src="/images/SEO-ES/Calles para realizar tours en Guanajuato en cuatrimotos.webp" 
+    alt="Fotografía de una de las calles para realizar tours en Guanajuato en cuatrimotos" 
+    title="Calles para realizar tours en Guanajuato en cuatrimotos"
     style={{
       position: 'absolute',
       top: 0,
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    {lang === 'es' ? 'Tours en Guanajuato: Descubre el estado de una manera diferente.' : 'Tours Guanajuato: Discover the state in a different way'}
+    Tours en Guanajuato | Descubre el estado de una forma diferente
   </h1>
 
   <div style={{
@@ -120,26 +120,19 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>Bienvenidos a <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours,</a> su puerta de entrada definitiva para explorar el centro de México más allá de los lugares turísticos convencionales. Nos especializamos en transformar sus vacaciones en un viaje inolvidable, repleto de adrenalina, paisajes impresionantes y auténticas actividades al aire libre.</>
-    ) : (
-      <>Welcome to <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours,</a> your ultimate gateway to exploring central Mexico beyond the conventional sightseeing spots. We specialize in turning your vacation into an unforgettable journey filled with adrenaline, stunning landscapes, and authentic outdoor activities.  </>
-    )}
+    
+      Si estás buscando tours en Guanajuato para salir de la rutina y conectar con la naturaleza, en <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Guey Tours</a> tenemos la experiencia ideal para ti. Nos especializamos en turismo de aventura y actividades al aire libre en San Miguel de Allende, llevando tu escapada mucho más allá de los paseos convencionales. 
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>Si buscas recorridos de primer nivel en Guanajuato que se alejen de los aburridos viajes en autobús, has llegado al lugar indicado. ¡Prepárate para descubrir nuestra amplia variedad de tours por Guanajuato, diseñados para todo tipo de viajero!</>
-    ) : (
-      <>If you are looking for top-tier Guanajuato tours that break away from boring bus rides, you have come to the right place. Get ready to discover our wide variety of Tours Guanajuato designed for every type of traveler!</>
-    )}
+    Contamos con diversas modalidades de recorrido (desde rutas en cuatrimoto y unidades UTV hasta expediciones todoterreno) diseñadas para que descubras el estado con total seguridad y adrenalina.
   </p>
 </div>
 
 {/* Botón de contacto */}
 <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
   <a 
-    href="https://www.gueytours.com/contact" 
+    href="https://www.gueytours.com/#tours" 
     style={{
       display: 'inline-block',
       background: 'transparent',
@@ -163,7 +156,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    {lang === 'es' ? 'Contáctanos' : 'Contact Us'}
+    Explora nuestros tours
   </a>
 </div>
 
