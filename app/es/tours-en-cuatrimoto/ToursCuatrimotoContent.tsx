@@ -583,18 +583,20 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           
           
           
-{/* Inicio de section rent (ATV rentals in San Miguel de Allende) */}
-<section style={{
-  padding: '7rem 1.5rem',
-  marginTop: '3rem',
-  background: 'linear-gradient(180deg, rgba(217, 119, 54, 0.03) 0%, #0b0b0b 100%)',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  overflow: 'hidden',
-  width: '100%'
-}}>
+{/* Inicio de section rent (Renta de cuatrimotos en San Miguel de Allende) */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6.5rem) clamp(0.85rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, rgba(217, 119, 54, 0.03) 0%, #0b0b0b 100%)',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
   <style>{`
     .rent_container {
       max-width: 1100px;
@@ -605,218 +607,125 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     .rent_card_main {
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.05) 100%);
       border: 1px solid rgba(217, 119, 54, 0.25);
-      border-radius: 24px;
-      padding: clamp(2.5rem, 5vw, 4rem);
+      border-radius: 18px;
+      padding: clamp(1.35rem, 4vw, 3.5rem);
       box-shadow: 0 20px 40px rgba(0,0,0,0.6);
-      backdrop-filter: blur(12px);
       box-sizing: border-box;
       width: 100%;
+      min-width: 0;
     }
-    .rent_grid_options {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 1.5rem;
-      margin: 2.5rem 0;
+    .rent_points_stack {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 1.75rem;
+      width: 100%;
+      box-sizing: border-box;
     }
-    @media (min-width: 768px) {
-      .rent_grid_options {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-    .rent_option_box {
-      background: rgba(0, 0, 0, 0.4);
+    .rent_point_box {
+      background: rgba(0, 0, 0, 0.45);
       border: 1px solid rgba(255, 255, 255, 0.1);
       border-left: 4px solid var(--orange, #d97736);
-      border-radius: 14px;
-      padding: 1.75rem;
-      transition: transform 0.3s ease, border-color 0.3s ease;
+      border-radius: 12px;
+      padding: clamp(1.15rem, 3vw, 1.65rem);
+      box-sizing: border-box;
+      width: 100%;
+      min-width: 0;
     }
-    .rent_option_box:hover {
-      transform: translateY(-4px);
-      border-color: rgba(217, 119, 54, 0.5);
-    }
-    .rent_link {
-      color: var(--orange, #d97736);
-      text-decoration: none;
-      font-weight: 600;
-      transition: opacity 0.3s ease;
-    }
-    .rent_link:hover {
-      opacity: 0.8;
-    }
-    .rent_btn {
-      display: inline-block;
-      background: var(--orange, #d97736);
-      color: #fff;
-      padding: 1rem 2.5rem;
-      border-radius: 50px;
-      font-weight: 700;
-      font-family: var(--font-heading);
-      text-decoration: none;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      box-shadow: 0 10px 25px rgba(217, 119, 54, 0.4);
-      transition: all 0.3s ease;
-    }
-    .rent_btn:hover {
-      opacity: 0.95;
-      transform: translateY(-2px);
+    @media (min-width: 768px) {
+      .rent_card_main {
+        border-radius: 24px;
+      }
+      .rent_point_box {
+        border-radius: 14px;
+      }
     }
   `}</style>
 
   <div className="rent_container">
-    
     {/* Título H2 */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2,
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' 
-          ? 'Alquiler de cuatrimotos (ATV) en San Miguel de Allende' 
-          : 'ATV rentals in San Miguel de Allende'}
+    <div style={{ textAlign: 'center', marginBottom: 'clamp(2.25rem, 5vw, 3.5rem)', boxSizing: 'border-box' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        Renta de cuatrimotos en San Miguel de Allende
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
     </div>
 
-    {/* Contenedor Principal (Tarjeta Estilizada) */}
+    {/* Contenedor Principal */}
     <div className="rent_card_main">
-      
       {/* Párrafo Introductorio */}
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.9)',
-        fontSize: '17px',
-        lineHeight: '29px',
-        margin: '0 0 2rem 0',
-        wordBreak: 'break-word',
-        textAlign: 'center'
-      }}>
-        {lang === 'es' ? (
-          <>
-            Si prefieres conducir de forma independiente o deseas mayor flexibilidad durante tu estancia, ofrecemos opciones especializadas para el <a href="https://www.gueytours.com/atv-rentals" className="rent_link">alquiler de ATV </a> en San Miguel de Allende:
-          </>
-        ) : (
-          <>
-            If you prefer driving independently or want extra flexibility during your stay, we offer specialized options for <a href="https://www.gueytours.com/atv-rentals" className="rent_link">ATV rentals</a> San Miguel de Allende:
-          </>
-        )}
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.9)',
+          fontSize: '17px',
+          lineHeight: '30px',
+          margin: 0,
+          wordBreak: 'break-word',
+          textAlign: 'left'
+        }}
+      >
+        Si ya conoces la región y prefieres marcar tu propio ritmo sin itinerario fijo, también ponemos a tu alcance nuestro servicio de renta cuatrimotos San Miguel de allende (modalidad de renta de ATV).
       </p>
 
-      {/* Grid de Opciones (Tarjetas Modernas) */}
-      <div className="rent_grid_options">
-        
-        {/* Opción 1: Autoguiado */}
-        <div className="rent_option_box">
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.2rem',
-            color: '#fff',
-            margin: '0 0 0.75rem 0',
-            textTransform: 'uppercase'
-          }}>
-            {lang === 'es' ? 'Alquiler de ATV autoguiado' : 'Self-Guided ATV Rentals'}
-          </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontSize: '15px',
-            lineHeight: '24px',
-            color: 'rgba(255, 255, 255, 0.8)',
-            margin: 0
-          }}>
-            {lang === 'es' 
-              ? 'Ideal para conductores experimentados que desean explorar senderos designados a su propio ritmo.' 
-              : 'Ideal for experienced riders who want to explore designated trails at their own speed.'}
+      {/* Bloques de Contenido */}
+      <div className="rent_points_stack">
+        <div className="rent_point_box">
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            A diferencia de una excursión en cuatrimoto guiada (donde nosotros planificamos la ruta y te acompañamos paso a paso), la renta te permite explorar de manera independiente por el tiempo contratado.
           </p>
         </div>
 
-        {/* Opción 2: Guiado */}
-        <div className="rent_option_box">
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.2rem',
-            color: '#fff',
-            margin: '0 0 0.75rem 0',
-            textTransform: 'uppercase'
-          }}>
-            {lang === 'es' ? 'Aventura guiada en ATV' : 'Guided ATV Adventure'}
-          </h3>
-          <p style={{
-            fontFamily: 'sans-serif',
-            fontSize: '15px',
-            lineHeight: '24px',
-            color: 'rgba(255, 255, 255, 0.8)',
-            margin: 0
-          }}>
-            {lang === 'es' 
-              ? 'La elección perfecta si quieres que un guía local experimentado abra el camino mientras comparte historia y lugares secretos.' 
-              : 'The perfect choice if you want an experienced local guide to lead the way while sharing local history and secret spots.'}
+        <div className="rent_point_box">
+          <p
+            style={{
+              fontFamily: 'sans-serif',
+              fontStyle: 'normal',
+              fontWeight: '400',
+              color: 'rgba(255, 255, 255, 0.85)',
+              fontSize: '17px',
+              lineHeight: '30px',
+              margin: 0,
+              wordBreak: 'break-word'
+            }}
+          >
+            Solo debes considerar el respeto a las zonas permitidas, el cuidado responsable de la unidad y el uso obligatorio del equipo de seguridad que te entregamos al iniciar.
           </p>
         </div>
-
       </div>
-
-      {/* Párrafo Intermedio y Final Integrados */}
-      <div style={{ textAlign: 'center', marginTop: '2.5rem' }}>
-        <p style={{
-          fontFamily: 'sans-serif',
-          fontStyle: 'normal',
-          fontWeight: '400',
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '17px',
-          lineHeight: '29px',
-          margin: '0 0 1rem 0',
-          wordBreak: 'break-word'
-        }}>
-          {lang === 'es'
-            ? 'Todos nuestros vehículos todo terreno reciben un mantenimiento riguroso para garantizar potencia, seguridad y un manejo óptimo en cualquier terreno.'
-            : 'All our all-terrain vehicles receive rigorous maintenance to guarantee power, safety, and optimal handling across all terrains.'}
-        </p>
-
-        <p style={{
-          fontFamily: 'sans-serif',
-          fontStyle: 'normal',
-          fontWeight: '400',
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '17px',
-          lineHeight: '29px',
-          margin: 0,
-          wordBreak: 'break-word'
-        }}>
-          {lang === 'es'
-            ? 'Contáctanos para conocer más sobre nuestros paquetes de alquiler de ATV.'
-            : 'Contact us to learn more about our ATV rentals packages.'}
-        </p>
-      </div>
-
     </div>
-
-    {/* Botón Global Inferior */}
-    <div style={{ textAlign: 'center', marginTop: '4rem', boxSizing: 'border-box' }}>
-      <a
-        href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="rent_btn"
-      >
-        {lang === 'es' ? 'Contacta con nosotros' : 'Contact us'}
-      </a>
-    </div>
-
   </div>
 </section>
 {/* Fin de section rent */}
