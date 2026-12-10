@@ -164,9 +164,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Inicio de section: ¿Qué puedes conocer en un tour por Guanajuato? */}
 <section
   style={{
-    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    padding: 'clamp(3.5rem, 6vw, 5.5rem) clamp(1rem, 3vw, 1.5rem)',
     marginTop: '3rem',
-    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
+    backgroundColor: '#0b0b0b',
     color: '#ffffff',
     fontFamily: 'sans-serif',
     position: 'relative',
@@ -175,235 +175,242 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     width: '100%'
   }}
 >
+  {/* Imagen de fondo con alt y title */}
+  <img
+    src="/images/SEO-ES/Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours.webp"
+    alt="Fotografía de una chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
+    title="Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
+    style={{
+      position: 'absolute',
+      inset: 0,
+      width: '100%',
+      height: '100%',
+      objectFit: 'cover',
+      objectPosition: 'center',
+      zIndex: 0,
+      pointerEvents: 'none',
+      boxSizing: 'border-box'
+    }}
+  />
+
+  {/* Capa oscura para garantizar contraste y legibilidad */}
   <div
     style={{
-      maxWidth: '1160px',
+      position: 'absolute',
+      inset: 0,
+      background:
+        'linear-gradient(180deg, rgba(11, 11, 11, 0.84) 0%, rgba(11, 11, 11, 0.78) 50%, rgba(11, 11, 11, 0.88) 100%)',
+      zIndex: 1,
+      pointerEvents: 'none',
+      boxSizing: 'border-box'
+    }}
+  />
+
+  {/* Contenido principal encima de la imagen */}
+  <div
+    style={{
+      position: 'relative',
+      zIndex: 2,
+      maxWidth: '1040px',
       margin: '0 auto',
       width: '100%',
       boxSizing: 'border-box'
     }}
   >
+    <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 2.95rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        ¿Qué puedes conocer en un tour por Guanajuato?
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.5rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.9)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: 1.8,
+          margin: '0 auto',
+          maxWidth: '840px'
+        }}
+      >
+        Al elegir nuestras excursiones en Guanajuato, accedes a rincones únicos que pocos viajeros llegan a explorar por cuenta propia:
+      </p>
+    </div>
+
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
-        gap: 'clamp(2rem, 4vw, 3.5rem)',
-        alignItems: 'start',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
+        gap: '1.5rem',
         width: '100%',
         boxSizing: 'border-box'
       }}
     >
-      {/* Columna izquierda: Imagen lateral */}
+      {/* Punto 1 */}
       <div
         style={{
-          minWidth: 0,
+          background: 'rgba(11, 11, 11, 0.72)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '1.5rem',
           boxSizing: 'border-box',
-          borderRadius: '16px',
-          overflow: 'hidden',
-          border: '1px solid rgba(217, 119, 54, 0.32)',
-          boxShadow: '0 15px 35px rgba(0,0,0,0.5)'
+          minWidth: 0
         }}
       >
-        <img
-          src="/images/SEO-ES/Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours.webp
-          alt="Fotografía de una chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
-          title="Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
-          style={{
-            display: 'block',
-            width: '100%',
-            height: 'clamp(280px, 48vw, 520px)',
-            objectFit: 'cover',
-            boxSizing: 'border-box'
-          }}
-        />
-      </div>
-
-      {/* Columna derecha: H2, introducción y puntos */}
-      <div
-        style={{
-          minWidth: 0,
-          boxSizing: 'border-box'
-        }}
-      >
-        <h2
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.85rem, 3.8vw, 2.85rem)',
-            color: '#d97736',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            margin: '0 0 1rem 0',
-            lineHeight: 1.18
-          }}
-        >
-          ¿Qué puedes conocer en un tour por Guanajuato?
-        </h2>
         <div
           style={{
-            width: '76px',
-            height: '3px',
-            background: 'var(--orange, #d97736)',
-            margin: '0 0 1.5rem 0',
-            boxShadow: '0 0 12px var(--orange, #d97736)'
+            color: '#d97736',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.5rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
           }}
-        />
-
+        >
+          Paisajes naturales:
+        </div>
         <p
           style={{
-            fontFamily: 'sans-serif',
-            fontStyle: 'normal',
-            fontWeight: '400',
             color: 'rgba(255, 255, 255, 0.88)',
-            fontSize: 'clamp(1rem, 2vw, 18px)',
-            lineHeight: 1.8,
-            margin: '0 0 2rem 0'
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
           }}
         >
-          Al elegir nuestras excursiones en Guanajuato, accedes a rincones únicos que pocos viajeros llegan a explorar por cuenta propia:
+          Miradores panorámicos, cañadas y los alrededores de la Presa Allende.
         </p>
+      </div>
 
+      {/* Punto 2 */}
+      <div
+        style={{
+          background: 'rgba(11, 11, 11, 0.72)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '1.5rem',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
         <div
           style={{
-            display: 'flex',
-            flexDirection: 'column',
-            gap: '1.25rem',
-            boxSizing: 'border-box'
+            color: '#d97736',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.5rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
           }}
         >
-          {/* Punto 1 */}
-          <div
-            style={{
-              paddingBottom: '1.25rem',
-              borderBottom: '1px solid rgba(217, 119, 54, 0.22)',
-              boxSizing: 'border-box'
-            }}
-          >
-            <div
-              style={{
-                color: '#d97736',
-                fontSize: '1.2rem',
-                fontWeight: '400',
-                textTransform: 'uppercase',
-                letterSpacing: '0.03em',
-                margin: '0 0 0.45rem 0',
-                fontFamily: 'var(--font-heading)',
-                lineHeight: 1.3
-              }}
-            >
-              Paisajes naturales:
-            </div>
-            <p
-              style={{
-                color: 'rgba(255, 255, 255, 0.84)',
-                fontSize: '1rem',
-                lineHeight: 1.65,
-                margin: 0
-              }}
-            >
-              Miradores panorámicos, cañadas y los alrededores de la Presa Allende.
-            </p>
-          </div>
-
-          {/* Punto 2 */}
-          <div
-            style={{
-              paddingBottom: '1.25rem',
-              borderBottom: '1px solid rgba(217, 119, 54, 0.22)',
-              boxSizing: 'border-box'
-            }}
-          >
-            <div
-              style={{
-                color: '#d97736',
-                fontSize: '1.2rem',
-                fontWeight: '400',
-                textTransform: 'uppercase',
-                letterSpacing: '0.03em',
-                margin: '0 0 0.45rem 0',
-                fontFamily: 'var(--font-heading)',
-                lineHeight: 1.3
-              }}
-            >
-              Caminos y zonas de aventura:
-            </div>
-            <p
-              style={{
-                color: 'rgba(255, 255, 255, 0.84)',
-                fontSize: '1rem',
-                lineHeight: 1.65,
-                margin: 0
-              }}
-            >
-              Senderos de terracería, veredas rocosas y tramos con lodo ideales para disfrutar la conducción.
-            </p>
-          </div>
-
-          {/* Punto 3 */}
-          <div
-            style={{
-              paddingBottom: '1.25rem',
-              borderBottom: '1px solid rgba(217, 119, 54, 0.22)',
-              boxSizing: 'border-box'
-            }}
-          >
-            <div
-              style={{
-                color: '#d97736',
-                fontSize: '1.2rem',
-                fontWeight: '400',
-                textTransform: 'uppercase',
-                letterSpacing: '0.03em',
-                margin: '0 0 0.45rem 0',
-                fontFamily: 'var(--font-heading)',
-                lineHeight: 1.3
-              }}
-            >
-              Pueblos y destinos turísticos:
-            </div>
-            <p
-              style={{
-                color: 'rgba(255, 255, 255, 0.84)',
-                fontSize: '1rem',
-                lineHeight: 1.65,
-                margin: 0
-              }}
-            >
-              Recorridos que conectan la riqueza cultural de San Miguel de Allende con sus comunidades y vestigios históricos cercanos.
-            </p>
-          </div>
-
-          {/* Punto 4 */}
-          <div
-            style={{
-              boxSizing: 'border-box'
-            }}
-          >
-            <div
-              style={{
-                color: '#d97736',
-                fontSize: '1.2rem',
-                fontWeight: '400',
-                textTransform: 'uppercase',
-                letterSpacing: '0.03em',
-                margin: '0 0 0.45rem 0',
-                fontFamily: 'var(--font-heading)',
-                lineHeight: 1.3
-              }}
-            >
-              Experiencias diferentes a los recorridos tradicionales:
-            </div>
-            <p
-              style={{
-                color: 'rgba(255, 255, 255, 0.84)',
-                fontSize: '1rem',
-                lineHeight: 1.65,
-                margin: 0
-              }}
-            >
-              Deja atrás las caminatas habituales y vive experiencias en Guanajuato llenas de emoción, aire fresco y contacto real con el entorno.
-            </p>
-          </div>
+          Caminos y zonas de aventura:
         </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.88)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Senderos de terracería, veredas rocosas y tramos con lodo ideales para disfrutar la conducción.
+        </p>
+      </div>
+
+      {/* Punto 3 */}
+      <div
+        style={{
+          background: 'rgba(11, 11, 11, 0.72)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '1.5rem',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#d97736',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.5rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Pueblos y destinos turísticos:
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.88)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Recorridos que conectan la riqueza cultural de San Miguel de Allende con sus comunidades y vestigios históricos cercanos.
+        </p>
+      </div>
+
+      {/* Punto 4 */}
+      <div
+        style={{
+          background: 'rgba(11, 11, 11, 0.72)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '1.5rem',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#d97736',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.5rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Experiencias diferentes a los recorridos tradicionales:
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.88)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Deja atrás las caminatas habituales y vive experiencias en Guanajuato llenas de emoción, aire fresco y contacto real con el entorno.
+        </p>
       </div>
     </div>
   </div>
