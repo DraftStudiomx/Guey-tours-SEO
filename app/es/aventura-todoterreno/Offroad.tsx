@@ -1888,161 +1888,162 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
-      <section
-        id="faq"
+         {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
+<section
+  id="faq"
+  style={{
+    background: 'var(--dark)',
+    padding: '6rem 0 4rem 0',
+    position: 'relative',
+  }}
+>
+  {/* Fondo con brillo sutil */}
+  <div
+    style={{
+      position: 'absolute',
+      top: '50%',
+      left: '50%',
+      transform: 'translate(-50%, -50%)',
+      width: '600px',
+      height: '600px',
+      background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
+      pointerEvents: 'none',
+    }}
+  />
+
+  <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
+    {/* Encabezado */}
+    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+      <div
         style={{
-          background: 'var(--dark)',
-          padding: '6rem 0 4rem 0',
-          position: 'relative',
+          fontFamily: 'var(--font-heading)',
+          color: 'var(--orange)',
+          fontSize: '0.85rem',
+          letterSpacing: '0.3em',
+          textTransform: 'uppercase',
+          marginBottom: '0.5rem',
         }}
       >
-        {/* Fondo con brillo sutil */}
-        <div style={{
-          position: 'absolute',
-          top: '50%',
-          left: '50%',
-          transform: 'translate(-50%, -50%)',
-          width: '600px',
-          height: '600px',
-          background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
-          pointerEvents: 'none',
-        }} />
+        ——— ¿Tienes preguntas? ———
+      </div>
+      <h2 className="section-heading">PREGUNTAS FRECUENTES</h2>
+      <div className="section-divider" style={{ marginTop: '1rem' }} />
+    </div>
 
-        <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
+    {/* Acordeón de Preguntas */}
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+      {[
+        {
+          question: '¿Qué incluye una aventura todoterreno con Guey Tours?',
+          answer:
+            'Nuestros recorridos y rentas incluyen unidades de último modelo en óptimas condiciones, cascos y equipo de seguridad certificado, seguro de gastos médicos, inducción básica de manejo y, en nuestros tours guiados, acompañamiento de guías bilingües con fotos de cortesía.',
+        },
+        {
+          question: '¿Necesito experiencia previa para conducir un vehículo todoterreno?',
+          answer:
+            'No es necesario contar con experiencia previa. Antes de iniciar tu ruta, nuestro equipo te brinda una capacitación clara sobre el funcionamiento de la unidad y te acompaña para que disfrutes el recorrido con total confianza y seguridad.',
+        },
+        {
+          question: '¿Cuál es la diferencia entre elegir una cuatrimoto o un vehículo lado a lado?',
+          answer:
+            'La cuatrimoto ofrece una conducción individual más ágil y deportiva, mientras que los vehículos lado a lado (Side-by-Side) permiten viajar de 2 a 4 personas juntas con volante tipo automóvil, cinturones de seguridad y mayor comodidad para compartir la experiencia en grupo.',
+        },
+        {
+          question: '¿Cómo puedo reservar mi tour o renta todoterreno en San Miguel de Allende?',
+          answer:
+            'Puedes apartar tu fecha directamente en nuestro sitio web o comunicarte con nosotros en nuestro horario de atención de 9:00 a. m. a 5:00 p. m. todos los días. Aceptamos pagos en efectivo, tarjeta y transferencia bancaria.',
+        },
+      ].map((faq, i) => {
+        const isOpen = openIndex === i
 
-          {/* Encabezado */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div style={{
-              fontFamily: 'var(--font-heading)',
-              color: 'var(--orange)',
-              fontSize: '0.85rem',
-              letterSpacing: '0.3em',
-              textTransform: 'uppercase',
-              marginBottom: '0.5rem',
-            }}>
-              ——— {lang === 'en' ? 'Got questions?' : '¿Tienes preguntas?'} ———
+        return (
+          <div
+            key={i}
+            style={{
+              background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
+              border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
+              transition: 'background 0.3s, border-color 0.3s',
+            }}
+          >
+            <button
+              onClick={() => toggle(i)}
+              aria-expanded={isOpen}
+              style={{
+                width: '100%',
+                background: 'none',
+                border: 'none',
+                cursor: 'pointer',
+                padding: '1.4rem 1.75rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '1rem',
+                textAlign: 'left',
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: 700,
+                  fontSize: '1rem',
+                  letterSpacing: '0.02em',
+                  color: isOpen ? 'var(--orange)' : 'white',
+                  transition: 'color 0.3s',
+                  lineHeight: 1.4,
+                }}
+              >
+                {faq.question}
+              </span>
+
+              <span
+                style={{
+                  flexShrink: 0,
+                  width: 28,
+                  height: 28,
+                  borderRadius: '50%',
+                  border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
+                  fontSize: '1.2rem',
+                  lineHeight: 1,
+                  transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
+                  transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
+                  fontWeight: 300,
+                }}
+              >
+                +
+              </span>
+            </button>
+
+            <div
+              style={{
+                overflow: 'hidden',
+                maxHeight: isOpen ? '400px' : '0',
+                transition: 'max-height 0.4s ease',
+              }}
+            >
+              <p
+                style={{
+                  color: 'rgba(255,255,255,0.7)',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.75,
+                  padding: '0 1.75rem 1.5rem',
+                  margin: 0,
+                  fontFamily: 'var(--font-body)',
+                }}
+              >
+                {faq.answer}
+              </p>
             </div>
-            <h2 className="section-heading">
-              {lang === 'en' ? 'FREQUENTLY ASKED QUESTIONS' : 'PREGUNTAS FRECUENTES'}
-            </h2>
-            <div className="section-divider" style={{ marginTop: '1rem' }} />
           </div>
-
-          {/* Acordeón de Preguntas */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-            {[
-              {
-                q_en: 'Do I need prior driving experience to join an off-road tour?',
-                q_es: '¿Necesito experiencia previa en conducción para participar en una excursión todoterreno?',
-                a_en: 'No previous experience is required! Before starting the tour, our expert guides provide a comprehensive safety briefing and hands-on instructions so you can handle our off-road vehicles with complete confidence.',
-                a_es: '¡No se requiere experiencia previa! Antes de comenzar el recorrido, nuestros guías expertos ofrecen una charla de seguridad completa e instrucciones prácticas para que puedas manejar nuestros vehículos todoterreno con total confianza.',
-              },
-              {
-                q_en: 'What should I wear for an off-road adventure in San Miguel de Allende?',
-                q_es: '¿Qué debería ponerme para una aventura todoterreno en San Miguel de Allende?',
-                a_en: 'We recommend wearing comfortable long pants, closed-toe shoes (like sneakers or hiking boots), and sunglasses. Dust and mud are part of the fun, so bring clothes you dont mind getting a little dirty!',
-                a_es: 'Recomendamos usar pantalones largos y cómodos, calzado cerrado (como zapatillas deportivas o botas de senderismo) y gafas de sol. El polvo y el barro son parte de la diversión, ¡así que trae ropa que no te importe ensuciar un poco!',
-              },
-              {
-                q_en: 'Are your ATV rentals and tour routes safe for international tourists?',
-                q_es: '¿Son seguros para los turistas internacionales sus servicios de alquiler de vehículos todoterreno (ATV) y sus rutas de excursión?',
-                a_en: 'Absolutely. Safety is our top priority at Guey Tours. All our vehicles undergo strict maintenance inspections, and we provide certified helmets, goggles, and full guide support along every route.',
-                a_es: 'Por supuesto. La seguridad es nuestra máxima prioridad en Guey Tours. Todos nuestros vehículos se someten a estrictas revisiones de mantenimiento y proporcionamos cascos y gafas certificados, además de contar con el acompañamiento completo de un guía en todas las rutas.',
-              },
-              {
-                q_en: 'Can I drive a SIDE BY SIDE vehicle with my family?',
-                q_es: '¿Puedo conducir un vehículo tipo «side-by-side» con mi familia?',
-                a_en: 'Yes! Our SIDE BY SIDE vehicles are designed for multi-passenger comfort and safety, making them the perfect choice for families or groups of friends who want to enjoy an off-road tour together.',
-                a_es: '¡Sí! Nuestros vehículos SIDE BY SIDE están diseñados para la comodidad y seguridad de varios pasajeros, lo que los convierte en la opción perfecta para familias o grupos de amigos que quieren disfrutar juntos de un recorrido todoterreno.',
-              },
-            ].map((faq, i) => {
-              const isOpen = openIndex === i
-              const question = lang === 'es' ? faq.q_es : faq.q_en
-              const answer = lang === 'es' ? faq.a_es : faq.a_en
-
-              return (
-                <div
-                  key={i}
-                  style={{
-                    background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
-                    border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
-                    transition: 'background 0.3s, border-color 0.3s',
-                  }}
-                >
-                  <button
-                    onClick={() => toggle(i)}
-                    aria-expanded={isOpen}
-                    style={{
-                      width: '100%',
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      padding: '1.4rem 1.75rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      gap: '1rem',
-                      textAlign: 'left',
-                    }}
-                  >
-                    <span style={{
-                      fontFamily: 'var(--font-heading)',
-                      fontWeight: 700,
-                      fontSize: '1rem',
-                      letterSpacing: '0.02em',
-                      color: isOpen ? 'var(--orange)' : 'white',
-                      transition: 'color 0.3s',
-                      lineHeight: 1.4,
-                    }}>
-                      {question}
-                    </span>
-
-                    <span style={{
-                      flexShrink: 0,
-                      width: 28,
-                      height: 28,
-                      borderRadius: '50%',
-                      border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
-                      fontSize: '1.2rem',
-                      lineHeight: 1,
-                      transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
-                      transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
-                      fontWeight: 300,
-                    }}>
-                      +
-                    </span>
-                  </button>
-
-                  <div style={{
-                    overflow: 'hidden',
-                    maxHeight: isOpen ? '400px' : '0',
-                    transition: 'max-height 0.4s ease',
-                  }}>
-                    <p style={{
-                      color: 'rgba(255,255,255,0.7)',
-                      fontSize: '0.95rem',
-                      lineHeight: 1.75,
-                      padding: '0 1.75rem 1.5rem',
-                      margin: 0,
-                      fontFamily: 'var(--font-body)',
-                    }}>
-                      {answer}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-        </div>
-      </section>
-
-          {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
+        )
+      })}
+    </div>
+  </div>
+</section>
+{/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
 
           
 
@@ -2281,34 +2282,34 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do I need prior driving experience to join an off-road tour?",
+          "name": "¿Qué incluye una aventura todoterreno con Guey Tours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No previous experience is required! Before starting the tour, our expert guides provide a comprehensive safety briefing and hands-on instructions so you can handle our off-road vehicles with complete confidence."
+            "text": "Nuestros recorridos y rentas incluyen unidades de último modelo en óptimas condiciones, cascos y equipo de seguridad certificado, seguro de gastos médicos, inducción básica de manejo y, en nuestros tours guiados, acompañamiento de guías bilingües con fotos de cortesía."
           }
         },
         {
           "@type": "Question",
-          "name": "What should I wear for an off-road adventure in San Miguel de Allende?",
+          "name": "¿Necesito experiencia previa para conducir un vehículo todoterreno?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We recommend wearing comfortable long pants, closed-toe shoes (like sneakers or hiking boots), and sunglasses. Dust and mud are part of the fun, so bring clothes you don't mind getting a little dirty!"
+            "text": "No es necesario contar con experiencia previa. Antes de iniciar tu ruta, nuestro equipo te brinda una capacitación clara sobre el funcionamiento de la unidad y te acompaña para que disfrutes el recorrido con total confianza y seguridad."
           }
         },
         {
           "@type": "Question",
-          "name": "Are your ATV rentals and tour routes safe for international tourists?",
+          "name": "¿Cuál es la diferencia entre elegir una cuatrimoto o un vehículo lado a lado?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely. Safety is our top priority at Guey Tours. All our vehicles undergo strict maintenance inspections, and we provide certified helmets, goggles, and full guide support along every route."
+            "text": "La cuatrimoto ofrece una conducción individual más ágil y deportiva, mientras que los vehículos lado a lado (Side-by-Side) permiten viajar de 2 a 4 personas juntas con volante tipo automóvil, cinturones de seguridad y mayor comodidad para compartir la experiencia en grupo."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I drive a SIDE BY SIDE vehicle with my family?",
+          "name": "¿Cómo puedo reservar mi tour o renta todoterreno en San Miguel de Allende?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes! Our SIDE BY SIDE vehicles are designed for multi-passenger comfort and safety, making them the perfect choice for families or groups of friends who want to enjoy an off-road tour together."
+            "text": "Puedes apartar tu fecha directamente en nuestro sitio web o comunicarte con nosotros en nuestro horario de atención de 9:00 a. m. a 5:00 p. m. todos los días. Aceptamos pagos en efectivo, tarjeta y transferencia bancaria."
           }
         }
       ]
