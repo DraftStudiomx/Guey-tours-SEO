@@ -608,7 +608,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       line-height: 1.15;
       letter-spacing: 0.03em;
       text-transform: uppercase;
-      color: var(--gt-gto-ed-text);
+      color: #d97736;
       margin: 0 0 1.25rem 0;
       overflow-wrap: break-word;
     }
