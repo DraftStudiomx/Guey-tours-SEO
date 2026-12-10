@@ -985,7 +985,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
     padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
     marginTop: '3rem',
     background: 'linear-gradient(180deg, rgba(217, 119, 54, 0.03) 0%, #0b0b0b 100%)',
-    color: '#fff',
+    color: '#ffffffd9',
     fontFamily: 'sans-serif',
     position: 'relative',
     boxSizing: 'border-box',
