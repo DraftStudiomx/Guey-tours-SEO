@@ -1791,6 +1791,99 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* FIN SECTION 5 */}
 
 
+
+          {/* Inicio de section: Reserva tu experiencia todoterreno CTA */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.06) 100%)',
+    color: '#ffffff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '960px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
+    <div
+      style={{
+        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.08) 100%)',
+        border: '1px solid rgba(217, 119, 54, 0.35)',
+        borderRadius: '20px',
+        padding: 'clamp(2rem, 4.5vw, 3.5rem) clamp(1.35rem, 3.5vw, 3rem)',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        textAlign: 'center',
+        boxSizing: 'border-box',
+        minWidth: 0
+      }}
+    >
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 2.85rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        Reserva tu experiencia todoterreno
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.75rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.88)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: 1.8,
+          margin: '0 auto 2.25rem auto',
+          maxWidth: '760px'
+        }}
+      >
+        Atrévete a descubrir San Miguel de Allende sobre ruedas y vive un día lleno de adrenalina y paisajes únicos. Elige tu ruta favorita y asegura tu lugar hoy mismo.
+      </p>
+      <a
+        href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange, #d97736)',
+          color: '#ffffff',
+          padding: '0.9rem 2rem',
+          borderRadius: '10px',
+          textDecoration: 'none',
+          fontWeight: 'bold',
+          fontSize: '1rem',
+          letterSpacing: '0.03em',
+          boxShadow: '0 6px 18px rgba(217, 119, 54, 0.35)',
+          boxSizing: 'border-box'
+        }}
+      >
+        Reserva aquí
+      </a>
+    </div>
+  </div>
+</section>
+{/* Fin de section: Reserva tu experiencia todoterreno CTA */}
           
 
 
