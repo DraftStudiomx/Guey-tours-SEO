@@ -486,193 +486,188 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 >
   <div
     style={{
-      maxWidth: '1100px',
+      maxWidth: '1140px',
       margin: '0 auto',
       width: '100%',
       boxSizing: 'border-box'
     }}
   >
-    {/* Título H2 */}
-    <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-      <h2
-        style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(1.85rem, 4vw, 3rem)',
-          color: '#d97736',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: '0 0 1rem 0',
-          lineHeight: 1.2
-        }}
-      >
-        Renta de vehículos todoterreno para recorrer Guanajuato
-      </h2>
-      <div
-        style={{
-          width: '80px',
-          height: '3px',
-          background: 'var(--orange, #d97736)',
-          margin: '0 auto',
-          boxShadow: '0 0 12px var(--orange, #d97736)'
-        }}
-      />
-    </div>
-
-    {/* Párrafos introductorios */}
-    <div
-      style={{
-        background: 'rgba(255, 255, 255, 0.02)',
-        borderLeft: '4px solid var(--orange, #d97736)',
-        borderRadius: '0 16px 16px 0',
-        padding: 'clamp(1.4rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
-        marginBottom: '3.5rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-        backdropFilter: 'blur(10px)',
-        boxSizing: 'border-box'
-      }}
-    >
-      <p
-        style={{
-          fontFamily: 'sans-serif',
-          fontStyle: 'normal',
-          fontWeight: '400',
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: 'clamp(1rem, 2vw, 18px)',
-          lineHeight: 1.8,
-          margin: '0 0 1.5rem 0'
-        }}
-      >
-        Además de nuestras excursiones guiadas, ponemos a tu disposición la renta de vehículos todoterreno para que explores a tu propio ritmo en San Miguel de Allende.
-      </p>
-      <p
-        style={{
-          fontFamily: 'sans-serif',
-          fontStyle: 'normal',
-          fontWeight: '400',
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: 'clamp(1rem, 2vw, 18px)',
-          lineHeight: 1.8,
-          margin: 0
-        }}
-      >
-        Este servicio está pensado tanto para viajeros que buscan independencia como para grupos de amigos o familias que desean compartir una actividad distinta durante su escapada de fin de semana.
-      </p>
-    </div>
-
-    {/* Cuadrícula de opciones */}
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
-        gap: '2rem',
-        boxSizing: 'border-box',
-        width: '100%'
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
+        gap: 'clamp(2rem, 4vw, 3.5rem)',
+        alignItems: 'start',
+        width: '100%',
+        boxSizing: 'border-box'
       }}
     >
-      {/* Opción 01 */}
+      {/* Columna izquierda: Título H2 arriba y párrafos abajo */}
       <div
         style={{
-          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-          border: '1px solid rgba(217, 119, 54, 0.32)',
-          borderRadius: '16px',
-          padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-          boxSizing: 'border-box',
-          minWidth: 0
+          minWidth: 0,
+          boxSizing: 'border-box'
         }}
       >
-        <div>
-          <span
+        <h2
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.85rem, 3.8vw, 2.85rem)',
+            color: '#d97736',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 1rem 0',
+            lineHeight: 1.18
+          }}
+        >
+          Renta de vehículos todoterreno para recorrer Guanajuato
+        </h2>
+        <div
+          style={{
+            width: '72px',
+            height: '3px',
+            background: 'var(--orange, #d97736)',
+            margin: '0 0 1.75rem 0',
+            boxShadow: '0 0 12px var(--orange, #d97736)'
+          }}
+        />
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: 'clamp(1rem, 2vw, 18px)',
+            lineHeight: 1.8,
+            margin: '0 0 1.25rem 0'
+          }}
+        >
+          Además de nuestras excursiones guiadas, ponemos a tu disposición la renta de vehículos todoterreno para que explores a tu propio ritmo en San Miguel de Allende.
+        </p>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: 'clamp(1rem, 2vw, 18px)',
+            lineHeight: 1.8,
+            margin: 0
+          }}
+        >
+          Este servicio está pensado tanto para viajeros que buscan independencia como para grupos de amigos o familias que desean compartir una actividad distinta durante su escapada de fin de semana.
+        </p>
+      </div>
+
+      {/* Columna derecha: Bloques sin H3 */}
+      <div
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.5rem',
+          minWidth: 0,
+          boxSizing: 'border-box'
+        }}
+      >
+        {/* Bloque 01 */}
+        <div
+          style={{
+            background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+            border: '1px solid rgba(217, 119, 54, 0.32)',
+            borderRadius: '16px',
+            padding: 'clamp(1.5rem, 3vw, 2rem)',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <div
             style={{
               display: 'inline-block',
-              padding: '0.3rem 0.8rem',
+              padding: '0.25rem 0.75rem',
               background: 'rgba(217, 119, 54, 0.15)',
               color: 'var(--orange, #d97736)',
               borderRadius: '20px',
-              fontSize: '0.8rem',
+              fontSize: '0.78rem',
               fontWeight: 'bold',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
-              marginBottom: '1rem',
+              marginBottom: '0.75rem',
               border: '1px solid rgba(217, 119, 54, 0.4)'
             }}
           >
             Opción 01
-          </span>
-          <h3
+          </div>
+          <div
             style={{
-              color: '#fff',
-              fontSize: '1.35rem',
-              margin: '0 0 1rem 0',
-              fontFamily: 'var(--font-heading)'
+              color: '#ffffff',
+              fontSize: '1.25rem',
+              fontWeight: '700',
+              margin: '0 0 0.75rem 0',
+              fontFamily: 'var(--font-heading)',
+              lineHeight: 1.3
             }}
           >
             ¿Qué incluye?
-          </h3>
+          </div>
           <p
             style={{
               color: 'rgba(255, 255, 255, 0.8)',
               fontSize: '1rem',
-              lineHeight: 1.6,
+              lineHeight: 1.65,
               margin: 0
             }}
           >
             Unidades de último modelo con mantenimiento riguroso, cascos certificados, equipo de protección y seguro de gastos médicos.
           </p>
         </div>
-      </div>
 
-      {/* Opción 02 */}
-      <div
-        style={{
-          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-          border: '1px solid rgba(217, 119, 54, 0.32)',
-          borderRadius: '16px',
-          padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
-          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-          display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'space-between',
-          boxSizing: 'border-box',
-          minWidth: 0
-        }}
-      >
-        <div>
-          <span
+        {/* Bloque 02 */}
+        <div
+          style={{
+            background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+            border: '1px solid rgba(217, 119, 54, 0.32)',
+            borderRadius: '16px',
+            padding: 'clamp(1.5rem, 3vw, 2rem)',
+            boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+            boxSizing: 'border-box',
+            minWidth: 0
+          }}
+        >
+          <div
             style={{
               display: 'inline-block',
-              padding: '0.3rem 0.8rem',
+              padding: '0.25rem 0.75rem',
               background: 'rgba(217, 119, 54, 0.15)',
               color: 'var(--orange, #d97736)',
               borderRadius: '20px',
-              fontSize: '0.8rem',
+              fontSize: '0.78rem',
               fontWeight: 'bold',
               textTransform: 'uppercase',
               letterSpacing: '0.05em',
-              marginBottom: '1rem',
+              marginBottom: '0.75rem',
               border: '1px solid rgba(217, 119, 54, 0.4)'
             }}
           >
             Opción 02
-          </span>
-          <h3
+          </div>
+          <div
             style={{
-              color: '#fff',
-              fontSize: '1.35rem',
-              margin: '0 0 1rem 0',
-              fontFamily: 'var(--font-heading)'
+              color: '#ffffff',
+              fontSize: '1.25rem',
+              fontWeight: '700',
+              margin: '0 0 0.75rem 0',
+              fontFamily: 'var(--font-heading)',
+              lineHeight: 1.3
             }}
           >
             Opciones para cada estilo:
-          </h3>
+          </div>
           <p
             style={{
               color: 'rgba(255, 255, 255, 0.8)',
               fontSize: '1rem',
-              lineHeight: 1.6,
+              lineHeight: 1.65,
               margin: 0
             }}
           >
@@ -691,6 +686,167 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* Fin de section: Renta de vehículos todoterreno para recorrer Guanajuato */}
+
+
+{/* Inicio de section: Conoce Guanajuato desde una perspectiva diferente */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
+    color: '#ffffff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '1100px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
+    {/* Imagen superior con alt y title */}
+    <div
+      style={{
+        marginBottom: '2.5rem',
+        borderRadius: '16px',
+        overflow: 'hidden',
+        border: '1px solid rgba(217, 119, 54, 0.32)',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
+      <img
+        src="/images/SEO-ES/Aventura todoterreno por calles de San Miguel de Allende"
+        alt="Fotografía de una aventura todoterreno por calles de San Miguel de Allende"
+        title="Aventura todoterreno por calles de San Miguel de Allende"
+        style={{
+          display: 'block',
+          width: '100%',
+          maxHeight: '460px',
+          objectFit: 'cover',
+          boxSizing: 'border-box'
+        }}
+      />
+    </div>
+
+    {/* Título H2 */}
+    <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 3rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        Conoce Guanajuato desde una perspectiva diferente
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+    </div>
+
+    {/* Párrafos con acento sutil */}
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '1.25rem',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
+      <div
+        style={{
+          padding: '1.25rem 1.5rem',
+          borderLeft: '3px solid rgba(217, 119, 54, 0.7)',
+          background: 'rgba(255, 255, 255, 0.02)',
+          borderRadius: '0 12px 12px 0',
+          boxSizing: 'border-box'
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.88)',
+            fontSize: 'clamp(1rem, 2vw, 18px)',
+            lineHeight: 1.8,
+            margin: 0
+          }}
+        >
+          Nuestras rutas todoterreno te llevan lejos del tráfico para descubrir el lado más auténtico de San Miguel de Allende.
+        </p>
+      </div>
+
+      <div
+        style={{
+          padding: '1.25rem 1.5rem',
+          borderLeft: '3px solid rgba(217, 119, 54, 0.45)',
+          background: 'rgba(255, 255, 255, 0.015)',
+          borderRadius: '0 12px 12px 0',
+          boxSizing: 'border-box'
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: 'clamp(1rem, 2vw, 18px)',
+            lineHeight: 1.8,
+            margin: 0
+          }}
+        >
+          Recorrerás miradores naturales, alrededores de la Presa Allende y vestigios antiguos a los que pocos visitantes llegan.
+        </p>
+      </div>
+
+      <div
+        style={{
+          padding: '1.25rem 1.5rem',
+          borderLeft: '3px solid rgba(217, 119, 54, 0.7)',
+          background: 'rgba(255, 255, 255, 0.02)',
+          borderRadius: '0 12px 12px 0',
+          boxSizing: 'border-box'
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: 'clamp(1rem, 2vw, 18px)',
+            lineHeight: 1.8,
+            margin: 0
+          }}
+        >
+          Ya sea que viajes en pareja, con amigos o en familia, nuestros tours de aventura permiten realizar recorridos acompañados donde cada parada ofrece vistas espectaculares y momentos inolvidables.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* Fin de section: Conoce Guanajuato desde una perspectiva diferente */}          
 
 
           
