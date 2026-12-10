@@ -234,10 +234,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
         
-       {/* INICIO SECTION - TOUR EN CUATRIMOTO EN SAN MIGUEL DE ALLENDE (CON IMAGEN) */}
+      {/* INICIO SECTION - TOUR EN CUATRIMOTO EN SAN MIGUEL DE ALLENDE (BENTO COMPACTO) */}
 <section
   style={{
-    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem)',
+    padding: 'clamp(3rem, 5vw, 4.5rem) clamp(1rem, 3vw, 2rem)',
     background: '#0b0b0b',
     color: '#fff',
     fontFamily: 'sans-serif',
@@ -248,31 +248,33 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   }}
 >
   <style>{`
-    .atv_layout_grid {
+    .atv_bento_grid {
       display: grid;
       grid-template-columns: minmax(0, 1fr);
-      gap: 2.5rem;
-      align-items: start;
+      gap: 1.25rem;
       max-width: 1160px;
       margin: 0 auto;
       box-sizing: border-box;
       width: 100%;
     }
-    @media (min-width: 960px) {
-      .atv_layout_grid {
-        grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr);
-        gap: 2.5rem;
+    @media (min-width: 768px) {
+      .atv_bento_grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
-      .atv_media_sticky {
-        position: sticky;
-        top: 2rem;
+    }
+    @media (min-width: 1024px) {
+      .atv_bento_grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+      .atv_bento_wide {
+        grid-column: span 2;
       }
     }
   `}</style>
 
   <div style={{ maxWidth: '1160px', margin: '0 auto', width: '100%', boxSizing: 'border-box' }}>
     {/* Título H2 y Párrafo Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '3.5rem', boxSizing: 'border-box' }}>
+    <div style={{ textAlign: 'center', marginBottom: '2.5rem', boxSizing: 'border-box' }}>
       <h2
         style={{
           fontFamily: 'var(--font-heading)',
@@ -280,7 +282,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           color: 'var(--orange, #d97736)',
           textTransform: 'uppercase',
           letterSpacing: '0.05em',
-          margin: '0 0 1rem 0',
+          margin: '0 0 0.85rem 0',
           lineHeight: 1.2,
           wordBreak: 'break-word'
         }}
@@ -292,7 +294,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           width: '80px',
           height: '3px',
           background: 'var(--orange, #d97736)',
-          margin: '0 auto 2rem auto',
+          margin: '0 auto 1.5rem auto',
           boxShadow: '0 0 12px var(--orange, #d97736)'
         }}
       />
@@ -313,282 +315,266 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    {/* Layout Diferenciado: Detalles a la izquierda + Imagen enmarcada a la derecha */}
-    <div className="atv_layout_grid">
-      {/* Columna Izquierda: 5 Detalles del Tour */}
+    {/* Imagen Superior Panorámica Compacta */}
+    <div
+      style={{
+        maxWidth: '1160px',
+        margin: '0 auto 2rem auto',
+        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.08) 100%)',
+        border: '1px solid rgba(217, 119, 54, 0.35)',
+        borderRadius: '16px',
+        padding: '0.75rem',
+        boxShadow: '0 14px 32px rgba(0,0,0,0.5)',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
       <div
         style={{
-          display: 'flex',
-          flexDirection: 'column',
-          gap: '1.25rem',
+          borderRadius: '11px',
+          overflow: 'hidden',
+          background: '#000',
           width: '100%',
-          minWidth: 0,
           boxSizing: 'border-box'
         }}
       >
-        {/* 1. ¿Qué incluye? */}
-        <div
+        <img
+          src="/images/SEO-ES/Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto.webp"
+          alt="Foto de una familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
+          title="Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
           style={{
-            background: '#161616',
-            borderRadius: '14px',
-            border: '1px solid rgba(217, 119, 54, 0.28)',
-            borderLeft: '4px solid var(--orange, #d97736)',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0
-          }}
-        >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.25rem',
-              fontWeight: '400',
-              color: 'var(--orange, #d97736)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              margin: '0 0 0.5rem 0',
-              lineHeight: 1.3,
-              wordBreak: 'break-word'
-            }}
-          >
-            ¿Qué incluye?
-          </h3>
-          <p
-            style={{
-              fontFamily: 'sans-serif',
-              fontStyle: 'normal',
-              fontWeight: '400',
-              color: 'rgba(255, 255, 255, 0.85)',
-              fontSize: '17px',
-              lineHeight: '30px',
-              margin: 0,
-              wordBreak: 'break-word'
-            }}
-          >
-            Cuatrimoto de último modelo, casco certificado, equipo de protección, seguro de gastos médicos, agua y fotografías de cortesía tomadas por tu guía.
-          </p>
-        </div>
-
-        {/* 2. Duración */}
-        <div
-          style={{
-            background: '#161616',
-            borderRadius: '14px',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            borderLeft: '4px solid var(--orange, #d97736)',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0
-          }}
-        >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.25rem',
-              fontWeight: '400',
-              color: '#fff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              margin: '0 0 0.5rem 0',
-              lineHeight: 1.3,
-              wordBreak: 'break-word'
-            }}
-          >
-            Duración
-          </h3>
-          <p
-            style={{
-              fontFamily: 'sans-serif',
-              fontStyle: 'normal',
-              fontWeight: '400',
-              color: 'rgba(255, 255, 255, 0.85)',
-              fontSize: '17px',
-              lineHeight: '30px',
-              margin: 0,
-              wordBreak: 'break-word'
-            }}
-          >
-            Contamos con salidas de 2 a 3 horas según la ruta elegida.
-          </p>
-        </div>
-
-        {/* 3. Tipo de recorrido */}
-        <div
-          style={{
-            background: '#161616',
-            borderRadius: '14px',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            borderLeft: '4px solid var(--orange, #d97736)',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0
-          }}
-        >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.25rem',
-              fontWeight: '400',
-              color: '#fff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              margin: '0 0 0.5rem 0',
-              lineHeight: 1.3,
-              wordBreak: 'break-word'
-            }}
-          >
-            Tipo de recorrido
-          </h3>
-          <p
-            style={{
-              fontFamily: 'sans-serif',
-              fontStyle: 'normal',
-              fontWeight: '400',
-              color: 'rgba(255, 255, 255, 0.85)',
-              fontSize: '17px',
-              lineHeight: '30px',
-              margin: 0,
-              wordBreak: 'break-word'
-            }}
-          >
-            Travesías dinámicas por caminos de terracería, veredas rocosas, cruces de arroyo y tramos con lodo en temporada de lluvias.
-          </p>
-        </div>
-
-        {/* 4. Acompañamiento */}
-        <div
-          style={{
-            background: '#161616',
-            borderRadius: '14px',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            borderLeft: '4px solid var(--orange, #d97736)',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0
-          }}
-        >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.25rem',
-              fontWeight: '400',
-              color: '#fff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              margin: '0 0 0.5rem 0',
-              lineHeight: 1.3,
-              wordBreak: 'break-word'
-            }}
-          >
-            Acompañamiento
-          </h3>
-          <p
-            style={{
-              fontFamily: 'sans-serif',
-              fontStyle: 'normal',
-              fontWeight: '400',
-              color: 'rgba(255, 255, 255, 0.85)',
-              fontSize: '17px',
-              lineHeight: '30px',
-              margin: 0,
-              wordBreak: 'break-word'
-            }}
-          >
-            Un guía local bilingüe lidera todo el paseo en cuatrimoto, ajustando el ritmo del grupo y brindando asistencia constante.
-          </p>
-        </div>
-
-        {/* 5. Requisitos */}
-        <div
-          style={{
-            background: '#161616',
-            borderRadius: '14px',
-            border: '1px solid rgba(217, 119, 54, 0.28)',
-            borderLeft: '4px solid var(--orange, #d97736)',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0
-          }}
-        >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.25rem',
-              fontWeight: '400',
-              color: 'var(--orange, #d97736)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              margin: '0 0 0.5rem 0',
-              lineHeight: 1.3,
-              wordBreak: 'break-word'
-            }}
-          >
-            Requisitos
-          </h3>
-          <p
-            style={{
-              fontFamily: 'sans-serif',
-              fontStyle: 'normal',
-              fontWeight: '400',
-              color: 'rgba(255, 255, 255, 0.85)',
-              fontSize: '17px',
-              lineHeight: '30px',
-              margin: 0,
-              wordBreak: 'break-word'
-            }}
-          >
-            Seguir las indicaciones de seguridad y recibir nuestra inducción básica previa a la salida.
-          </p>
-        </div>
-      </div>
-
-      {/* Columna Derecha: Imagen Destacada Enmarcada */}
-      <div
-        className="atv_media_sticky"
-        style={{
-          background: 'linear-gradient(145deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.08) 100%)',
-          border: '1px solid rgba(217, 119, 54, 0.35)',
-          borderRadius: '18px',
-          padding: '1rem',
-          boxShadow: '0 16px 38px rgba(0,0,0,0.55)',
-          boxSizing: 'border-box',
-          minWidth: 0,
-          width: '100%'
-        }}
-      >
-        <div
-          style={{
-            borderRadius: '12px',
-            overflow: 'hidden',
-            background: '#000',
+            display: 'block',
             width: '100%',
+            height: 'clamp(190px, 24vw, 290px)',
+            objectFit: 'cover',
+            objectPosition: 'center',
             boxSizing: 'border-box'
           }}
+        />
+      </div>
+    </div>
+
+    {/* Cuadrícula Bento Compacta de 5 Puntos (Reduce el scroll vertical) */}
+    <div className="atv_bento_grid">
+      {/* 1. ¿Qué incluye? (Ocupa 2 columnas en escritorio para equilibrar la fila) */}
+      <div
+        className="atv_bento_wide"
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.07) 100%)',
+          borderRadius: '14px',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          padding: '1.35rem 1.5rem',
+          boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 0.45rem 0',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
         >
-          <img
-            src="/images/SEO-ES/Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto.webp"
-            alt="Foto de una familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
-            title="Familia recorriendo San Miguel de Allende gracias a los tours en cuatrimoto"
-            style={{
-              display: 'block',
-              width: '100%',
-              height: 'clamp(260px, 38vw, 460px)',
-              objectFit: 'cover',
-              boxSizing: 'border-box'
-            }}
-          />
-        </div>
+          ¿Qué incluye?
+        </h3>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '17px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Cuatrimoto de último modelo, casco certificado, equipo de protección, seguro de gastos médicos, agua y fotografías de cortesía tomadas por tu guía.
+        </p>
+      </div>
+
+      {/* 2. Duración */}
+      <div
+        style={{
+          background: '#161616',
+          borderRadius: '14px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          padding: '1.35rem 1.5rem',
+          boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 0.45rem 0',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Duración
+        </h3>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '17px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Contamos con salidas de 2 a 3 horas según la ruta elegida.
+        </p>
+      </div>
+
+      {/* 3. Tipo de recorrido */}
+      <div
+        style={{
+          background: '#161616',
+          borderRadius: '14px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          padding: '1.35rem 1.5rem',
+          boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 0.45rem 0',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Tipo de recorrido
+        </h3>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '17px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Travesías dinámicas por caminos de terracería, veredas rocosas, cruces de arroyo y tramos con lodo en temporada de lluvias.
+        </p>
+      </div>
+
+      {/* 4. Acompañamiento */}
+      <div
+        style={{
+          background: '#161616',
+          borderRadius: '14px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          padding: '1.35rem 1.5rem',
+          boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 0.45rem 0',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Acompañamiento
+        </h3>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '17px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Un guía local bilingüe lidera todo el paseo en cuatrimoto, ajustando el ritmo del grupo y brindando asistencia constante.
+        </p>
+      </div>
+
+      {/* 5. Requisitos */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.07) 100%)',
+          borderRadius: '14px',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          padding: '1.35rem 1.5rem',
+          boxShadow: '0 10px 24px rgba(0,0,0,0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            margin: '0 0 0.45rem 0',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Requisitos
+        </h3>
+        <p
+          style={{
+            fontFamily: 'sans-serif',
+            fontStyle: 'normal',
+            fontWeight: '400',
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '17px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Seguir las indicaciones de seguridad y recibir nuestra inducción básica previa a la salida.
+        </p>
       </div>
     </div>
   </div>
 </section>
 {/* FIN SECTION - TOUR EN CUATRIMOTO EN SAN MIGUEL DE ALLENDE */}
-
 
 
           
