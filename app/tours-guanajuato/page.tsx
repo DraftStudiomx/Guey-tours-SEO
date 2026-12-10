@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description: 'Tours Guanajuato: Discover the best places with Guey Tours. Explore San Miguel de Allende on ATVs and UTVs. Book your ultimate outdoor adventure!',
   keywords: ['Tours Guanajuato'],
   alternates: {
-    canonical: 'https://gueytours.com/tours-guanajuato'',
+    canonical: 'https://gueytours.com/tours-guanajuato',
     languages: {
       'en': 'https://gueytours.com/tours-guanajuato',
       'es': 'https://gueytours.com/es/tours-en-guanajuato',
