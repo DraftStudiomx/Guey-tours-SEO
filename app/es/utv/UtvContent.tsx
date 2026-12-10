@@ -213,7 +213,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           fontFamily: 'sans-serif',
           fontStyle: 'normal',
           fontWeight: '400',
-          color: 'rgba(255, 255, 255, 0.88)',
+          color: 'rgba(255, 255, 255, 0.85)',
           fontSize: 'clamp(1rem, 2vw, 18px)',
           lineHeight: '30px',
           margin: '0 auto 1rem auto',
