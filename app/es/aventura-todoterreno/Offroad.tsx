@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Exciting off-road vehicle tour through colorful streets of Mexico.webp" 
-    alt="Tourists driving off-road ATVs and utility vehicles along a narrow cobblestone street past colonial buildings." 
-    title="Exciting off-road vehicle tour through colorful streets of Mexico"
+    src="/images/SEO-ES/Vehículos para una aventura todoterreno en San Miguel de Allende, Guanajuato.webp" 
+    alt="Foto de varios vehículos para una aventura todoterreno en San Miguel de Allende, Guanajuato" 
+    title="Vehículos para una aventura todoterreno en San Miguel de Allende, Guanajuato"
     style={{
       position: 'absolute',
       top: 0,
@@ -93,7 +93,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     textTransform: 'uppercase',
     marginBottom: '0.5rem'
   }}>
-    --- {lang === 'es' ? '¡Prepárate para el viaje de tu vida!' : 'Get ready for the ultimate ride of your life!'} ---
+    --- ¡Prepárate para el viaje de tu vida!' ---
   </div>
   
   <h1 style={{
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    {lang === 'es' ? 'Off-Road: Vive una aventura todoterreno en Guanajuato.' : 'Off-Road: Live an All-Terrain adventure in Guanajuato'}
+    Vehículos para una aventura todoterreno en San Miguel de Allende, Guanajuato
   </h1>
 
   <div style={{
@@ -120,19 +120,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>En Guey Tours, te ofrecemos una experiencia todoterreno inolvidable a través del impresionante campo de Guanajuato. Si buscas una aventura al aire libre que combine adrenalina, libertad y paisajes impresionantes, nuestros tours te llevarán mucho más allá de los caminos turísticos habituales.</>
-    ) : (
-      <>At Guey Tours, we bring you an unforgettable off-road experience through the stunning countryside of Guanajuato. If you are looking for an outdoor adventure that combines adrenaline, freedom, and breathtaking landscapes, our tours will take you way beyond the typical tourist paths.</>
-    )}
+    
+    Si buscas salir de la rutina y sentir la adrenalina al máximo, en <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>Guey Tours</a> diseñamos la mejor aventura todoterreno en San Miguel de Allende, Guanajuato. Te invitamos a vivir recorridos llenos de emoción donde tú tomas el control del camino para explorar paisajes naturales, cañadas y rincones históricos fuera del circuito turístico habitual. 
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>¡Ponte al volante y explora la rica herencia de México desde una perspectiva completamente nueva!</>
-    ) : (
-      <>Get behind the wheel and explore Mexico’s rich heritage from a whole new perspective!</>
-    )}
+    Para lograrlo, ponemos a tu alcance una flota moderna de vehículos todoterreno y vehículos recreativos listos para cualquier desafío.
   </p>
 </div>
 
@@ -163,7 +156,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    {lang === 'es' ? 'Contáctanos' : 'Contact Us'}
+    Contáctanos
   </a>
 </div>
 
