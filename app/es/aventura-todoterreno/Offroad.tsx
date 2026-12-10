@@ -427,36 +427,24 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       margin: 0,
       wordBreak: 'break-word'
     }}>
-      {lang === 'es' ? '¿Qué es una experiencia todoterreno?' : 'What is an off-road experience?'}
+     ¿Qué es una experiencia todoterreno?
     </h2>
 
     {/* NUEVO PÁRRAFO ABAJO DEL H2 */}
     <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.9)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Una experiencia todoterreno consiste en dejar atrás las carreteras pavimentadas para conquistar paisajes naturales e impredecibles.'
-        : 'An off-road experience is all about leaving paved highways behind to conquer natural, unpredictable landscapes. '}
+      Una experiencia todoterreno consiste en conducir unidades diseñadas especialmente para superar superficies irregulares donde los automóviles convencionales no pueden avanzar. 
     </p>
 
     {/* TUS 3 PÁRRAFOS ORIGINALES */}
     <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' 
-        ? 'A diferencia de la conducción urbana cotidiana, conducir en terrenos difíciles pone a prueba tus habilidades y despierta tu espíritu aventurero mientras te desplazas por tierra, barro, rocas y pendientes pronunciadas.'
-        : 'Unlike everyday city driving, driving on challenging terrain tests your skills and sparks your sense of adventure as you navigate dirt, mud, rocks, and steep hills.'}
+      Mientras un trayecto tradicional se limita al asfalto liso y predecible, la conducción en terrenos difíciles te reta a dominar caminos de terracería, senderos rocosos, pendientes pronunciadas, cruces de agua y tramos con lodo según la temporada. 
     </p>
 
     <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' ? (
-        <>Al unirte a nosotros, pilotarás vehículos recreativos de alto rendimiento diseñados para dominar terrenos abruptos.</>
-      ) : (
-        <>When you join us, you will pilot high-performance recreational vehicles designed to master rugged paths. </>
-      )}
+     Es una aventura al aire libre que combina destreza al volante, contacto directo con la naturaleza y pura diversión.
     </p>
 
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Recorrerás caminos de tierra, cauces de ríos y senderos ocultos por donde los automóviles convencionales simplemente no pueden pasar. No es solo un paseo; es una emocionante experiencia todoterreno diseñada para viajeros que buscan una emoción auténtica.'
-        : 'You will traverse dirt roads, riverbeds, and hidden trails where standard cars simply cannot go. It is not just a ride; it is a thrilling off-road experience created for travelers seeking genuine excitement.'}
-    </p>
+   
   </div>
 
   {/* Columna de la Imagen (Adaptada y fluida para móviles) */}
@@ -471,9 +459,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxShadow: '0 8px 24px rgba(0,0,0,0.5)'
     }}>
       <Image
-        src="/images/SEO/Guided off-road ATV quad tour group exploring picturesque streets.webp" 
-        alt="Group of tourists wearing helmets riding all-terrain off-road quads together on a sunny outdoor guided adventure."
-        title="Guided off-road ATV quad tour group exploring picturesque streets"
+        src="/images/SEO-ES/Familia viviendo una aventura todoterreno en las calles de San Miguel de Allende.webp" 
+        alt="Fotografía de una familia viviendo una aventura todoterreno en las calles de San Miguel de Allende"
+        title="Familia viviendo una aventura todoterreno en las calles de San Miguel de Allende"
         fill
         style={{ objectFit: 'cover' }}
       />
