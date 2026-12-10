@@ -849,6 +849,272 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Fin de section: Conoce Guanajuato desde una perspectiva diferente */}          
 
 
+
+{/* Inicio de section: ¿Por qué hacer un tour todoterreno con Guey Tours? */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
+    color: '#ffffff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '1140px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
+    {/* Encabezado H2 y párrafo introductorio */}
+    <div style={{ textAlign: 'center', marginBottom: '2.5rem' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 3rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        ¿Por qué hacer un tour todoterreno con Guey Tours?
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.75rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: 1.8,
+          margin: '0 auto',
+          maxWidth: '860px'
+        }}
+      >
+        Elegir a <a href="https://www.gueytours.com/" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>Guey Tours</a> garantiza que tu recorrido todo terreno sea seguro, fluido y memorable gracias a nuestros pilares de servicio:
+      </p>
+    </div>
+
+    {/* Imagen simétrica integrada */}
+    <div
+      style={{
+        marginBottom: '3rem',
+        borderRadius: '16px',
+        overflow: 'hidden',
+        border: '1px solid rgba(217, 119, 54, 0.32)',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
+      <img
+        src="/images/SEO-ES/Grupo de turistas viviendo una aventura todoterreno por Guanajuato.webp"
+        alt="Foto de un Grupo de turistas viviendo una aventura todoterreno por Guanajuato"
+        title=" Grupo de turistas viviendo una aventura todoterreno por Guanajuato"
+        style={{
+          display: 'block',
+          width: '100%',
+          height: 'clamp(220px, 38vw, 420px)',
+          objectFit: 'cover',
+          boxSizing: 'border-box'
+        }}
+      />
+    </div>
+
+    {/* Cuadrícula simétrica de 2x2 pilares */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
+        gap: '2rem',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
+      {/* Pilar 01 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.25rem) clamp(1.35rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#ffffff',
+            fontSize: '1.3rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.75rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Experiencia local
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.82)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Contamos con hasta 6 rutas distintas diseñadas por expertos que conocen cada sendero de la región.
+        </p>
+      </div>
+
+      {/* Pilar 02 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.25rem) clamp(1.35rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#ffffff',
+            fontSize: '1.3rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.75rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Flota especializada
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.82)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Nuestros vehículos todo terreno se renuevan constantemente para responder con potencia y seguridad en cualquier clima.
+        </p>
+      </div>
+
+      {/* Pilar 03 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.25rem) clamp(1.35rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#ffffff',
+            fontSize: '1.3rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.75rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Acompañamiento experto
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.82)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Guías locales bilingües te asisten en todo momento y capturan fotografías de cortesía durante el trayecto.
+        </p>
+      </div>
+
+      {/* Pilar 04 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.25rem) clamp(1.35rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div
+          style={{
+            color: '#ffffff',
+            fontSize: '1.3rem',
+            fontWeight: '400',
+            textTransform: 'uppercase',
+            letterSpacing: '0.03em',
+            margin: '0 0 0.75rem 0',
+            fontFamily: 'var(--font-heading)',
+            lineHeight: 1.3
+          }}
+        >
+          Seguridad y atención al visitante
+        </div>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.82)',
+            fontSize: '1rem',
+            lineHeight: 1.7,
+            margin: 0
+          }}
+        >
+          Priorizamos tu bienestar con equipo certificado, inducción previa de manejo y atención personalizada todos los días.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* Fin de section: ¿Por qué hacer un tour todoterreno con Guey Tours? */}
           
 
 
