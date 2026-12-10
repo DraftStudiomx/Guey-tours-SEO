@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Group riding all-terrain vehicles during guided outdoor UTV tours.webp" 
-    alt="Group of people wearing safety helmets driving off-road vehicles down a narrow stone street during UTV tours." 
-    title=" Group riding all-terrain vehicles during guided outdoor UTV tours"
+    src="/images/SEO-ES/Bello paisaje que ofrecen los tours en UTV por San Miguel de Allende.webp" 
+    alt="Fotografía de un bello paisaje que ofrecen los tours en UTV por San Miguel de Allende" 
+    title=" Bello paisaje que ofrecen los tours en UTV por San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -1358,251 +1358,263 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           
 
         {/* INICIO SECTION 5 */}
-<section style={{
-  padding: '6rem 2rem',
-  background: '#0b0b0b',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative'
-}}>
-  <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-    
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem)',
+    background: '#0b0b0b',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div style={{ maxWidth: '1100px', margin: '0 auto', width: '100%', boxSizing: 'border-box' }}>
     {/* Título H2 y Párrafo Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2
-      }}>
-        {lang === 'es' ? '¿Por qué elegir Guey Tours?' : 'Why Choose Guey Tours?'}
+    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        ¿Por qué elegir Guey Tours?
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 2rem auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        maxWidth: '800px',
-        margin: '0 auto',
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' ? (
-          <>
-            En <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}>Guey Tours,</a> nos enfocamos en ofrecer experiencias inolvidables y emocionantes:
-          </>
-        ) : (
-          <>
-            At <a href="https://www.gueytours.com/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}>Guey Tours,</a> we focus on delivering unforgettable and exciting experiences:
-          </>
-        )}
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 2rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: '18px',
+          lineHeight: '30px',
+          maxWidth: '800px',
+          margin: '0 auto',
+          wordBreak: 'break-word'
+        }}
+      >
+        En{' '}
+        <a
+          href="https://www.gueytours.com/"
+          style={{ color: 'var(--orange, #d97736)', textDecoration: 'none' }}
+        >
+          Guey Tours
+        </a>{' '}
+        nos enfocamos en ofrecer experiencias inolvidables y emocionantes:
       </p>
     </div>
 
-    {/* Contenedor de Tarjetas (Grid) */}
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-      gap: '2rem',
-      justifyContent: 'center',
-      marginBottom: '4rem'
-    }}>
-      
-      {/* --- TARJETA 1: Local Knowledge --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Conocimiento local' : 'Local Knowledge'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Guías locales apasionados que conocen cada sendero secreto y rincón histórico.'
-            : 'Passionate local guides who know every secret trail and historic spot.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 2: English-Speaking Staff --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Personal bilingüe' : 'English-Speaking Staff'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Comunicación clara, amigable y atención personalizada para viajeros internacionales.'
-            : 'Clear, friendly communication and personalized attention for international travelers.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 3: Safety-Focused --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Enfoque en la seguridad' : 'Safety-Focused'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Equipo de protección de primera calidad, orientaciones completas y asistencia constante en los senderos.'
-            : 'Top-quality safety gear, full orientations, and constant trail support.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 4: Quality Vehicles --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Vehículos de calidad' : 'Quality Vehicles'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Vehículos recreativos meticulosamente mantenidos y modelos de vehículos utilitarios listos para la conducción off-road.'
-            : 'Meticulously maintained recreational vehicles and off-road utility vehicle models ready for off-road driving.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 5: Pure Thrills (Ocupa espacio o se alinea) --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
-        gridColumn: '1 / -1',
-        maxWidth: '650px',
-        margin: '0 auto',
+    {/* Contenedor de Tarjetas (Grid de 2x2) */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+        gap: '2rem',
+        justifyContent: 'center',
+        marginBottom: '4rem',
         width: '100%',
         boxSizing: 'border-box'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Emociones puras' : 'Pure Thrills'}
+      }}
+    >
+      {/* --- TARJETA 1: Guías locales y bilingües (Destacada Color Naranja) --- */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.4)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Guías locales y bilingües
         </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Itinerarios hechos a la medida diseñados en torno a una auténtica aventura en UTV de alta energía.'
-            : 'Tailor-made itineraries built around genuine, high-energy UTV adventure.'}
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Todos nuestros guías dominan español e inglés y conocen cada sendero de la región.
         </p>
       </div>
 
+      {/* --- TARJETA 2: Seguridad primero (Negra) --- */}
+      <div
+        style={{
+          background: '#000',
+          border: '1px solid rgba(255, 255, 255, 0.15)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Seguridad primero
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Incluimos seguro de gastos médicos, cascos certificados, equipo de protección e inducción previa de manejo.
+        </p>
+      </div>
+
+      {/* --- TARJETA 3: Flota de último modelo (Negra) --- */}
+      <div
+        style={{
+          background: '#000',
+          border: '1px solid rgba(255, 255, 255, 0.15)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: '#fff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Flota de último modelo
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Nuestros vehículos recreativos (UTV, RZR, Defender y cuatrimotos) reciben mantenimiento constante.
+        </p>
+      </div>
+
+      {/* --- TARJETA 4: Atención personalizada (Destacada Color Naranja) --- */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.4)',
+          borderRadius: '16px',
+          padding: 'clamp(1.75rem, 3vw, 2.5rem)',
+          display: 'flex',
+          flexDirection: 'column',
+          gap: '1.2rem',
+          boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.4rem',
+            fontWeight: '400',
+            color: 'var(--orange, #d97736)',
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            margin: 0,
+            borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
+            paddingBottom: '0.8rem',
+            lineHeight: 1.3,
+            wordBreak: 'break-word'
+          }}
+        >
+          Atención personalizada
+        </h3>
+        <p
+          style={{
+            color: 'rgba(255, 255, 255, 0.85)',
+            fontSize: '16px',
+            lineHeight: '30px',
+            margin: 0,
+            wordBreak: 'break-word'
+          }}
+        >
+          Te acompañamos durante toda la ruta y capturamos fotografías de cortesía para que te lleves los mejores recuerdos.
+        </p>
+      </div>
     </div>
 
     {/* Botón de Llamado a la Acción (CTA) */}
-    <div style={{ textAlign: 'center' }}>
+    <div style={{ textAlign: 'center', boxSizing: 'border-box' }}>
       <a
         href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
         target="_blank"
@@ -1623,10 +1635,9 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           transition: 'all 0.3s ease'
         }}
       >
-        {lang === 'es' ? 'Planifica tu aventura' : 'Plan your adventure'}
+        Planea tu aventura
       </a>
     </div>
-
   </div>
 </section>
 {/* FIN SECTION 5 */}
@@ -1636,161 +1647,197 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
 
 
-        {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
-      <section
-        id="faq"
+       {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
+<section
+  id="faq"
+  style={{
+    background: 'var(--dark, #0b0b0b)',
+    padding: 'clamp(4rem, 7vw, 6rem) 0 clamp(3rem, 5vw, 4rem) 0',
+    position: 'relative',
+    overflow: 'hidden',
+    width: '100%',
+    boxSizing: 'border-box',
+  }}
+>
+  {/* Fondo con brillo sutil */}
+  <div
+    style={{
+      position: 'absolute',
+      top: '50%',
+      left: '50%',
+      transform: 'translate(-50%, -50%)',
+      width: 'min(600px, 100vw)',
+      height: '600px',
+      background: 'radial-gradient(circle, rgba(217,119,54,0.05) 0%, transparent 70%)',
+      pointerEvents: 'none',
+    }}
+  />
+
+  <div
+    style={{
+      maxWidth: '860px',
+      margin: '0 auto',
+      padding: '0 clamp(1rem, 3vw, 2rem)',
+      width: '100%',
+      boxSizing: 'border-box',
+      position: 'relative',
+    }}
+  >
+    {/* Encabezado */}
+    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
+      <div
         style={{
-          background: 'var(--dark)',
-          padding: '6rem 0 4rem 0',
-          position: 'relative',
+          fontFamily: 'var(--font-heading)',
+          color: 'var(--orange, #d97736)',
+          fontSize: '0.85rem',
+          letterSpacing: '0.3em',
+          textTransform: 'uppercase',
+          marginBottom: '0.5rem',
+          wordBreak: 'break-word',
         }}
       >
-        {/* Fondo con brillo sutil */}
-        <div style={{
-          position: 'absolute',
-          top: '50%',
-          left: '50%',
-          transform: 'translate(-50%, -50%)',
-          width: '600px',
-          height: '600px',
-          background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
-          pointerEvents: 'none',
-        }} />
+        ——— ¿Tienes preguntas? ———
+      </div>
+      <h2
+        className="section-heading"
+        style={{
+          fontFamily: 'var(--font-heading)',
+          color: 'var(--orange, #d97736)',
+          wordBreak: 'break-word',
+        }}
+      >
+        Preguntas frecuentes sobre recorridos en UTV
+      </h2>
+      <div className="section-divider" style={{ marginTop: '1rem' }} />
+    </div>
 
-        <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
+    {/* Acordeón de Preguntas */}
+    <div
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '0.75rem',
+        width: '100%',
+        boxSizing: 'border-box',
+      }}
+    >
+      {[
+        {
+          q: '¿Qué diferencia hay entre hacer un tour en UTV y rentar un vehículo todoterreno?',
+          a: 'En un tour en UTV vas acompañado por uno de nuestros guías locales certificados que lidera la ruta, te muestra puntos históricos y toma fotos de cortesía; en cambio, la renta te permite conducir libremente por tu cuenta durante el tiempo contratado con todo el equipo de seguridad incluido.',
+        },
+        {
+          q: '¿Cuántas personas pueden viajar en un UTV durante el recorrido?',
+          a: 'Nuestros vehículos utilitarios todoterreno (UTV y RZR) están diseñados para transportar cómodamente de 2 a 4 personas por unidad, con asientos individuales, volante tipo automóvil y cinturones de seguridad para todos los ocupantes.',
+        },
+        {
+          q: '¿Necesito experiencia previa para manejar un UTV en San Miguel de Allende?',
+          a: 'No necesitas experiencia previa. Antes de arrancar, nuestro equipo te brinda una capacitación clara sobre los controles del vehículo 4x4 y te acompaña en todo momento para que conduzcas con total confianza.',
+        },
+        {
+          q: '¿Qué incluyen los tours en UTV de Guey Tours y cómo puedo reservar?',
+          a: 'Todos nuestros tours incluyen el vehículo de último modelo, cascos, equipo de protección, seguro de gastos médicos, guía bilingüe y fotografías digitales. Puedes apartar tu fecha directamente en nuestra web o por WhatsApp de 9:00 a. m. a 5:00 p. m. todos los días.',
+        },
+      ].map((faq, i) => {
+        const isOpen = openIndex === i
 
-          {/* Encabezado */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div style={{
-              fontFamily: 'var(--font-heading)',
-              color: 'var(--orange)',
-              fontSize: '0.85rem',
-              letterSpacing: '0.3em',
-              textTransform: 'uppercase',
-              marginBottom: '0.5rem',
-            }}>
-              ——— {lang === 'en' ? 'Got questions?' : '¿Tienes preguntas?'} ———
+        return (
+          <div
+            key={i}
+            style={{
+              background: isOpen ? 'rgba(217,119,54,0.06)' : 'rgba(255,255,255,0.03)',
+              border: `1px solid ${isOpen ? 'rgba(217,119,54,0.35)' : 'rgba(255,255,255,0.07)'}`,
+              transition: 'background 0.3s, border-color 0.3s',
+              boxSizing: 'border-box',
+              minWidth: 0,
+              width: '100%',
+            }}
+          >
+            <button
+              type="button"
+              onClick={() => toggle(i)}
+              aria-expanded={isOpen}
+              style={{
+                width: '100%',
+                background: 'none',
+                border: 'none',
+                cursor: 'pointer',
+                padding: '1.4rem clamp(1rem, 2.5vw, 1.75rem)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '1rem',
+                textAlign: 'left',
+                boxSizing: 'border-box',
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: 700,
+                  fontSize: '1rem',
+                  letterSpacing: '0.02em',
+                  color: isOpen ? 'var(--orange, #d97736)' : 'white',
+                  transition: 'color 0.3s',
+                  lineHeight: '30px',
+                  wordBreak: 'break-word',
+                  minWidth: 0,
+                }}
+              >
+                {faq.q}
+              </span>
+
+              <span
+                style={{
+                  flexShrink: 0,
+                  width: 28,
+                  height: 28,
+                  borderRadius: '50%',
+                  border: `1.5px solid ${isOpen ? 'var(--orange, #d97736)' : 'rgba(255,255,255,0.25)'}`,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: isOpen ? 'var(--orange, #d97736)' : 'rgba(255,255,255,0.5)',
+                  fontSize: '1.2rem',
+                  lineHeight: 1,
+                  transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
+                  transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
+                  fontWeight: 300,
+                }}
+              >
+                +
+              </span>
+            </button>
+
+            <div
+              style={{
+                overflow: 'hidden',
+                maxHeight: isOpen ? '500px' : '0',
+                transition: 'max-height 0.4s ease',
+              }}
+            >
+              <p
+                style={{
+                  color: 'rgba(255,255,255,0.75)',
+                  fontSize: '0.95rem',
+                  lineHeight: '30px',
+                  padding: '0 clamp(1rem, 2.5vw, 1.75rem) 1.5rem',
+                  margin: 0,
+                  fontFamily: 'var(--font-body, sans-serif)',
+                  wordBreak: 'break-word',
+                  boxSizing: 'border-box',
+                }}
+              >
+                {faq.a}
+              </p>
             </div>
-            <h2 className="section-heading">
-              {lang === 'en' ? 'FAQs about UTV tours' : 'Preguntas frecuentes sobre recorridos en UTV'}
-            </h2>
-            <div className="section-divider" style={{ marginTop: '1rem' }} />
           </div>
-
-          {/* Acordeón de Preguntas */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-            {[
-              {
-                q_en: 'What is a UTV and how does it differ from an ATV?',
-                q_es: '¿Qué es un UTV y en qué se diferencia de una cuatrimoto (ATV)?',
-                a_en: 'A UTV (Utility Terrain Vehicle) is a side-by-side 4x4 vehicle equipped with bucket seats, seatbelts, a steering wheel, and a protective roll cage, making it ideal for passengers who want to ride together comfortably on an off-road tour.',
-                a_es: 'Un UTV (Utility Terrain Vehicle) es un vehículo 4x4 tipo side-by-side equipado con asientos individuales, cinturones de seguridad, volante y una jaula antivuelco protectora, lo que lo hace ideal para los pasajeros que desean viajar juntos cómodamente en un recorrido todoterreno.',
-              },
-              {
-                q_en: 'Do I need a valid driver’s license to drive a UTV on your tours?',
-                q_es: '¿Necesito una licencia de conducir vigente para manejar un UTV en sus tours?',
-                a_en: 'Yes, all drivers must present a valid driver’s license to operate a UTV or take advantage of our RZR tours. Passengers of all ages are welcome to join the ride!',
-                a_es: 'Sí, todos los conductores deben presentar una licencia de conducir vigente para operar un UTV o aprovechar nuestros alquileres de RZR. ¡Los pasajeros de todas las edades son bienvenidos a unirse al viaje!',
-              },
-              {
-                q_en: 'What should I bring for a UTV adventure in San Miguel de Allende?',
-                q_es: '¿Qué debo llevar para una aventura en UTV en San Miguel de Allende?',
-                a_en: 'We recommend wearing comfortable clothing you don\'t mind getting dusty, closed-toe shoes, sunblock, and sunglasses. We provide helmets, goggles, and fresh water for your UTV adventure.',
-                a_es: 'Recomendamos usar ropa cómoda que no te importe que se ensucie con polvo, calzado cerrado, protector solar y gafas de sol. Proporcionamos cascos, gafas protectoras y agua fresca para tu aventura en UTV.',
-              },
-              {
-                q_en: 'Is a UTV tour suitable for beginners with no off-road driving experience?',
-                q_es: '¿Es un tour en UTV adecuado para principiantes sin experiencia previa de manejo todoterreno?',
-                a_en: 'Absolutely! Before hitting the trail, our bilingual guides provide hands-on instructions and a complete safety briefing so you feel totally confident mastering off-road driving on any terrain.',
-                a_es: '¡Absolutamente! Antes de salir al sendero, nuestros guías bilingües ofrecen instrucciones prácticas y una sesión informativa completa de seguridad para que te sientas totalmente seguro dominando la conducción todoterreno en cualquier terreno.',
-              },
-            ].map((faq, i) => {
-              const isOpen = openIndex === i
-              const question = lang === 'es' ? faq.q_es : faq.q_en
-              const answer = lang === 'es' ? faq.a_es : faq.a_en
-
-              return (
-                <div
-                  key={i}
-                  style={{
-                    background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
-                    border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
-                    transition: 'background 0.3s, border-color 0.3s',
-                  }}
-                >
-                  <button
-                    onClick={() => toggle(i)}
-                    aria-expanded={isOpen}
-                    style={{
-                      width: '100%',
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      padding: '1.4rem 1.75rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      gap: '1rem',
-                      textAlign: 'left',
-                    }}
-                  >
-                    <span style={{
-                      fontFamily: 'var(--font-heading)',
-                      fontWeight: 700,
-                      fontSize: '1rem',
-                      letterSpacing: '0.02em',
-                      color: isOpen ? 'var(--orange)' : 'white',
-                      transition: 'color 0.3s',
-                      lineHeight: 1.4,
-                    }}>
-                      {question}
-                    </span>
-
-                    <span style={{
-                      flexShrink: 0,
-                      width: 28,
-                      height: 28,
-                      borderRadius: '50%',
-                      border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
-                      fontSize: '1.2rem',
-                      lineHeight: 1,
-                      transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
-                      transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
-                      fontWeight: 300,
-                    }}>
-                      +
-                    </span>
-                  </button>
-
-                  <div style={{
-                    overflow: 'hidden',
-                    maxHeight: isOpen ? '400px' : '0',
-                    transition: 'max-height 0.4s ease',
-                  }}>
-                    <p style={{
-                      color: 'rgba(255,255,255,0.7)',
-                      fontSize: '0.95rem',
-                      lineHeight: 1.75,
-                      padding: '0 1.75rem 1.5rem',
-                      margin: 0,
-                      fontFamily: 'var(--font-body)',
-                    }}>
-                      {answer}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-        </div>
-      </section>
-      {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
-
+        )
+      })}
+    </div>
+  </div>
+</section>
+{/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
           
 
          
@@ -2028,41 +2075,40 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is a UTV and how does it differ from an ATV?",
+          "name": "¿Qué diferencia hay entre hacer un tour en UTV y rentar un vehículo todoterreno?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A UTV (Utility Terrain Vehicle) is a side-by-side 4x4 vehicle equipped with bucket seats, seatbelts, a steering wheel, and a protective roll cage, making it ideal for passengers who want to ride together comfortably on an off-road tour."
+            "text": "En un tour en UTV vas acompañado por uno de nuestros guías locales certificados que lidera la ruta, te muestra puntos históricos y toma fotos de cortesía; en cambio, la renta te permite conducir libremente por tu cuenta durante el tiempo contratado con todo el equipo de seguridad incluido."
           }
         },
         {
           "@type": "Question",
-          "name": "Do I need a valid driver’s license to drive a UTV on your tours?",
+          "name": "¿Cuántas personas pueden viajar en un UTV durante el recorrido?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, all drivers must present a valid driver’s license to operate a UTV or take advantage of our RSZ rentals. Passengers of all ages are welcome to join the ride!"
+            "text": "Nuestros vehículos utilitarios todoterreno (UTV y RZR) están diseñados para transportar cómodamente de 2 a 4 personas por unidad, con asientos individuales, volante tipo automóvil y cinturones de seguridad para todos los ocupantes."
           }
         },
         {
           "@type": "Question",
-          "name": "What should I bring for a UTV adventure in San Miguel de Allende?",
+          "name": "¿Necesito experiencia previa para manejar un UTV en San Miguel de Allende?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We recommend wearing comfortable clothing you don't mind getting dusty, closed-toe shoes, sunblock, and sunglasses. We provide helmets, goggles, and fresh water for your UTV adventure."
+            "text": "No necesitas experiencia previa. Antes de arrancar, nuestro equipo te brinda una capacitación clara sobre los controles del vehículo 4x4 y te acompaña en todo momento para que conduzcas con total confianza."
           }
         },
         {
           "@type": "Question",
-          "name": "Is a UTV tour suitable for beginners with no off-road driving experience?",
+          "name": "¿Qué incluyen los tours en UTV de Guey Tours y cómo puedo reservar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Absolutely! Before hitting the trail, our bilingual guides provide hands-on instructions and a complete safety briefing so you feel totally confident mastering off-road driving on any terrain."
+            "text": "Todos nuestros tours incluyen el vehículo de último modelo, cascos, equipo de protección, seguro de gastos médicos, guía bilingüe y fotografías digitales. Puedes apartar tu fecha directamente en nuestra web o por WhatsApp de 9:00 a. m. a 5:00 p. m. todos los días."
           }
         }
       ]
     })
   }}
-/>
-          
+/>          
 
           {/* Aquí puedes seguir pegando los demás scripts de FAQPage, Breadcrumb, etc. con el mismo formato */}
           
