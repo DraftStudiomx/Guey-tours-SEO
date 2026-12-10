@@ -471,250 +471,219 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 {/* Inicio de section: Renta de vehículos todoterreno para recorrer Guanajuato */}
-<section className="gt-gto-ed-section">
-  <div className="gt-gto-ed-glow" aria-hidden="true" />
+<section
+  style={{
+    ['--gt-gto-s3-orange' as string]: 'var(--orange, #d97736)',
+    ['--gt-gto-s3-border' as string]: 'rgba(217, 119, 54, 0.32)',
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
+    color: '#ffffff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '1100px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
+    {/* Título H2 */}
+    <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 3rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        Renta de vehículos todoterreno para recorrer Guanajuato
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--gt-gto-s3-orange)',
+          margin: '0 auto',
+          boxShadow: '0 0 12px var(--gt-gto-s3-orange)'
+        }}
+      />
+    </div>
 
-  <div className="gt-gto-ed-container">
-    <div className="gt-gto-ed-layout">
-      {/* Columna izquierda: Título y narrativa principal */}
-      <div className="gt-gto-ed-copy">
-        <span className="gt-gto-ed-kicker">
-          San Miguel de Allende • Guanajuato
-        </span>
-        <h2 className="gt-gto-ed-title">
-          Renta de vehículos todoterreno para recorrer Guanajuato
-        </h2>
-        <div className="gt-gto-ed-bar" aria-hidden="true" />
+    {/* Párrafos introductorios */}
+    <div
+      style={{
+        background: 'rgba(255, 255, 255, 0.02)',
+        borderLeft: '4px solid var(--gt-gto-s3-orange)',
+        borderRadius: '0 16px 16px 0',
+        padding: 'clamp(1.4rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
+        marginBottom: '3.5rem',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        backdropFilter: 'blur(10px)',
+        boxSizing: 'border-box'
+      }}
+    >
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: 1.8,
+          margin: '0 0 1.5rem 0'
+        }}
+      >
+        Además de nuestras excursiones guiadas, ponemos a tu disposición la renta de vehículos todoterreno para que explores a tu propio ritmo en San Miguel de Allende.
+      </p>
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: 1.8,
+          margin: 0
+        }}
+      >
+        Este servicio está pensado tanto para viajeros que buscan independencia como para grupos de amigos o familias que desean compartir una actividad distinta durante su escapada de fin de semana.
+      </p>
+    </div>
 
-        <div className="gt-gto-ed-paragraphs">
-          <p className="gt-gto-ed-text">
-            Además de nuestras excursiones guiadas, ponemos a tu disposición la renta de vehículos todoterreno para que explores a tu propio ritmo en San Miguel de Allende.
-          </p>
-          <p className="gt-gto-ed-text">
-            Este servicio está pensado tanto para viajeros que buscan independencia como para grupos de amigos o familias que desean compartir una actividad distinta durante su escapada de fin de semana.
+    {/* Cuadrícula de opciones */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
+        gap: '2rem',
+        boxSizing: 'border-box',
+        width: '100%'
+      }}
+    >
+      {/* Opción 01 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid var(--gt-gto-s3-border)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div>
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--gt-gto-s3-orange)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Opción 01
+          </span>
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)'
+            }}
+          >
+            ¿Qué incluye?
+          </h3>
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: 1.6,
+              margin: 0
+            }}
+          >
+            Unidades de último modelo con mantenimiento riguroso, cascos certificados, equipo de protección y seguro de gastos médicos.
           </p>
         </div>
       </div>
 
-      {/* Columna derecha: Bloques apilados de beneficios */}
-      <div className="gt-gto-ed-stack">
-        <article className="gt-gto-ed-item">
-          <div className="gt-gto-ed-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-              <path d="m9 12 2 2 4-4" />
-            </svg>
-          </div>
-          <div className="gt-gto-ed-item-body">
-            <h3 className="gt-gto-ed-item-title">¿Qué incluye?</h3>
-            <p className="gt-gto-ed-item-desc">
-              Unidades de último modelo con mantenimiento riguroso, cascos certificados, equipo de protección y seguro de gastos médicos.
-            </p>
-          </div>
-        </article>
-
-        <article className="gt-gto-ed-item">
-          <div className="gt-gto-ed-icon" aria-hidden="true">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <circle cx="7" cy="17" r="3" />
-              <circle cx="17" cy="17" r="3" />
-              <path d="M5 14 7 7h8l3 7" />
-              <path d="M10 17h4" />
-            </svg>
-          </div>
-          <div className="gt-gto-ed-item-body">
-            <h3 className="gt-gto-ed-item-title">Opciones para cada estilo:</h3>
-            <p className="gt-gto-ed-item-desc">
-              Puedes optar por la renta de cuatrimoto individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
-            </p>
-          </div>
-        </article>
+      {/* Opción 02 */}
+      <div
+        style={{
+          background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid var(--gt-gto-s3-border)',
+          borderRadius: '16px',
+          padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxSizing: 'border-box',
+          minWidth: 0
+        }}
+      >
+        <div>
+          <span
+            style={{
+              display: 'inline-block',
+              padding: '0.3rem 0.8rem',
+              background: 'rgba(217, 119, 54, 0.15)',
+              color: 'var(--gt-gto-s3-orange)',
+              borderRadius: '20px',
+              fontSize: '0.8rem',
+              fontWeight: 'bold',
+              textTransform: 'uppercase',
+              letterSpacing: '0.05em',
+              marginBottom: '1rem',
+              border: '1px solid rgba(217, 119, 54, 0.4)'
+            }}
+          >
+            Opción 02
+          </span>
+          <h3
+            style={{
+              color: '#fff',
+              fontSize: '1.35rem',
+              margin: '0 0 1rem 0',
+              fontFamily: 'var(--font-heading)'
+            }}
+          >
+            Opciones para cada estilo:
+          </h3>
+          <p
+            style={{
+              color: 'rgba(255, 255, 255, 0.8)',
+              fontSize: '1rem',
+              lineHeight: 1.6,
+              margin: 0
+            }}
+          >
+            Puedes optar por la renta de cuatrimoto individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
+          </p>
+        </div>
       </div>
     </div>
   </div>
-
-  <style jsx>{`
-    .gt-gto-ed-section {
-      --gt-gto-ed-accent: var(--orange, #d97736);
-      --gt-gto-ed-accent-soft: rgba(217, 119, 54, 0.14);
-      --gt-gto-ed-accent-border: rgba(217, 119, 54, 0.32);
-      --gt-gto-ed-bg: #0b0b0b;
-      --gt-gto-ed-surface: rgba(255, 255, 255, 0.03);
-      --gt-gto-ed-text: #ffffff;
-      --gt-gto-ed-muted: rgba(255, 255, 255, 0.84);
-
-      position: relative;
-      width: 100%;
-      background-color: var(--gt-gto-ed-bg);
-      color: var(--gt-gto-ed-text);
-      font-family: sans-serif;
-      padding: clamp(3.5rem, 7vw, 6.5rem) clamp(1.1rem, 3.5vw, 2rem);
-      overflow-x: hidden;
-      box-sizing: border-box;
-    }
-
-    .gt-gto-ed-section *,
-    .gt-gto-ed-section *::before,
-    .gt-gto-ed-section *::after {
-      box-sizing: border-box;
-    }
-
-    .gt-gto-ed-glow {
-      position: absolute;
-      top: -120px;
-      right: -120px;
-      width: 420px;
-      height: 420px;
-      background: radial-gradient(circle, rgba(217, 119, 54, 0.12) 0%, rgba(11, 11, 11, 0) 70%);
-      pointer-events: none;
-    }
-
-    .gt-gto-ed-container {
-      max-width: 1140px;
-      width: 100%;
-      margin: 0 auto;
-      position: relative;
-      z-index: 1;
-      min-width: 0;
-    }
-
-    .gt-gto-ed-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
-      gap: clamp(2rem, 5vw, 4rem);
-      align-items: center;
-      min-width: 0;
-    }
-
-    .gt-gto-ed-copy {
-      min-width: 0;
-    }
-
-    .gt-gto-ed-kicker {
-      display: inline-block;
-      font-family: var(--font-heading, sans-serif);
-      font-size: 0.8rem;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gt-gto-ed-accent);
-      margin-bottom: 0.85rem;
-    }
-
-    .gt-gto-ed-title {
-      font-family: var(--font-heading, sans-serif);
-      font-size: clamp(1.85rem, 3.8vw, 2.85rem);
-      font-weight: 800;
-      line-height: 1.15;
-      letter-spacing: 0.03em;
-      text-transform: uppercase;
-      color: #d97736;
-      margin: 0 0 1.25rem 0;
-      overflow-wrap: break-word;
-    }
-
-    .gt-gto-ed-bar {
-      width: 72px;
-      height: 3px;
-      background: var(--gt-gto-ed-accent);
-      box-shadow: 0 0 12px var(--gt-gto-ed-accent);
-      margin-bottom: 1.75rem;
-    }
-
-    .gt-gto-ed-paragraphs {
-      display: flex;
-      flex-direction: column;
-      gap: 1.25rem;
-    }
-
-    .gt-gto-ed-text {
-      font-size: clamp(1rem, 1.8vw, 1.1rem);
-      line-height: 1.75;
-      color: var(--gt-gto-ed-muted);
-      margin: 0;
-      overflow-wrap: break-word;
-    }
-
-    .gt-gto-ed-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 1.35rem;
-      min-width: 0;
-    }
-
-    .gt-gto-ed-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 1.15rem;
-      background: linear-gradient(145deg, var(--gt-gto-ed-surface) 0%, rgba(217, 119, 54, 0.05) 100%);
-      border: 1px solid var(--gt-gto-ed-accent-border);
-      border-radius: 14px;
-      padding: clamp(1.35rem, 2.8vw, 1.85rem);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-      transition: transform 0.25s ease, border-color 0.25s ease;
-      min-width: 0;
-    }
-
-    .gt-gto-ed-item:hover {
-      transform: translateX(4px);
-      border-color: var(--gt-gto-ed-accent);
-    }
-
-    .gt-gto-ed-icon {
-      flex-shrink: 0;
-      width: 44px;
-      height: 44px;
-      border-radius: 10px;
-      background: var(--gt-gto-ed-accent-soft);
-      border: 1px solid var(--gt-gto-ed-accent-border);
-      color: var(--gt-gto-ed-accent);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-top: 0.1rem;
-    }
-
-    .gt-gto-ed-item-body {
-      min-width: 0;
-      flex: 1;
-    }
-
-    .gt-gto-ed-item-title {
-      font-family: var(--font-heading, sans-serif);
-      font-size: clamp(1.1rem, 2.1vw, 1.3rem);
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      color: var(--gt-gto-ed-accent);
-      margin: 0 0 0.55rem 0;
-      line-height: 1.25;
-      overflow-wrap: break-word;
-    }
-
-    .gt-gto-ed-item-desc {
-      font-size: 0.98rem;
-      line-height: 1.65;
-      color: var(--gt-gto-ed-muted);
-      margin: 0;
-      overflow-wrap: break-word;
-    }
-
-    @media (max-width: 900px) {
-      .gt-gto-ed-layout {
-        grid-template-columns: minmax(0, 1fr);
-      }
-
-      .gt-gto-ed-item:hover {
-        transform: translateY(-3px);
-      }
-    }
-
-    @media (max-width: 480px) {
-      .gt-gto-ed-item {
-        flex-direction: column;
-        gap: 0.85rem;
-      }
-    }
-  `}</style>
 </section>
 {/* Fin de section: Renta de vehículos todoterreno para recorrer Guanajuato */}
 
