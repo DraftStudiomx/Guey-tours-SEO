@@ -247,7 +247,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           fontWeight: '400',
           color: 'rgba(255, 255, 255, 0.9)',
           fontSize: 'clamp(1rem, 2vw, 18px)',
-          lineHeight: 1.8,
+          lineHeight: '30px',
           margin: '0 auto',
           maxWidth: '840px'
         }}
@@ -422,210 +422,151 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
           
- {/* Segunda sección: Dos columnas responsivas (Texto H2 + Imagen) */}
-<div style={{
-  display: 'flex',
-  flexDirection: 'row',
-  flexWrap: 'wrap',
-  alignItems: 'center',
-  gap: '2.5rem',
-  marginTop: '5rem',
-  background: 'rgba(255, 255, 255, 0.02)',
-  padding: 'clamp(1.5rem, 4vw, 3rem)', // Se adapta en móviles para no desbordar
-  borderRadius: '16px',
-  border: '1px solid rgba(255, 255, 255, 0.08)',
-  boxSizing: 'border-box',
-  width: '100%',
-  overflow: 'hidden'
-}}>
-  {/* Columna de Texto H2 y Párrafos */}
-  <div style={{ 
-    flex: '1 1 280px', 
-    minWidth: 0, // Evita desbordamientos en grid/flex con textos largos
-    display: 'flex', 
-    flexDirection: 'column', 
-    gap: '1.2rem' 
-  }}>
-    <h2 style={{
-      fontFamily: 'var(--font-heading)',
-      fontSize: 'clamp(1.5rem, 3vw, 1.8rem)',
-      color: 'var(--orange, #d97736)',
-      textTransform: 'uppercase',
-      letterSpacing: '0.05em',
-      margin: 0,
-      wordBreak: 'break-word'
-    }}>
-      {lang === 'es' ? '¿Qué puedes experimentar en un recorrido por Guanajuato?' : 'What can you experience on a tour through Guanajuato?'}
-    </h2>
-
-    {/* NUEVO PÁRRAFO ABAJO DEL H2 */}
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.9)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Al viajar con nosotros, accedes a lugares impresionantes de Guanajuato que la mayoría de los turistas se pierde.'
-        : 'When you travel with us, you unlock access to breathtaking places to visit in Guanajuato that most tourists miss. '}
-    </p>
-
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' ? (
-        <>Nuestros recorridos por <a href="https://www.gueytours.com/san-miguel-de-allende-tours" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>San Miguel de Allende</a> y las excursiones por la región le llevan a adentrarse en cañones escarpados, senderos montañosos históricos y pintorescos pueblos rurales.</>
-      ) : (
-        <>Our <a href="https://www.gueytours.com/san-miguel-de-allende-tours" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>San Miguel de Allende Tours</a> and regional excursions take you deep into rugged canyons, historic mountain trails, and colorful rural villages.</>
-      )}
-    </p>
-
-    {/* TUS 3 PÁRRAFOS ORIGINALES */}
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' 
-        ? 'En lugar de estar atrapado en el tráfico, recorrerás pintorescos caminos de tierra, cruzarás ríos y disfrutarás de vistas panorámicas de las montañas.'
-        : 'Instead of sitting in traffic, you will navigate scenic dirt roads, cross rivers, and take in panoramic mountain views. '}
-    </p>
-
-
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Desde atracciones turísticas de fama mundial hasta joyas naturales ocultas, nuestras experiencias de viaje combinan una rica historia local con el auténtico turismo de aventura.'
-        : 'From world-famous tourist attractions to hidden natural gems, our travel experiences combine rich local history with true adventure tourism.'}
-    </p>
-  </div>
-
-  {/* Columna de la Imagen (Adaptada y fluida para móviles) */}
-  <div style={{ flex: '1 1 280px', minWidth: 0, width: '100%' }}>
-    <div style={{
-      width: '100%',
-      height: '320px',
-      position: 'relative',
-      borderRadius: '12px',
-      overflow: 'hidden',
-      border: '1px solid rgba(255,255,255,0.1)',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.5)'
-    }}>
-      <Image
-        src="/images/SEO/Group tour posing with ATVs near iconic cathedral tours Guanajuato.webp" 
-        alt="Group of tourists with safety helmets posing in front of a landmark pink parish church on guided tours Guanajuato."
-        title="Group tour posing with ATVs near iconic cathedral tours Guanajuato"
-        fill
-        style={{ objectFit: 'cover' }}
-      />
-    </div>
-  </div>
-</div>
 
 
         
-         {/* INICIO SECTION - 5 TARJETAS PERFECTAS RESPONSIVAS */}
-<section style={{
-  padding: '6rem 2rem',
-  background: '#0b0b0b',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  width: '100%'
-}}>
-  <style>{`
-    @media (min-width: 768px) {
-      .c5_desktop_grid {
-        display: grid !important;
-        grid-template-columns: repeat(6, 1fr) !important;
-      }
-      .c5_card_1 { grid-column: span 2 !important; }
-      .c5_card_2 { grid-column: span 2 !important; }
-      .c5_card_3 { grid-column: span 2 !important; }
-      .c5_card_4 { grid-column: 2 / span 2 !important; }
-      .c5_card_5 { grid-column: span 2 !important; }
-    }
-    @media (max-width: 767px) {
-      .c5_desktop_grid {
-        display: flex !important;
-        flex-direction: column !important;
-        gap: 1.5rem !important;
-      }
-    }
-  `}</style>
-
+        {/* INICIO SECTION - 3 TARJETAS SUPERIORES */}
+<section
+  style={{
+    padding: '6rem 2rem',
+    background: '#0b0b0b',
+    color: '#fff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    width: '100%'
+  }}
+>
   <div style={{ maxWidth: '1200px', margin: '0 auto', boxSizing: 'border-box' }}>
-    
     {/* Título H2 y Párrafo Corto Introductorio */}
     <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2,
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es' ? 'Elige tu experiencia de aventura en Guanajuato' : 'Choose your adventure experience in Guanajuato'}
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2,
+          wordBreak: 'break-word'
+        }}
+      >
+        Elige tu experiencia de aventura en Guanajuato
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 2rem auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        maxWidth: '800px',
-        margin: '0 auto',
-        wordBreak: 'break-word'
-      }}>
-        {lang === 'es'
-          ? 'Ofrecemos actividades versátiles en Guanajuato, adaptadas a tu estilo de conducción preferido. Explora nuestras principales opciones de recorridos a continuación:'
-          : 'We offer versatile activities in Guanajuato tailored to your favorite style of riding. Explore our main tour options below:'}
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 2rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.85)',
+          fontSize: '18px',
+          lineHeight: 1.8,
+          maxWidth: '800px',
+          margin: '0 auto',
+          wordBreak: 'break-word'
+        }}
+      >
+        Si aún te preguntas qué hacer en Guanajuato durante tu próxima visita, pon a prueba tus habilidades al volante con nuestros principales{' '}
+        <a
+          href="https://www.gueytours.com/san-miguel-de-allende-tours"
+          style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}
+        >
+          tours en San Miguel de Allende:
+        </a>
       </p>
     </div>
 
-    {/* Contenedor Grid Unificado con control responsive */}
-    <div className="c5_desktop_grid" style={{
-      gap: '2rem',
-      maxWidth: '1160px',
-      margin: '0 auto',
-      boxSizing: 'border-box'
-    }}>
-      
+    {/* Cuadrícula de 3 tarjetas */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
+        gap: '2rem',
+        maxWidth: '1160px',
+        margin: '0 auto',
+        boxSizing: 'border-box'
+      }}
+    >
       {/* --- TARJETA 1 --- */}
-      <div className="c5_card_1" style={{
-        background: '#1a1a1a',
-        borderRadius: '16px',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
-        overflow: 'hidden',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      <div
+        style={{
+          background: '#1a1a1a',
+          borderRadius: '16px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          overflow: 'hidden',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
+          boxSizing: 'border-box',
+          width: '100%'
+        }}
+      >
         <div style={{ width: '100%', height: '220px', background: '#000', overflow: 'hidden' }}>
           <img
             src="/images/SEO/Fun ATV City Tour experience with guided tours Guanajuato group.webp"
-            alt={lang === 'es' ? 'Turistas alegres posando en un vehículo todoterreno (ATV) durante un recorrido guiado por la ciudad con Tours Guanajuato, equipados con cascos y gafas protectoras.' : 'Cheerful tourists posing on ATV during a guided City Tour with tours Guanajuato wearing helmets and goggles.'}
-            title={lang === 'es' ? 'Divertida experiencia de recorrido en cuatrimoto (ATV) por la ciudad con visitas guiadas en grupo en Guanajuato.' : 'Fun ATV City Tour experience with guided tours Guanajuato group'}
+            alt={
+              lang === 'es'
+                ? 'Turistas alegres posando en un vehículo todoterreno (ATV) durante un recorrido guiado por la ciudad con Tours Guanajuato, equipados con cascos y gafas protectoras.'
+                : 'Cheerful tourists posing on ATV during a guided City Tour with tours Guanajuato wearing helmets and goggles.'
+            }
+            title={
+              lang === 'es'
+                ? 'Divertida experiencia de recorrido en cuatrimoto (ATV) por la ciudad con visitas guiadas en grupo en Guanajuato.'
+                : 'Fun ATV City Tour experience with guided tours Guanajuato group'
+            }
             style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           />
         </div>
-        <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between', gap: '1.5rem', boxSizing: 'border-box' }}>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.4rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Recorrido por la ciudad' : 'City Tour'}
-          </h3>
+        <div
+          style={{
+            padding: '1.5rem',
+            display: 'flex',
+            flexDirection: 'column',
+            flexGrow: 1,
+            justifyContent: 'space-between',
+            gap: '1.5rem',
+            boxSizing: 'border-box'
+          }}
+        >
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.4rem',
+                color: '#fff',
+                textTransform: 'uppercase',
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Tour Todoterreno (Off-road)
+            </h3>
+            <p
+              style={{
+                color: 'rgba(255, 255, 255, 0.8)',
+                fontSize: '0.98rem',
+                lineHeight: 1.65,
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Recorre los terrenos más desafiantes de la región en rutas diseñadas para quienes buscan máxima emoción y contacto directo con la naturaleza.
+            </p>
+          </div>
           <div>
             <a
-              href="https://www.gueytours.com/tours/tour-el-centro-san-miguel"
+              href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
               style={{
                 display: 'block',
                 textAlign: 'center',
@@ -641,47 +582,82 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 transition: 'opacity 0.3s ease'
               }}
             >
-              {lang === 'es' ? 'Ver Más' : 'View More'}
+              Reservar
             </a>
           </div>
         </div>
       </div>
 
       {/* --- TARJETA 2 --- */}
-      <div className="c5_card_2" style={{
-        background: '#1a1a1a',
-        borderRadius: '16px',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
-        overflow: 'hidden',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      <div
+        style={{
+          background: '#1a1a1a',
+          borderRadius: '16px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          overflow: 'hidden',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
+          boxSizing: 'border-box',
+          width: '100%'
+        }}
+      >
         <div style={{ width: '100%', height: '220px', background: '#000', overflow: 'hidden' }}>
           <img
             src="/images/SEO/Historic ruin stop on San Miguel Buggy Tour and tours Guanajuato.webp"
-            alt={lang === 'es' ? 'Dos turistas sonrientes frente a un antiguo arco de piedra durante un recorrido guiado en buggy por San Miguel (Guanajuato).' : 'Two female tourists smiling in front of an ancient stone arch during a guided San Miguel Buggy Tour, tours Guanajuato.'}
-            title={lang === 'es' ? 'Parada en ruinas históricas durante el recorrido en buggy por San Miguel y los tours en Guanajuato.' : 'Historic ruin stop on San Miguel Buggy Tour and tours Guanajuato'}
+            alt={
+              lang === 'es'
+                ? 'Dos turistas sonrientes frente a un antiguo arco de piedra durante un recorrido guiado en buggy por San Miguel (Guanajuato).'
+                : 'Two female tourists smiling in front of an ancient stone arch during a guided San Miguel Buggy Tour, tours Guanajuato.'
+            }
+            title={
+              lang === 'es'
+                ? 'Parada en ruinas históricas durante el recorrido en buggy por San Miguel y los tours en Guanajuato.'
+                : 'Historic ruin stop on San Miguel Buggy Tour and tours Guanajuato'
+            }
             style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           />
         </div>
-        <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between', gap: '1.5rem', boxSizing: 'border-box' }}>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.4rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Tour en buggy por San Miguel' : 'San Miguel Buggy Tour'}
-          </h3>
+        <div
+          style={{
+            padding: '1.5rem',
+            display: 'flex',
+            flexDirection: 'column',
+            flexGrow: 1,
+            justifyContent: 'space-between',
+            gap: '1.5rem',
+            boxSizing: 'border-box'
+          }}
+        >
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.4rem',
+                color: '#fff',
+                textTransform: 'uppercase',
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Tour en UTV
+            </h3>
+            <p
+              style={{
+                color: 'rgba(255, 255, 255, 0.8)',
+                fontSize: '0.98rem',
+                lineHeight: 1.65,
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Disfruta de potencia, estabilidad y comodidad en vehículos Side-by-Side ideales para compartir el camino acompañado por amigos o familiares.
+            </p>
+          </div>
           <div>
             <a
-              href="https://www.gueytours.com/tours/san-miguel-viejo"
+              href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
               style={{
                 display: 'block',
                 textAlign: 'center',
@@ -697,47 +673,82 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 transition: 'opacity 0.3s ease'
               }}
             >
-              {lang === 'es' ? 'Ver Más' : 'View More'}
+              Reservar
             </a>
           </div>
         </div>
       </div>
 
       {/* --- TARJETA 3 --- */}
-      <div className="c5_card_3" style={{
-        background: '#1a1a1a',
-        borderRadius: '16px',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
-        overflow: 'hidden',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
+      <div
+        style={{
+          background: '#1a1a1a',
+          borderRadius: '16px',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          overflow: 'hidden',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
+          boxSizing: 'border-box',
+          width: '100%'
+        }}
+      >
         <div style={{ width: '100%', height: '220px', background: '#000', overflow: 'hidden' }}>
           <img
             src="/images/SEO/Historic church stop during Atotonilco ATV Tour, tours Guanajuato.webp"
-            alt={lang === 'es' ? 'Vehículo todoterreno estacionado cerca de la fachada de una histórica iglesia blanca durante una excursión en cuatrimoto al aire libre en Atotonilco, Guanajuato.' : 'All-terrain vehicle parked near a historic white church facade during an outdoor Atotonilco ATV Tour, tours Guanajuato.'}
-            title={lang === 'es' ? 'Parada en una iglesia histórica durante el tour en cuatrimoto por Atotonilco, tours en Guanajuato' : 'Historic church stop during Atotonilco ATV Tour, tours Guanajuato'}
+            alt={
+              lang === 'es'
+                ? 'Vehículo todoterreno estacionado cerca de la fachada de una histórica iglesia blanca durante una excursión en cuatrimoto al aire libre en Atotonilco, Guanajuato.'
+                : 'All-terrain vehicle parked near a historic white church facade during an outdoor Atotonilco ATV Tour, tours Guanajuato.'
+            }
+            title={
+              lang === 'es'
+                ? 'Parada en una iglesia histórica durante el tour en cuatrimoto por Atotonilco, tours en Guanajuato'
+                : 'Historic church stop during Atotonilco ATV Tour, tours Guanajuato'
+            }
             style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           />
         </div>
-        <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between', gap: '1.5rem', boxSizing: 'border-box' }}>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.4rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Tour en cuatrimoto por Atotonilco' : 'Atotonilco ATV Tour'}
-          </h3>
+        <div
+          style={{
+            padding: '1.5rem',
+            display: 'flex',
+            flexDirection: 'column',
+            flexGrow: 1,
+            justifyContent: 'space-between',
+            gap: '1.5rem',
+            boxSizing: 'border-box'
+          }}
+        >
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.4rem',
+                color: '#fff',
+                textTransform: 'uppercase',
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Tour en Cuatrimotos
+            </h3>
+            <p
+              style={{
+                color: 'rgba(255, 255, 255, 0.8)',
+                fontSize: '0.98rem',
+                lineHeight: 1.65,
+                margin: 0,
+                wordBreak: 'break-word'
+              }}
+            >
+              Toma el control de una cuatrimoto de último modelo y vive una conducción ágil y divertida por senderos llenos de historia y paisajes sorprendentes.
+            </p>
+          </div>
           <div>
             <a
-              href="https://www.gueytours.com/tours/atotonilco"
+              href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
               style={{
                 display: 'block',
                 textAlign: 'center',
@@ -753,129 +764,15 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 transition: 'opacity 0.3s ease'
               }}
             >
-              {lang === 'es' ? 'Ver Más' : 'View More'}
+              Reservar
             </a>
           </div>
         </div>
       </div>
-
-      {/* --- TARJETA 4 --- */}
-      <div className="c5_card_4" style={{
-        background: '#1a1a1a',
-        borderRadius: '16px',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
-        overflow: 'hidden',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
-        <div style={{ width: '100%', height: '220px', background: '#000', overflow: 'hidden' }}>
-          <img
-            src="/images/SEO/Guided group on Atascadero ATV Tour along historic tours Guanajuato.webp"
-            alt={lang === 'es' ? 'Conductores de cuatrimotos recorren una calle empedrada cerca de edificios coloniales durante un tour en vehículos todoterreno (ATV) en Atascadero, Guanajuato.' : 'Riders on quads driving along a cobblestone street near colonial buildings during an Atascadero ATV Tour, tours Guanajuato.'}
-            title={lang === 'es' ? 'Guided group on Atascadero ATV Tour along historic tours Guanajuato' : 'Guided group on Atascadero ATV Tour along historic tours Guanajuato'}
-            style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-          />
-        </div>
-        <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between', gap: '1.5rem', boxSizing: 'border-box' }}>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.4rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Excursión en cuatrimoto en Atascadero' : 'Atascadero ATV Tour'}
-          </h3>
-          <div>
-            <a
-              href="https://www.gueytours.com/tours/atascadero"
-              style={{
-                display: 'block',
-                textAlign: 'center',
-                background: 'var(--orange, #d97736)',
-                color: '#fff',
-                padding: '0.75rem 1.5rem',
-                borderRadius: '8px',
-                fontWeight: 'bold',
-                fontFamily: 'var(--font-heading)',
-                textDecoration: 'none',
-                textTransform: 'uppercase',
-                letterSpacing: '0.05em',
-                transition: 'opacity 0.3s ease'
-              }}
-            >
-              {lang === 'es' ? 'Ver Más' : 'View More'}
-            </a>
-          </div>
-        </div>
-      </div>
-
-      {/* --- TARJETA 5 --- */}
-      <div className="c5_card_5" style={{
-        background: '#1a1a1a',
-        borderRadius: '16px',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
-        overflow: 'hidden',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
-        boxSizing: 'border-box',
-        width: '100%'
-      }}>
-        <div style={{ width: '100%', height: '220px', background: '#000', overflow: 'hidden' }}>
-          <img
-            src="/images/SEO/Outdoor group riding on Agua Espinosa ATV Tour with tours Guanajuato.webp"
-            alt={lang === 'es' ? 'Grupo de pilotos en cuatrimotos todoterreno explorando un sendero rural durante un tour en ATV por Agua Espinosa, Guanajuato.' : 'Group of riders on all-terrain quads exploring countryside trail during an Agua Espinosa ATV Tour, tours Guanajuato.'}
-            title={lang === 'es' ? 'Paseo grupal al aire libre en el tour en cuatrimoto (ATV) Agua Espinosa con Tours Guanajuato.' : 'Outdoor group riding on Agua Espinosa ATV Tour with tours Guanajuato'}
-            style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-          />
-        </div>
-        <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between', gap: '1.5rem', boxSizing: 'border-box' }}>
-          <h3 style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.4rem',
-            color: '#fff',
-            textTransform: 'uppercase',
-            margin: 0,
-            wordBreak: 'break-word'
-          }}>
-            {lang === 'es' ? 'Tour en cuatrimoto por Agua Espinosa' : 'Agua Espinosa ATV Tour'}
-          </h3>
-          <div>
-            <a
-              href="https://www.gueytours.com/tu-url-5"
-              style={{
-                display: 'block',
-                textAlign: 'center',
-                background: 'var(--orange, #d97736)',
-                color: '#fff',
-                padding: '0.75rem 1.5rem',
-                borderRadius: '8px',
-                fontWeight: 'bold',
-                fontFamily: 'var(--font-heading)',
-                textDecoration: 'none',
-                textTransform: 'uppercase',
-                letterSpacing: '0.05em',
-                transition: 'opacity 0.3s ease'
-              }}
-            >
-              {lang === 'es' ? 'Ver Más' : 'View More'}
-            </a>
-          </div>
-        </div>
-      </div>
-
     </div>
-
   </div>
 </section>
-{/* FIN SECTION - 5 TARJETAS PERFECTAS */}
+{/* FIN SECTION - 3 TARJETAS SUPERIORES */}
           
           
 
