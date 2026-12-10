@@ -425,25 +425,26 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
         
-        {/* INICIO SECTION - 3 TARJETAS SUPERIORES */}
+       {/* INICIO SECTION - 3 TARJETAS SUPERIORES */}
 <section
   style={{
-    padding: '6rem 2rem',
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem)',
     background: '#0b0b0b',
     color: '#fff',
     fontFamily: 'sans-serif',
     position: 'relative',
     boxSizing: 'border-box',
+    overflow: 'hidden',
     width: '100%'
   }}
 >
-  <div style={{ maxWidth: '1200px', margin: '0 auto', boxSizing: 'border-box' }}>
+  <div style={{ maxWidth: '1200px', margin: '0 auto', width: '100%', boxSizing: 'border-box' }}>
     {/* Título H2 y Párrafo Corto Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
+    <div style={{ textAlign: 'center', marginBottom: 'clamp(2.5rem, 5vw, 4rem)', boxSizing: 'border-box' }}>
       <h2
         style={{
           fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(2.2rem, 4vw, 3rem)',
+          fontSize: 'clamp(1.95rem, 4vw, 3rem)',
           color: 'var(--orange, #d97736)',
           textTransform: 'uppercase',
           letterSpacing: '0.05em',
@@ -469,8 +470,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           fontStyle: 'normal',
           fontWeight: '400',
           color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '18px',
-          lineHeight: 1.8,
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: '30px',
           maxWidth: '800px',
           margin: '0 auto',
           wordBreak: 'break-word'
@@ -486,14 +487,15 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    {/* Cuadrícula de 3 tarjetas */}
+    {/* Cuadrícula de 3 tarjetas: 1 sola fila de 3 en escritorio y 1 por una en móvil */}
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
-        gap: '2rem',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
+        gap: 'clamp(1.25rem, 2.5vw, 2rem)',
         maxWidth: '1160px',
         margin: '0 auto',
+        width: '100%',
         boxSizing: 'border-box'
       }}
     >
@@ -509,6 +511,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           justifyContent: 'space-between',
           boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
           boxSizing: 'border-box',
+          minWidth: 0,
           width: '100%'
         }}
       >
@@ -543,10 +546,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.4rem',
+                fontSize: '1.35rem',
+                fontWeight: '400',
                 color: '#fff',
                 textTransform: 'uppercase',
                 margin: 0,
+                lineHeight: 1.3,
                 wordBreak: 'break-word'
               }}
             >
@@ -579,7 +584,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 textDecoration: 'none',
                 textTransform: 'uppercase',
                 letterSpacing: '0.05em',
-                transition: 'opacity 0.3s ease'
+                transition: 'opacity 0.3s ease',
+                boxSizing: 'border-box'
               }}
             >
               Reservar
@@ -600,6 +606,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           justifyContent: 'space-between',
           boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
           boxSizing: 'border-box',
+          minWidth: 0,
           width: '100%'
         }}
       >
@@ -634,10 +641,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.4rem',
+                fontSize: '1.35rem',
+                fontWeight: '400',
                 color: '#fff',
                 textTransform: 'uppercase',
                 margin: 0,
+                lineHeight: 1.3,
                 wordBreak: 'break-word'
               }}
             >
@@ -670,7 +679,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 textDecoration: 'none',
                 textTransform: 'uppercase',
                 letterSpacing: '0.05em',
-                transition: 'opacity 0.3s ease'
+                transition: 'opacity 0.3s ease',
+                boxSizing: 'border-box'
               }}
             >
               Reservar
@@ -691,6 +701,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           justifyContent: 'space-between',
           boxShadow: '0 10px 30px rgba(0,0,0,0.5)',
           boxSizing: 'border-box',
+          minWidth: 0,
           width: '100%'
         }}
       >
@@ -725,10 +736,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.4rem',
+                fontSize: '1.35rem',
+                fontWeight: '400',
                 color: '#fff',
                 textTransform: 'uppercase',
                 margin: 0,
+                lineHeight: 1.3,
                 wordBreak: 'break-word'
               }}
             >
@@ -761,7 +774,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
                 textDecoration: 'none',
                 textTransform: 'uppercase',
                 letterSpacing: '0.05em',
-                transition: 'opacity 0.3s ease'
+                transition: 'opacity 0.3s ease',
+                boxSizing: 'border-box'
               }}
             >
               Reservar
