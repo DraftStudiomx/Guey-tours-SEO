@@ -82,8 +82,8 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'Renta de ATV', href: '/es/renta-de-cuatrimoto' },
     { label: 'San Miguel de Allende', href: '/es/tours-en-san-miguel-de-allende' },
     { label: 'Aventura todoterreno', href: '/es/aventura-todoterreno' },
-    { label: 'Tours Guanajuato', href: '/tours-guanajuato' },
-    { label: 'UTV', href: '/utv' },
+    { label: 'Tours en Guanajuato', href: '/es/tours-en-guanajuato' },
+    { label: 'UTV', href: '/es/utv' },
     { label: 'Tours en cuatrimoto', href: '/tours-in-cuatrimoto' },
   ] : [
     { label: 'ATV Rentals', href: '/atv-rentals' },
@@ -91,7 +91,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'Off-road adventure', href: '/off-road' },
     { label: 'Tours Guanajuato', href: '/tours-guanajuato' },
     { label: 'UTV', href: '/utv' },
-    { label: 'ATV tours', href: '/tours-in-cuatrimoto' },
+    { label: 'ATV tours', href: '/es/tours-en-cuatrimoto' },
   ]
 
   // Enlaces principales independientes y traducidos por idioma
