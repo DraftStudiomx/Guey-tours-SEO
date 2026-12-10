@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO-ES/Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours.webp" 
-    alt="Fotografía de una chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours" 
-    title="Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
+    src="/images/SEO-ES/Calles para realizar tours en Guanajuato en cuatrimotos.webp" 
+    alt=" Fotografía de una de las calles para realizar tours en Guanajuato en cuatrimotos" 
+    title=" Calles para realizar tours en Guanajuato en cuatrimotos"
     style={{
       position: 'absolute',
       top: 0,
@@ -205,9 +205,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         }}
       >
         <img
-          src="/images/que-conocer-guanajuato.jpg"
-          alt="Paisajes naturales, caminos de aventura y rutas en Guanajuato"
-          title="¿Qué puedes conocer en un tour por Guanajuato?"
+          src="/images/SEO-ES/Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours.webp
+          alt="Fotografía de una chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
+          title="Chica feliz por los tours en Guanajuato que ofrecemos en Guey Tours"
           style={{
             display: 'block',
             width: '100%',
