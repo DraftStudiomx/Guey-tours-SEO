@@ -678,7 +678,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               margin: 0
             }}
           >
-            Puedes optar por la renta de cuatrimoto individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
+            Puedes optar por la <a href="https://www.gueytours.com/es/renta-de-cuatrimoto" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>renta de cuatrimoto</a> individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
           </p>
         </div>
       </div>
