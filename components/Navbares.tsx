@@ -81,7 +81,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
   const toursChildren = isEs ? [
     { label: 'Renta de ATV', href: '/es/renta-de-cuatrimoto' },
     { label: 'San Miguel de Allende', href: '/es/tours-en-san-miguel-de-allende' },
-    { label: 'Aventura todoterreno', href: '/off-road' },
+    { label: 'Aventura todoterreno', href: '/es/aventura-todoterreno' },
     { label: 'Tours Guanajuato', href: '/tours-guanajuato' },
     { label: 'UTV', href: '/utv' },
     { label: 'Tours en cuatrimoto', href: '/tours-in-cuatrimoto' },
