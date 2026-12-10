@@ -429,6 +429,29 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
     width: '100%'
   }}
 >
+  <style>{`
+    @media (min-width: 900px) {
+      .c5_tours_grid {
+        grid-template-columns: repeat(6, 1fr) !important;
+      }
+      .c5_tour_1 {
+        grid-column: span 2 !important;
+      }
+      .c5_tour_2 {
+        grid-column: span 2 !important;
+      }
+      .c5_tour_3 {
+        grid-column: span 2 !important;
+      }
+      .c5_tour_4 {
+        grid-column: 2 / span 2 !important;
+      }
+      .c5_tour_5 {
+        grid-column: 4 / span 2 !important;
+      }
+    }
+  `}</style>
+
   <div style={{ maxWidth: '1200px', margin: '0 auto', boxSizing: 'border-box', width: '100%' }}>
     {/* Título H2 y Párrafo Introductorio */}
     <div style={{ textAlign: 'center', marginBottom: '4rem', boxSizing: 'border-box' }}>
@@ -474,9 +497,10 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
     {/* Contenedor Grid Unificado (3 arriba + 2 centradas abajo en escritorio, 1 por columna en móvil) */}
     <div
+      className="c5_tours_grid"
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+        gridTemplateColumns: 'minmax(0, 1fr)',
         gap: '2rem',
         maxWidth: '1160px',
         margin: '0 auto',
@@ -486,6 +510,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
     >
       {/* --- TARJETA 1: Tour por el Centro histórico --- */}
       <div
+        className="c5_tour_1"
         style={{
           background: '#1a1a1a',
           borderRadius: '16px',
@@ -520,21 +545,6 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           }}
         >
           <div>
-            <div
-              style={{
-                display: 'inline-block',
-                background: 'rgba(217, 119, 54, 0.15)',
-                color: 'var(--orange, #d97736)',
-                padding: '0.25rem 0.75rem',
-                borderRadius: '20px',
-                fontSize: '0.85rem',
-                fontWeight: 'bold',
-                marginBottom: '0.75rem',
-                border: '1px solid rgba(217, 119, 54, 0.3)'
-              }}
-            >
-              ⏱ Duración: 1 Hora
-            </div>
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
@@ -588,6 +598,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
       {/* --- TARJETA 2: Tour en cuatrimoto por San Miguel de Allende --- */}
       <div
+        className="c5_tour_2"
         style={{
           background: '#1a1a1a',
           borderRadius: '16px',
@@ -622,21 +633,6 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           }}
         >
           <div>
-            <div
-              style={{
-                display: 'inline-block',
-                background: 'rgba(217, 119, 54, 0.15)',
-                color: 'var(--orange, #d97736)',
-                padding: '0.25rem 0.75rem',
-                borderRadius: '20px',
-                fontSize: '0.85rem',
-                fontWeight: 'bold',
-                marginBottom: '0.75rem',
-                border: '1px solid rgba(217, 119, 54, 0.3)'
-              }}
-            >
-              ⏱ Duración: 2 Horas
-            </div>
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
@@ -690,6 +686,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
       {/* --- TARJETA 3: Tour en cuatrimoto en Atotonilco --- */}
       <div
+        className="c5_tour_3"
         style={{
           background: '#1a1a1a',
           borderRadius: '16px',
@@ -724,21 +721,6 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           }}
         >
           <div>
-            <div
-              style={{
-                display: 'inline-block',
-                background: 'rgba(217, 119, 54, 0.15)',
-                color: 'var(--orange, #d97736)',
-                padding: '0.25rem 0.75rem',
-                borderRadius: '20px',
-                fontSize: '0.85rem',
-                fontWeight: 'bold',
-                marginBottom: '0.75rem',
-                border: '1px solid rgba(217, 119, 54, 0.3)'
-              }}
-            >
-              ⏱ Duración: 2 Horas
-            </div>
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
@@ -792,6 +774,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
       {/* --- TARJETA 4: Tour en cuatrimoto en Atascadero --- */}
       <div
+        className="c5_tour_4"
         style={{
           background: '#1a1a1a',
           borderRadius: '16px',
@@ -826,21 +809,6 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           }}
         >
           <div>
-            <div
-              style={{
-                display: 'inline-block',
-                background: 'rgba(217, 119, 54, 0.15)',
-                color: 'var(--orange, #d97736)',
-                padding: '0.25rem 0.75rem',
-                borderRadius: '20px',
-                fontSize: '0.85rem',
-                fontWeight: 'bold',
-                marginBottom: '0.75rem',
-                border: '1px solid rgba(217, 119, 54, 0.3)'
-              }}
-            >
-              ⏱ Duración: 2 Horas
-            </div>
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
@@ -894,6 +862,7 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
 
       {/* --- TARJETA 5: Tour en cuatrimoto en Agua Espinosa --- */}
       <div
+        className="c5_tour_5"
         style={{
           background: '#1a1a1a',
           borderRadius: '16px',
@@ -928,21 +897,6 @@ Reconocido mundialmente por su arquitectura colonial, gastronomía y encanto cul
           }}
         >
           <div>
-            <div
-              style={{
-                display: 'inline-block',
-                background: 'rgba(217, 119, 54, 0.15)',
-                color: 'var(--orange, #d97736)',
-                padding: '0.25rem 0.75rem',
-                borderRadius: '20px',
-                fontSize: '0.85rem',
-                fontWeight: 'bold',
-                marginBottom: '0.75rem',
-                border: '1px solid rgba(217, 119, 54, 0.3)'
-              }}
-            >
-              ⏱ Duración: 2 Horas
-            </div>
             <h3
               style={{
                 fontFamily: 'var(--font-heading)',
