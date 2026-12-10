@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO-ES/Calles para realizar tours en Guanajuato en cuatrimotos.webp" 
-    alt=" Fotografía de una de las calles para realizar tours en Guanajuato en cuatrimotos" 
-    title=" Calles para realizar tours en Guanajuato en cuatrimotos"
+    src="/images/SEO-ES/Hermoso paisaje que ofrecen los tours en Guanajuato de Guey Tours.webp" 
+    alt=" Fotografía de un hermoso paisaje que ofrecen los tours en Guanajuato de Guey Tours" 
+    title=" Hermoso paisaje que ofrecen los tours en Guanajuato de Guey Tours"
     style={{
       position: 'absolute',
       top: 0,
@@ -1452,164 +1452,261 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* FIN SECTION 5 */}
 
 
+
+          {/* Inicio de section: Reserva tu tour en Guanajuato */}
+<section
+  style={{
+    padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
+    marginTop: '3rem',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.06) 100%)',
+    color: '#ffffff',
+    fontFamily: 'sans-serif',
+    position: 'relative',
+    boxSizing: 'border-box',
+    overflow: 'hidden',
+    width: '100%'
+  }}
+>
+  <div
+    style={{
+      maxWidth: '960px',
+      margin: '0 auto',
+      width: '100%',
+      boxSizing: 'border-box'
+    }}
+  >
+    <div
+      style={{
+        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.08) 100%)',
+        border: '1px solid rgba(217, 119, 54, 0.35)',
+        borderRadius: '20px',
+        padding: 'clamp(2rem, 4.5vw, 3.5rem) clamp(1.35rem, 3.5vw, 3rem)',
+        boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
+        textAlign: 'center',
+        boxSizing: 'border-box',
+        minWidth: 0
+      }}
+    >
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 4vw, 2.85rem)',
+          color: '#d97736',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          margin: '0 0 1rem 0',
+          lineHeight: 1.2
+        }}
+      >
+        Reserva tu tour en Guanajuato
+      </h2>
+      <div
+        style={{
+          width: '80px',
+          height: '3px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.75rem auto',
+          boxShadow: '0 0 12px var(--orange, #d97736)'
+        }}
+      />
+      <p
+        style={{
+          fontFamily: 'sans-serif',
+          fontStyle: 'normal',
+          fontWeight: '400',
+          color: 'rgba(255, 255, 255, 0.88)',
+          fontSize: 'clamp(1rem, 2vw, 18px)',
+          lineHeight: '30px',
+          margin: '0 auto 2.25rem auto',
+          maxWidth: '760px'
+        }}
+      >
+        Vive una aventura inolvidable en San Miguel de Allende y descubre el lado más emocionante del Bajío. ¡Elige tu ruta y asegura tu lugar hoy mismo!
+      </p>
+      <a
+        href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange, #d97736)',
+          color: '#ffffff',
+          padding: '0.9rem 2rem',
+          borderRadius: '10px',
+          textDecoration: 'none',
+          fontWeight: 'bold',
+          fontSize: '1rem',
+          letterSpacing: '0.03em',
+          boxShadow: '0 6px 18px rgba(217, 119, 54, 0.35)',
+          boxSizing: 'border-box'
+        }}
+      >
+        Contáctanos
+      </a>
+    </div>
+  </div>
+</section>
+{/* Fin de section: Reserva tu tour en Guanajuato */}
           
 
 
 
          {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
-      <section
-        id="faq"
+<section
+  id="faq"
+  style={{
+    background: 'var(--dark)',
+    padding: '6rem 0 4rem 0',
+    position: 'relative',
+  }}
+>
+  {/* Fondo con brillo sutil */}
+  <div
+    style={{
+      position: 'absolute',
+      top: '50%',
+      left: '50%',
+      transform: 'translate(-50%, -50%)',
+      width: '600px',
+      height: '600px',
+      background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
+      pointerEvents: 'none',
+    }}
+  />
+
+  <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
+    {/* Encabezado */}
+    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+      <div
         style={{
-          background: 'var(--dark)',
-          padding: '6rem 0 4rem 0',
-          position: 'relative',
+          fontFamily: 'var(--font-heading)',
+          color: 'var(--orange)',
+          fontSize: '0.85rem',
+          letterSpacing: '0.3em',
+          textTransform: 'uppercase',
+          marginBottom: '0.5rem',
         }}
       >
-        {/* Fondo con brillo sutil */}
-        <div style={{
-          position: 'absolute',
-          top: '50%',
-          left: '50%',
-          transform: 'translate(-50%, -50%)',
-          width: '600px',
-          height: '600px',
-          background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
-          pointerEvents: 'none',
-        }} />
+        ——— ¿Tienes preguntas? ———
+      </div>
+      <h2 className="section-heading">
+        Preguntas frecuentes sobre nuestros tours en Guanajuato
+      </h2>
+      <div className="section-divider" style={{ marginTop: '1rem' }} />
+    </div>
 
-        <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
+    {/* Acordeón de Preguntas */}
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+      {[
+        {
+          question: '¿Qué incluyen los tours en Guanajuato de Guey Tours?',
+          answer:
+            'Todos nuestros recorridos incluyen unidades de último modelo en óptimas condiciones, cascos y equipo de seguridad certificado, seguro de gastos médicos, capacitación básica antes de salir, acompañamiento de guías locales bilingües y fotografías de cortesía durante la ruta.',
+        },
+        {
+          question: '¿Dónde se realizan los tours de Guey Tours en Guanajuato?',
+          answer:
+            'Nuestras excursiones y rutas de aventura se realizan exclusivamente en San Miguel de Allende, Guanajuato, abarcando tanto zonas emblemáticas de la ciudad como senderos naturales, la Presa Allende y vestigios históricos de los alrededores.',
+        },
+        {
+          question: '¿Necesito experiencia previa para participar en un tour en cuatrimoto o UTV?',
+          answer:
+            'No necesitas experiencia previa. Antes de iniciar el recorrido te explicamos paso a paso cómo operar el vehículo y nuestros guías adaptan el ritmo de la ruta para que conduzcas con total confianza y seguridad.',
+        },
+        {
+          question: '¿Cuál es el horario de atención y cómo puedo reservar mi tour?',
+          answer:
+            'Atendemos todos los días en un horario de 9:00 a. m. a 5:00 p. m. Puedes reservar tu tour contactándonos directamente a través de nuestro sitio web y realizar tu pago mediante efectivo, tarjeta o transferencia bancaria.',
+        },
+      ].map((faq, i) => {
+        const isOpen = openIndex === i
 
-          {/* Encabezado */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div style={{
-              fontFamily: 'var(--font-heading)',
-              color: 'var(--orange)',
-              fontSize: '0.85rem',
-              letterSpacing: '0.3em',
-              textTransform: 'uppercase',
-              marginBottom: '0.5rem',
-            }}>
-              ——— {lang === 'en' ? 'Got questions?' : '¿Tienes preguntas?'} ———
+        return (
+          <div
+            key={i}
+            style={{
+              background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
+              border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
+              transition: 'background 0.3s, border-color 0.3s',
+            }}
+          >
+            <button
+              onClick={() => toggle(i)}
+              aria-expanded={isOpen}
+              style={{
+                width: '100%',
+                background: 'none',
+                border: 'none',
+                cursor: 'pointer',
+                padding: '1.4rem 1.75rem',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '1rem',
+                textAlign: 'left',
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'var(--font-heading)',
+                  fontWeight: 700,
+                  fontSize: '1rem',
+                  letterSpacing: '0.02em',
+                  color: isOpen ? 'var(--orange)' : 'white',
+                  transition: 'color 0.3s',
+                  lineHeight: 1.4,
+                }}
+              >
+                {faq.question}
+              </span>
+
+              <span
+                style={{
+                  flexShrink: 0,
+                  width: 28,
+                  height: 28,
+                  borderRadius: '50%',
+                  border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
+                  fontSize: '1.2rem',
+                  lineHeight: 1,
+                  transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
+                  transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
+                  fontWeight: 300,
+                }}
+              >
+                +
+              </span>
+            </button>
+
+            <div
+              style={{
+                overflow: 'hidden',
+                maxHeight: isOpen ? '400px' : '0',
+                transition: 'max-height 0.4s ease',
+              }}
+            >
+              <p
+                style={{
+                  color: 'rgba(255,255,255,0.7)',
+                  fontSize: '0.95rem',
+                  lineHeight: '30px',
+                  padding: '0 1.75rem 1.5rem',
+                  margin: 0,
+                  fontFamily: 'var(--font-body)',
+                }}
+              >
+                {faq.answer}
+              </p>
             </div>
-            <h2 className="section-heading">
-              {lang === 'en' ? 'FAQs about our tours in Guanajuato' : 'Preguntas frecuentes sobre nuestros tours en Guanajuato'}
-            </h2>
-            <div className="section-divider" style={{ marginTop: '1rem' }} />
           </div>
-
-          {/* Acordeón de Preguntas */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-            {[
-              {
-                q_en: 'What is included in your Tours Guanajuato packages?',
-                q_es: '¿Qué incluyen sus paquetes de Tours Guanajuato?',
-                a_en: 'Our Tours Guanajuato include high-performance all-terrain vehicles, protective safety gear (helmets and goggles), expert bilingual guides, fuel, and a comprehensive safety orientation before hitting the trails.',
-                a_es: 'Nuestros Tours Guanajuato incluyen vehículos todoterreno de alto rendimiento, equipo de protección de seguridad (cascos y gafas), guías bilingües expertos, combustible y una orientación de seguridad completa antes de salir a los senderos.',
-              },
-              {
-                q_en: 'Are your Guanajuato tours suitable for beginners with no off-road experience?',
-                q_es: '¿Sus tours en Guanajuato son adecuados para principiantes sin experiencia previa todoterreno?',
-                a_en: 'Yes, absolutely! Our professional guides provide hands-on instructions so drivers of all skill levels can safely enjoy our tours and navigate all-terrain paths with confidence.',
-                a_es: '¡Sí, absolutamente! Nuestros guías profesionales proporcionan instrucciones prácticas para que conductores de todos los niveles puedan disfrutar con seguridad de nuestros tours y recorrer los caminos todoterreno con total confianza.',
-              },
-              {
-                q_en: 'What should I bring for outdoor activities in San Miguel de Allende and Guanajuato?',
-                q_es: '¿Qué debo llevar para las actividades al aire libre en San Miguel de Allende y Guanajuato?',
-                a_en: 'We recommend wearing comfortable long pants, closed-toe shoes, sunblock, and sunglasses. Bringing a light jacket and a camera to capture the stunning scenery is also recommended.',
-                a_es: 'Recomendamos usar pantalones largos y cómodos, calzado cerrado, protector solar y gafas de sol. También se recomienda llevar una chaqueta ligera y una cámara para capturar los impresionantes paisajes.',
-              },
-              {
-                q_en: 'How far in advance should I book my Tours in Guanajuato?',
-                q_es: '¿Con cuánta anticipación debo reservar mis Tours en Guanajuato?',
-                a_en: 'Because our Tours Guanajuato and all-terrain rentals are highly popular among international travelers, we recommend booking at least 48 hours in advance to secure your preferred date and vehicle model.',
-                a_es: 'Debido a que nuestros Tours Guanajuato y alquileres todoterreno son muy populares entre los viajeros internacionales, recomendamos reservar con al menos 48 horas de anticipación para asegurar tu fecha preferida y el modelo de vehículo.',
-              },
-            ].map((faq, i) => {
-              const isOpen = openIndex === i
-              const question = lang === 'es' ? faq.q_es : faq.q_en
-              const answer = lang === 'es' ? faq.a_es : faq.a_en
-
-              return (
-                <div
-                  key={i}
-                  style={{
-                    background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
-                    border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
-                    transition: 'background 0.3s, border-color 0.3s',
-                  }}
-                >
-                  <button
-                    onClick={() => toggle(i)}
-                    aria-expanded={isOpen}
-                    style={{
-                      width: '100%',
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      padding: '1.4rem 1.75rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      gap: '1rem',
-                      textAlign: 'left',
-                    }}
-                  >
-                    <span style={{
-                      fontFamily: 'var(--font-heading)',
-                      fontWeight: 700,
-                      fontSize: '1rem',
-                      letterSpacing: '0.02em',
-                      color: isOpen ? 'var(--orange)' : 'white',
-                      transition: 'color 0.3s',
-                      lineHeight: 1.4,
-                    }}>
-                      {question}
-                    </span>
-
-                    <span style={{
-                      flexShrink: 0,
-                      width: 28,
-                      height: 28,
-                      borderRadius: '50%',
-                      border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
-                      fontSize: '1.2rem',
-                      lineHeight: 1,
-                      transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
-                      transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
-                      fontWeight: 300,
-                    }}>
-                      +
-                    </span>
-                  </button>
-
-                  <div style={{
-                    overflow: 'hidden',
-                    maxHeight: isOpen ? '400px' : '0',
-                    transition: 'max-height 0.4s ease',
-                  }}>
-                    <p style={{
-                      color: 'rgba(255,255,255,0.7)',
-                      fontSize: '0.95rem',
-                      lineHeight: 1.75,
-                      padding: '0 1.75rem 1.5rem',
-                      margin: 0,
-                      fontFamily: 'var(--font-body)',
-                    }}>
-                      {answer}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-        </div>
-      </section>
-      {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
+        )
+      })}
+    </div>
+  </div>
+</section>
+{/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
 
           
 
@@ -1838,7 +1935,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       {/* --- FIN DE LA DÉCIMA SECCIÓN --- */}
 
 {/* --- DATOS ESTRUCTURADOS (SEO: FAQPage) --- */}
-     {/* SCRIPT DE DATOS ESTRUCTURADOS JSON-LD PARA PREGUNTAS FRECUENTES (SEO FAQ SCHEMA) */}
+    {/* SCRIPT DE DATOS ESTRUCTURADOS JSON-LD PARA PREGUNTAS FRECUENTES (SEO FAQ SCHEMA) */}
 <script
   type="application/ld+json"
   dangerouslySetInnerHTML={{
@@ -1848,34 +1945,34 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is included in your Tours Guanajuato packages?",
+          "name": "¿Qué incluyen los tours en Guanajuato de Guey Tours?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our Tours Guanajuato include high-performance all-terrain vehicles, protective safety gear (helmets and goggles), expert bilingual guides, fuel, and a comprehensive safety orientation before hitting the trails."
+            "text": "Todos nuestros recorridos incluyen unidades de último modelo en óptimas condiciones, cascos y equipo de seguridad certificado, seguro de gastos médicos, capacitación básica antes de salir, acompañamiento de guías locales bilingües y fotografías de cortesía durante la ruta."
           }
         },
         {
           "@type": "Question",
-          "name": "Are your Guanajuato tours suitable for beginners with no off-road experience?",
+          "name": "¿Dónde se realizan los tours de Guey Tours en Guanajuato?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, absolutely! Our professional guides provide hands-on instructions so drivers of all skill levels can safely enjoy our tours and navigate all-terrain paths with confidence."
+            "text": "Nuestras excursiones y rutas de aventura se realizan exclusivamente en San Miguel de Allende, Guanajuato, abarcando tanto zonas emblemáticas de la ciudad como senderos naturales, la Presa Allende y vestigios históricos de los alrededores."
           }
         },
         {
           "@type": "Question",
-          "name": "What should I bring for outdoor activities in San Miguel de Allende and Guanajuato?",
+          "name": "¿Necesito experiencia previa para participar en un tour en cuatrimoto o UTV?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We recommend wearing comfortable long pants, closed-toe shoes, sunblock, and sunglasses. Bringing a light jacket and a camera to capture the stunning scenery is also recommended."
+            "text": "No necesitas experiencia previa. Antes de iniciar el recorrido te explicamos paso a paso cómo operar el vehículo y nuestros guías adaptan el ritmo de la ruta para que conduzcas con total confianza y seguridad."
           }
         },
         {
           "@type": "Question",
-          "name": "How far in advance should I book my Tours in Guanajuato?",
+          "name": "¿Cuál es el horario de atención y cómo puedo reservar mi tour?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Because our Tours Guanajuato and all-terrain rentals are highly popular among international travelers, we recommend booking at least 48 hours in advance to secure your preferred date and vehicle model."
+            "text": "Atendemos todos los días en un horario de 9:00 a. m. a 5:00 p. m. Puedes reservar tu tour contactándonos directamente a través de nuestro sitio web y realizar tu pago mediante efectivo, tarjeta o transferencia bancaria."
           }
         }
       ]
