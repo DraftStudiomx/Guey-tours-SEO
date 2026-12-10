@@ -473,8 +473,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Inicio de section: Renta de vehículos todoterreno para recorrer Guanajuato */}
 <section
   style={{
-    ['--gt-gto-s3-orange' as string]: 'var(--orange, #d97736)',
-    ['--gt-gto-s3-border' as string]: 'rgba(217, 119, 54, 0.32)',
     padding: 'clamp(3.5rem, 6vw, 6rem) clamp(1rem, 3vw, 1.5rem)',
     marginTop: '3rem',
     background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
@@ -513,9 +511,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         style={{
           width: '80px',
           height: '3px',
-          background: 'var(--gt-gto-s3-orange)',
+          background: 'var(--orange, #d97736)',
           margin: '0 auto',
-          boxShadow: '0 0 12px var(--gt-gto-s3-orange)'
+          boxShadow: '0 0 12px var(--orange, #d97736)'
         }}
       />
     </div>
@@ -524,7 +522,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     <div
       style={{
         background: 'rgba(255, 255, 255, 0.02)',
-        borderLeft: '4px solid var(--gt-gto-s3-orange)',
+        borderLeft: '4px solid var(--orange, #d97736)',
         borderRadius: '0 16px 16px 0',
         padding: 'clamp(1.4rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
         marginBottom: '3.5rem',
@@ -575,7 +573,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       <div
         style={{
           background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-          border: '1px solid var(--gt-gto-s3-border)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
           borderRadius: '16px',
           padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
           boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
@@ -592,7 +590,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               display: 'inline-block',
               padding: '0.3rem 0.8rem',
               background: 'rgba(217, 119, 54, 0.15)',
-              color: 'var(--gt-gto-s3-orange)',
+              color: 'var(--orange, #d97736)',
               borderRadius: '20px',
               fontSize: '0.8rem',
               fontWeight: 'bold',
@@ -631,7 +629,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       <div
         style={{
           background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-          border: '1px solid var(--gt-gto-s3-border)',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
           borderRadius: '16px',
           padding: 'clamp(1.6rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2rem)',
           boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
@@ -648,7 +646,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               display: 'inline-block',
               padding: '0.3rem 0.8rem',
               background: 'rgba(217, 119, 54, 0.15)',
-              color: 'var(--gt-gto-s3-orange)',
+              color: 'var(--orange, #d97736)',
               borderRadius: '20px',
               fontSize: '0.8rem',
               fontWeight: 'bold',
@@ -678,7 +676,14 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               margin: 0
             }}
           >
-            Puedes optar por la <a href="https://www.gueytours.com/es/renta-de-cuatrimoto" style={{ color: 'var(--orange)', textDecoration: 'none !important', fontWeight: 'bold' }}>renta de cuatrimoto</a> individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
+            Puedes optar por la{' '}
+            <a
+              href="https://www.gueytours.com/es/renta-de-cuatrimoto"
+              style={{ color: 'var(--orange)', textDecoration: 'none', fontWeight: 'bold' }}
+            >
+              renta de cuatrimoto
+            </a>{' '}
+            individual o elegir nuestros vehículos lado a lado (Side-by-Side), ideales para viajar acompañado con mayor comodidad y estabilidad.
           </p>
         </div>
       </div>
