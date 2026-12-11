@@ -357,7 +357,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           marginBottom: '1.5rem',
           wordBreak: 'break-word'
         }}>
-          {lang === 'es' ? 'Renta un RZR' : 'RZR rentals'}
+          {lang === 'es' ? 'Tours en RZR' : 'RZR tours'}
         </h3>
 
         <div>
