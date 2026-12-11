@@ -60,6 +60,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
 
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [mobileSubmenuOpen, setMobileSubmenuOpen] = useState<Record<string, boolean>>({})
   const [toursDropdownOpen, setToursDropdownOpen] = useState(false)
   const dropdownCloseTimeout = useRef<NodeJS.Timeout | null>(null)
 
@@ -75,6 +76,23 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
   }
   const closeDropdown = () => {
     dropdownCloseTimeout.current = setTimeout(() => setToursDropdownOpen(false), 120)
+  }
+
+  const toggleMobileSubmenu = (key: string) => {
+    setMobileSubmenuOpen(prev => ({
+      ...prev,
+      [key]: !prev[key],
+    }))
+  }
+
+  const handleToggleMobileMenu = () => {
+    setMobileOpen(prev => {
+      const next = !prev
+      if (!next) {
+        setMobileSubmenuOpen({})
+      }
+      return next
+    })
   }
 
   // Subcategorías completamente independientes y traducidas por idioma
@@ -406,7 +424,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginLeft: 'auto' }}>
           <LangToggle />
           <button
-            onClick={() => setMobileOpen(!mobileOpen)}
+            onClick={handleToggleMobileMenu}
             style={{ background: 'none', border: 'none', color: 'white', cursor: 'pointer', padding: '0.5rem' }}
             aria-label={mobileOpen ? 'Close menu' : 'Open menu'}
           >
@@ -429,33 +447,71 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
         }}>
           {allNavLinks.map(link => {
             const hasChildren = 'children' in link && link.children && link.children.length > 0
+            const submenuKey = `${link.label}-${link.href}`
+            const isSubmenuOpen = Boolean(hasChildren && mobileSubmenuOpen[submenuKey])
 
             return (
-              <div key={link.href} style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                <a
-                  href={link.href}
-                  onClick={() => {
-                    if (!hasChildren) setMobileOpen(false)
-                  }}
-                  style={{
-                    color: 'white',
-                    textDecoration: 'none',
-                    fontFamily: 'var(--font-heading)',
-                    fontWeight: 700,
-                    fontSize: '1.1rem',
-                    letterSpacing: '0.08em',
-                  }}
-                >
-                  {link.label}
-                </a>
+              <div key={submenuKey} style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.75rem' }}>
+                  <a
+                    href={link.href}
+                    onClick={() => {
+                      setMobileOpen(false)
+                      setMobileSubmenuOpen({})
+                    }}
+                    style={{
+                      color: 'white',
+                      textDecoration: 'none',
+                      fontFamily: 'var(--font-heading)',
+                      fontWeight: 700,
+                      fontSize: '1.1rem',
+                      letterSpacing: '0.08em',
+                      flex: 1,
+                    }}
+                  >
+                    {link.label}
+                  </a>
 
-                {hasChildren && (
+                  {hasChildren && (
+                    <button
+                      type="button"
+                      onClick={() => toggleMobileSubmenu(submenuKey)}
+                      aria-label={isSubmenuOpen ? `Collapse ${link.label}` : `Expand ${link.label}`}
+                      aria-expanded={isSubmenuOpen}
+                      style={{
+                        background: 'rgba(255,255,255,0.06)',
+                        border: '1px solid rgba(255,255,255,0.16)',
+                        borderRadius: 6,
+                        color: isSubmenuOpen ? 'var(--orange)' : 'white',
+                        cursor: 'pointer',
+                        width: 34,
+                        height: 34,
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexShrink: 0,
+                        transition: 'transform 0.2s, color 0.2s, border-color 0.2s',
+                      }}
+                    >
+                      <ChevronDown
+                        size={18}
+                        strokeWidth={2.5}
+                        style={{
+                          transform: isSubmenuOpen ? 'rotate(180deg)' : 'rotate(0deg)',
+                          transition: 'transform 0.2s ease',
+                        }}
+                      />
+                    </button>
+                  )}
+                </div>
+
+                {hasChildren && isSubmenuOpen && (
                   <div style={{
                     display: 'flex',
                     flexDirection: 'column',
                     gap: '0.5rem',
                     paddingLeft: '1rem',
-                    borderLeft: '2px solid rgba(107,191,46,0.3)',
+                    borderLeft: '2px solid var(--orange, rgba(107,191,46,0.3))',
                     marginLeft: '0.2rem',
                     marginTop: '0.2rem',
                     marginBottom: '0.3rem'
@@ -464,14 +520,18 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
                       <a
                         key={child.href}
                         href={child.href}
-                        onClick={() => setMobileOpen(false)}
+                        onClick={() => {
+                          setMobileOpen(false)
+                          setMobileSubmenuOpen({})
+                        }}
                         style={{
-                          color: 'rgba(255,255,255,0.75)',
+                          color: 'rgba(255,255,255,0.82)',
                           textDecoration: 'none',
                           fontFamily: 'var(--font-inter, var(--font-heading))',
                           fontWeight: 400,
                           fontSize: '0.95rem',
                           letterSpacing: '0.05em',
+                          padding: '0.15rem 0',
                         }}
                       >
                         {child.label}
