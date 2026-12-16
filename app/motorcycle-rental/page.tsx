@@ -1,5 +1,5 @@
 import type { Metadata } from 'next'
-import motorcycleRental from './motorcycleRental'
+import MotorcycleRental from './MotorcycleRental'
 
 export const metadata: Metadata = {
   title: 'Motorcycle Rentals in San Miguel de Allende | Guey Tours',
@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 }
 
 export default function Page() {
-  return <motorcycleRental />
+  return <MotorcycleRental />
 }
