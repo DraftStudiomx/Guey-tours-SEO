@@ -1689,49 +1689,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 {/* --- DATOS ESTRUCTURADOS (SEO: FAQPage) --- */}
      {/* SCRIPT DE DATOS ESTRUCTURADOS JSON-LD PARA PREGUNTAS FRECUENTES (SEO FAQ SCHEMA) */}
-<script
-  type="application/ld+json"
-  dangerouslySetInnerHTML={{
-    __html: JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Do I need prior driving experience to join an off-road tour?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No previous experience is required! Before starting the tour, our expert guides provide a comprehensive safety briefing and hands-on instructions so you can handle our off-road vehicles with complete confidence."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What should I wear for an off-road adventure in San Miguel de Allende?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "We recommend wearing comfortable long pants, closed-toe shoes (like sneakers or hiking boots), and sunglasses. Dust and mud are part of the fun, so bring clothes you don't mind getting a little dirty!"
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are your ATV rentals and tour routes safe for international tourists?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Absolutely. Safety is our top priority at Guey Tours. All our vehicles undergo strict maintenance inspections, and we provide certified helmets, goggles, and full guide support along every route."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I drive a SIDE BY SIDE vehicle with my family?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes! Our SIDE BY SIDE vehicles are designed for multi-passenger comfort and safety, making them the perfect choice for families or groups of friends who want to enjoy an off-road tour together."
-          }
-        }
-      ]
-    })
-  }}
-/>
+
 
           
 
