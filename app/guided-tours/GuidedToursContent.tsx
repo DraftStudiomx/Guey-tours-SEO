@@ -836,11 +836,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxSizing: 'border-box',
     }}
   >
+    {/* Encabezado centrado */}
     <div
       style={{
         textAlign: 'center',
         maxWidth: '820px',
-        margin: '0 auto 2.75rem auto',
+        margin: '0 auto 2.25rem auto',
       }}
     >
       <h2
@@ -883,263 +884,270 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
+    {/* Marco panoramico simetrico */}
+    <div
+      style={{
+        background: '#080808',
+        border: '1px solid rgba(217, 119, 54, 0.35)',
+        borderRadius: '16px',
+        padding: '0.6rem',
+        marginBottom: '2.25rem',
+        boxShadow: '0 18px 40px rgba(0, 0, 0, 0.7), 0 0 28px rgba(217, 119, 54, 0.12)',
+        boxSizing: 'border-box',
+      }}
+    >
+      <img
+        src="/images/SEO/Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende.webp"
+        alt="Photo of Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
+        title="Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
+        style={{
+          width: '100%',
+          height: 'clamp(250px, 36vw, 390px)',
+          objectFit: 'cover',
+          borderRadius: '12px',
+          display: 'block',
+        }}
+      />
+    </div>
+
+    {/* Cuadricula simetrica 2x2 de los 4 pilares */}
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))',
-        gap: 'clamp(2rem, 3.5vw, 3rem)',
-        alignItems: 'center',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
+        gap: '1.35rem',
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
-          background: '#080808',
-          border: '1px solid rgba(217, 119, 54, 0.35)',
-          borderRadius: '16px',
-          padding: '0.65rem',
-          boxShadow: '0 18px 40px rgba(0, 0, 0, 0.7), 0 0 28px rgba(217, 119, 54, 0.12)',
+          background: 'rgba(255, 255, 255, 0.025)',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '2px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.6rem',
+          display: 'grid',
+          gridTemplateColumns: '40px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
       >
-        <img
-          src="/images/SEO/Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende.webp"
-          alt="Photo of Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
-          title="Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
+        <span
           style={{
-            width: '100%',
-            aspectRatio: '4 / 3',
-            objectFit: 'cover',
-            borderRadius: '12px',
-            display: 'block',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.25rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.25,
+            letterSpacing: '0.05em',
           }}
-        />
+        >
+          01
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Knowledgeable Local Guides
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.88)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Our team knows every trail, shortcut, and historic landmark across San Miguel de Allende.
+          </p>
+        </div>
       </div>
 
       <div
         style={{
-          display: 'flex',
-          flexDirection: 'column',
-          minWidth: 0,
+          background: 'rgba(255, 255, 255, 0.025)',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '2px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.6rem',
+          display: 'grid',
+          gridTemplateColumns: '40px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
           boxSizing: 'border-box',
+          minWidth: 0,
         }}
       >
-        <div
+        <span
           style={{
-            display: 'grid',
-            gridTemplateColumns: '42px 1fr',
-            gap: '1rem',
-            alignItems: 'start',
-            paddingBottom: '1.25rem',
-            marginBottom: '1.25rem',
-            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
-            boxSizing: 'border-box',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.25rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.25,
+            letterSpacing: '0.05em',
           }}
         >
-          <span
+          02
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.2rem',
-              fontWeight: 800,
+              fontSize: '1.15rem',
               color: 'var(--orange, #d97736)',
-              lineHeight: 1.3,
-              letterSpacing: '0.05em',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              wordBreak: 'break-word',
             }}
           >
-            01
-          </span>
-          <div style={{ minWidth: 0 }}>
-            <h3
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: '1.15rem',
-                color: 'var(--orange, #d97736)',
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '0.35rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              Knowledgeable Local Guides
-            </h3>
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: '0.98rem',
-                lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                wordBreak: 'break-word',
-              }}
-            >
-              Our team knows every trail, shortcut, and historic landmark across San Miguel de Allende.
-            </p>
-          </div>
+            English-Speaking Tour Guides
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.88)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Communicate effortlessly with bilingual professionals who ensure nothing gets lost in translation.
+          </p>
         </div>
+      </div>
 
-        <div
+      <div
+        style={{
+          background: 'rgba(255, 255, 255, 0.025)',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '2px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.6rem',
+          display: 'grid',
+          gridTemplateColumns: '40px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <span
           style={{
-            display: 'grid',
-            gridTemplateColumns: '42px 1fr',
-            gap: '1rem',
-            alignItems: 'start',
-            paddingBottom: '1.25rem',
-            marginBottom: '1.25rem',
-            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
-            boxSizing: 'border-box',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.25rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.25,
+            letterSpacing: '0.05em',
           }}
         >
-          <span
+          03
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.2rem',
-              fontWeight: 800,
+              fontSize: '1.15rem',
               color: 'var(--orange, #d97736)',
-              lineHeight: 1.3,
-              letterSpacing: '0.05em',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              wordBreak: 'break-word',
             }}
           >
-            02
-          </span>
-          <div style={{ minWidth: 0 }}>
-            <h3
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: '1.15rem',
-                color: 'var(--orange, #d97736)',
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '0.35rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              English-Speaking Tour Guides
-            </h3>
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: '0.98rem',
-                lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                wordBreak: 'break-word',
-              }}
-            >
-              Communicate effortlessly with bilingual professionals who ensure nothing gets lost in translation.
-            </p>
-          </div>
+            Safety-Focused Adventures
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.88)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Every outing includes top-notch protective gear, well-maintained vehicles, and medical insurance.
+          </p>
         </div>
+      </div>
 
-        <div
+      <div
+        style={{
+          background: 'rgba(255, 255, 255, 0.025)',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '2px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.6rem',
+          display: 'grid',
+          gridTemplateColumns: '40px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <span
           style={{
-            display: 'grid',
-            gridTemplateColumns: '42px 1fr',
-            gap: '1rem',
-            alignItems: 'start',
-            paddingBottom: '1.25rem',
-            marginBottom: '1.25rem',
-            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
-            boxSizing: 'border-box',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.25rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.25,
+            letterSpacing: '0.05em',
           }}
         >
-          <span
+          04
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.2rem',
-              fontWeight: 800,
+              fontSize: '1.15rem',
               color: 'var(--orange, #d97736)',
-              lineHeight: 1.3,
-              letterSpacing: '0.05em',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              wordBreak: 'break-word',
             }}
           >
-            03
-          </span>
-          <div style={{ minWidth: 0 }}>
-            <h3
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: '1.15rem',
-                color: 'var(--orange, #d97736)',
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '0.35rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              Safety-Focused Adventures
-            </h3>
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: '0.98rem',
-                lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                wordBreak: 'break-word',
-              }}
-            >
-              Every outing includes top-notch protective gear, well-maintained vehicles, and medical insurance.
-            </p>
-          </div>
-        </div>
-
-        <div
-          style={{
-            display: 'grid',
-            gridTemplateColumns: '42px 1fr',
-            gap: '1rem',
-            alignItems: 'start',
-            boxSizing: 'border-box',
-          }}
-        >
-          <span
+            Personalized Customer Service
+          </h3>
+          <p
             style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.2rem',
-              fontWeight: 800,
-              color: 'var(--orange, #d97736)',
-              lineHeight: 1.3,
-              letterSpacing: '0.05em',
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.88)',
+              margin: 0,
+              wordBreak: 'break-word',
             }}
           >
-            04
-          </span>
-          <div style={{ minWidth: 0 }}>
-            <h3
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: '1.15rem',
-                color: 'var(--orange, #d97736)',
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '0.35rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              Personalized Customer Service
-            </h3>
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: '0.98rem',
-                lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                wordBreak: 'break-word',
-              }}
-            >
-              From your first message to your final stop, we treat you like a close friend.
-            </p>
-          </div>
+            From your first message to your final stop, we treat you like a close friend.
+          </p>
         </div>
       </div>
     </div>
@@ -1149,10 +1157,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          
-  
-
-          {/* --- SECCIÓN: Motorcycle rental requirements --- */}
+          {/* --- SECCION 5 --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -1164,301 +1169,481 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
-    <h2
-      style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.08em',
-        lineHeight: 1.2,
-        margin: '0 0 0.85rem 0',
-        wordBreak: 'break-word',
-      }}
-    >
-      Motorcycle rental requirements
-    </h2>
-
-    <div
-      style={{
-        width: '100px',
-        height: '2px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 1.35rem auto',
-        boxShadow: '0 0 10px var(--orange, #d97736)',
-      }}
-    />
-
-    <p
-      style={{
-        fontFamily: 'var(--font-body)',
-        fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
-        lineHeight: 1.75,
-        color: 'rgba(255, 255, 255, 0.88)',
-        maxWidth: '820px',
-        margin: '0 auto',
-        wordBreak: 'break-word',
-      }}
-    >
-      Before picking up your bike, make sure you meet these simple requirements:
-    </p>
-  </div>
-
   <div
     style={{
-      background: '#000',
-      border: '1px solid rgba(217, 119, 54, 0.3)',
-      borderRadius: '16px',
-      overflow: 'hidden',
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
-      boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+      background: 'linear-gradient(155deg, #141414 0%, #0a0a0a 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.09)',
+      borderRadius: '18px',
+      padding: 'clamp(2rem, 4vw, 3.25rem)',
+      boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
       boxSizing: 'border-box',
     }}
   >
+    {/* Encabezado */}
     <div
       style={{
-        width: '100%',
-        minHeight: '320px',
-        height: '100%',
-        overflow: 'hidden',
-        background: '#000',
-        position: 'relative',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'center',
-        padding: '1rem',
-        borderRight: '1px solid rgba(217, 119, 54, 0.15)',
-        boxSizing: 'border-box',
+        textAlign: 'center',
+        maxWidth: '820px',
+        margin: '0 auto 2.5rem auto',
       }}
     >
-      <video
-        src="/images/SEO/Motorcycle Rental 3 - Video Showcasing the Honda 150.mp4"
-        autoPlay
-        loop
-        muted
-        playsInline
-        title="Motorcycle Rental 3 - Video Showcasing the Honda 150"
+      <h2
         style={{
-          width: '100%',
-          height: '100%',
-          maxHeight: '420px',
-          objectFit: 'contain',
-          display: 'block',
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.7vw, 2.55rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          lineHeight: 1.18,
+          marginTop: 0,
+          marginBottom: '1rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        What to expect from your guided tour
+      </h2>
+
+      <div
+        style={{
+          width: '96px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.35rem auto',
+          boxShadow: '0 0 10px var(--orange, #d97736)',
         }}
       />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Booking with us is straightforward and stress-free. Here is how your guided tours unfold from start to finish:
+      </p>
     </div>
 
-    <div
-      style={{
-        padding: '2rem',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        flex: 1,
-        gap: '1.35rem',
-        boxSizing: 'border-box',
-        minWidth: 0,
-      }}
-    >
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem' }} id="card-requirements">
-        <div
+    {/* Panel interactivo tipo indicacion del guia */}
+    <div id="guided-tour-live-box" style={{ boxSizing: 'border-box' }}>
+      {/* Controles de seleccion de paso */}
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 220px), 1fr))',
+          gap: '0.75rem',
+          marginBottom: '1.5rem',
+        }}
+      >
+        <button
+          type="button"
+          className="tour-step-btn"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-live-box');
+            box?.querySelectorAll('.tour-step-btn').forEach((btn) => {
+              const el = btn as HTMLElement;
+              el.style.background = 'rgba(255, 255, 255, 0.03)';
+              el.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              el.style.color = 'rgba(255, 255, 255, 0.75)';
+            });
+            e.currentTarget.style.background = 'rgba(217, 119, 54, 0.18)';
+            e.currentTarget.style.borderColor = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#ffffff';
+
+            const cueEl = box?.querySelector('.tour-live-cue');
+            const titleEl = box?.querySelector('.tour-live-title');
+            const descEl = box?.querySelector('.tour-live-desc');
+            if (cueEl) cueEl.textContent = 'GUIDE CALLOUT // 01';
+            if (titleEl) titleEl.textContent = 'Step 1 - Choose your adventure experience';
+            if (descEl) {
+              descEl.textContent =
+                'Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.';
+            }
+          }}
           style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(3, 1fr)',
-            gap: '6px',
-            background: 'rgba(255,255,255,0.05)',
-            padding: '5px',
-            borderRadius: '8px',
-            border: '1px solid rgba(255,255,255,0.08)',
+            background: 'rgba(217, 119, 54, 0.18)',
+            border: '1px solid var(--orange, #d97736)',
+            borderRadius: '10px',
+            padding: '0.9rem 1rem',
+            color: '#ffffff',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.92rem',
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            cursor: 'pointer',
+            textAlign: 'left',
           }}
         >
-          <button
-            type="button"
-            onClick={(e) => {
-              const container = e.currentTarget.closest('#card-requirements');
-              container?.querySelectorAll('button').forEach((b) => {
-                b.style.background = 'transparent';
-                b.style.color = 'rgba(255,255,255,0.7)';
-              });
-              e.currentTarget.style.background = 'var(--orange, #d97736)';
-              e.currentTarget.style.color = '#fff';
-              const titleEl = container?.querySelector('.req-title');
-              const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = "Valid and Current Driver's License:";
-              if (contentEl) {
-                contentEl.textContent =
-                  "You must present an active, valid driver's license (and be over 18 years old).";
-              }
-            }}
-            style={{
-              background: 'var(--orange, #d97736)',
-              color: '#fff',
-              border: 'none',
-              padding: '0.55rem 0.5rem',
-              fontSize: '0.75rem',
-              fontWeight: 'bold',
-              borderRadius: '6px',
-              cursor: 'pointer',
-              fontFamily: 'var(--font-heading)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-            }}
-          >
-            License
-          </button>
+          Step 1
+        </button>
 
-          <button
-            type="button"
-            onClick={(e) => {
-              const container = e.currentTarget.closest('#card-requirements');
-              container?.querySelectorAll('button').forEach((b) => {
-                b.style.background = 'transparent';
-                b.style.color = 'rgba(255,255,255,0.7)';
-              });
-              e.currentTarget.style.background = 'var(--orange, #d97736)';
-              e.currentTarget.style.color = '#fff';
-              const titleEl = container?.querySelector('.req-title');
-              const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = 'Security Deposit:';
-              if (contentEl) {
-                contentEl.textContent =
-                  'A refundable security deposit is required at the time of pickup.';
-              }
-            }}
-            style={{
-              background: 'transparent',
-              color: 'rgba(255,255,255,0.7)',
-              border: 'none',
-              padding: '0.55rem 0.5rem',
-              fontSize: '0.75rem',
-              fontWeight: 'bold',
-              borderRadius: '6px',
-              cursor: 'pointer',
-              fontFamily: 'var(--font-heading)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-            }}
-          >
-            Deposit
-          </button>
+        <button
+          type="button"
+          className="tour-step-btn"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-live-box');
+            box?.querySelectorAll('.tour-step-btn').forEach((btn) => {
+              const el = btn as HTMLElement;
+              el.style.background = 'rgba(255, 255, 255, 0.03)';
+              el.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              el.style.color = 'rgba(255, 255, 255, 0.75)';
+            });
+            e.currentTarget.style.background = 'rgba(217, 119, 54, 0.18)';
+            e.currentTarget.style.borderColor = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#ffffff';
 
-          <button
-            type="button"
-            onClick={(e) => {
-              const container = e.currentTarget.closest('#card-requirements');
-              container?.querySelectorAll('button').forEach((b) => {
-                b.style.background = 'transparent';
-                b.style.color = 'rgba(255,255,255,0.7)';
-              });
-              e.currentTarget.style.background = 'var(--orange, #d97736)';
-              e.currentTarget.style.color = '#fff';
-              const titleEl = container?.querySelector('.req-title');
-              const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = 'Signed Rental Agreement:';
-              if (contentEl) {
-                contentEl.textContent =
-                  'Review and sign our straightforward rental terms before starting your ride.';
-              }
-            }}
-            style={{
-              background: 'transparent',
-              color: 'rgba(255,255,255,0.7)',
-              border: 'none',
-              padding: '0.55rem 0.5rem',
-              fontSize: '0.75rem',
-              fontWeight: 'bold',
-              borderRadius: '6px',
-              cursor: 'pointer',
-              fontFamily: 'var(--font-heading)',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-            }}
-          >
-            Agreement
-          </button>
-        </div>
-
-        <div
+            const cueEl = box?.querySelector('.tour-live-cue');
+            const titleEl = box?.querySelector('.tour-live-title');
+            const descEl = box?.querySelector('.tour-live-desc');
+            if (cueEl) cueEl.textContent = 'GUIDE CALLOUT // 02';
+            if (titleEl) titleEl.textContent = 'Step 2 - Meet your local guide';
+            if (descEl) {
+              descEl.textContent =
+                'Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.';
+            }
+          }}
           style={{
             background: 'rgba(255, 255, 255, 0.03)',
-            border: '1px solid rgba(217, 119, 54, 0.2)',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
             borderRadius: '10px',
-            padding: '1.25rem',
-            minHeight: '115px',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'center',
-            gap: '0.5rem',
+            padding: '0.9rem 1rem',
+            color: 'rgba(255, 255, 255, 0.75)',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.92rem',
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            cursor: 'pointer',
+            textAlign: 'left',
           }}
         >
-          <p
-            className="req-title"
+          Step 2
+        </button>
+
+        <button
+          type="button"
+          className="tour-step-btn"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-live-box');
+            box?.querySelectorAll('.tour-step-btn').forEach((btn) => {
+              const el = btn as HTMLElement;
+              el.style.background = 'rgba(255, 255, 255, 0.03)';
+              el.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              el.style.color = 'rgba(255, 255, 255, 0.75)';
+            });
+            e.currentTarget.style.background = 'rgba(217, 119, 54, 0.18)';
+            e.currentTarget.style.borderColor = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#ffffff';
+
+            const cueEl = box?.querySelector('.tour-live-cue');
+            const titleEl = box?.querySelector('.tour-live-title');
+            const descEl = box?.querySelector('.tour-live-desc');
+            if (cueEl) cueEl.textContent = 'GUIDE CALLOUT // 03';
+            if (titleEl) titleEl.textContent = 'Step 3 - Get ready for your outdoor adventure';
+            if (descEl) {
+              descEl.textContent =
+                'Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.';
+            }
+          }}
+          style={{
+            background: 'rgba(255, 255, 255, 0.03)',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderRadius: '10px',
+            padding: '0.9rem 1rem',
+            color: 'rgba(255, 255, 255, 0.75)',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.92rem',
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            cursor: 'pointer',
+            textAlign: 'left',
+          }}
+        >
+          Step 3
+        </button>
+
+        <button
+          type="button"
+          className="tour-step-btn"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-live-box');
+            box?.querySelectorAll('.tour-step-btn').forEach((btn) => {
+              const el = btn as HTMLElement;
+              el.style.background = 'rgba(255, 255, 255, 0.03)';
+              el.style.borderColor = 'rgba(255, 255, 255, 0.1)';
+              el.style.color = 'rgba(255, 255, 255, 0.75)';
+            });
+            e.currentTarget.style.background = 'rgba(217, 119, 54, 0.18)';
+            e.currentTarget.style.borderColor = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#ffffff';
+
+            const cueEl = box?.querySelector('.tour-live-cue');
+            const titleEl = box?.querySelector('.tour-live-title');
+            const descEl = box?.querySelector('.tour-live-desc');
+            if (cueEl) cueEl.textContent = 'GUIDE CALLOUT // 04';
+            if (titleEl) titleEl.textContent = 'Step 4 - Explore the surrounding landscapes';
+            if (descEl) {
+              descEl.textContent =
+                'Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!';
+            }
+          }}
+          style={{
+            background: 'rgba(255, 255, 255, 0.03)',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderRadius: '10px',
+            padding: '0.9rem 1rem',
+            color: 'rgba(255, 255, 255, 0.75)',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.92rem',
+            fontWeight: 700,
+            textTransform: 'uppercase',
+            letterSpacing: '0.05em',
+            cursor: 'pointer',
+            textAlign: 'left',
+          }}
+        >
+          Step 4
+        </button>
+      </div>
+
+      {/* Escenario activo de la indicacion */}
+      <div
+        style={{
+          background: '#0d0d0d',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderLeft: '4px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: 'clamp(1.75rem, 3.5vw, 2.5rem)',
+          marginBottom: '2rem',
+          boxShadow: '0 14px 32px rgba(0, 0, 0, 0.55)',
+        }}
+      >
+        <div
+          className="tour-live-cue"
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.82rem',
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.16em',
+            textTransform: 'uppercase',
+            fontWeight: 700,
+            marginBottom: '0.65rem',
+          }}
+        >
+          GUIDE CALLOUT // 01
+        </div>
+
+        <h3
+          className="tour-live-title"
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.3rem, 2.4vw, 1.75rem)',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.25,
+            marginTop: 0,
+            marginBottom: '0.85rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Step 1 - Choose your adventure experience
+        </h3>
+
+        <p
+          className="tour-live-desc"
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '1.03rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.88)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
+        </p>
+      </div>
+
+      {/* Lectura directa de los 4 pasos */}
+      <div
+        style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
+          gap: '1.25rem',
+          boxSizing: 'border-box',
+        }}
+      >
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.02)',
+            border: '1px solid rgba(255, 255, 255, 0.07)',
+            borderRadius: '12px',
+            padding: '1.35rem',
+            boxSizing: 'border-box',
+            minWidth: 0,
+          }}
+        >
+          <h3
             style={{
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
+              fontSize: '1.08rem',
               color: 'var(--orange, #d97736)',
               textTransform: 'uppercase',
               letterSpacing: '0.04em',
-              fontWeight: 700,
-              margin: 0,
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.5rem',
               wordBreak: 'break-word',
             }}
           >
-            Valid and Current Driver's License:
-          </p>
+            Step 1 - Choose your adventure experience
+          </h3>
           <p
-            className="req-content"
             style={{
               fontFamily: 'var(--font-body)',
-              fontSize: '0.98rem',
-              color: 'rgba(255,255,255,0.9)',
-              lineHeight: 1.65,
+              fontSize: '0.95rem',
+              lineHeight: 1.68,
+              color: 'rgba(255, 255, 255, 0.82)',
               margin: 0,
               wordBreak: 'break-word',
             }}
           >
-            You must present an active, valid driver's license (and be over 18 years old).
+            Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
           </p>
         </div>
-      </div>
 
-      <div style={{ marginTop: 'auto', paddingTop: '0.5rem', textAlign: 'center' }}>
-        <a
-          href="https://www.gueytours.com/contact"
+        <div
           style={{
-            display: 'inline-block',
-            background: 'transparent',
-            color: 'var(--orange, #d97736)',
-            border: '2px solid var(--orange, #d97736)',
-            padding: '0.8rem 1.8rem',
-            borderRadius: '50px',
-            fontWeight: 'bold',
-            fontFamily: 'var(--font-heading)',
-            textDecoration: 'none',
-            textTransform: 'uppercase',
-            fontSize: '0.85rem',
-            letterSpacing: '0.08em',
-            transition: 'all 0.3s ease',
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.background = 'var(--orange, #d97736)';
-            e.currentTarget.style.color = '#fff';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.background = 'transparent';
-            e.currentTarget.style.color = 'var(--orange, #d97736)';
+            background: 'rgba(255, 255, 255, 0.02)',
+            border: '1px solid rgba(255, 255, 255, 0.07)',
+            borderRadius: '12px',
+            padding: '1.35rem',
+            boxSizing: 'border-box',
+            minWidth: 0,
           }}
         >
-          Book your motorcycle
-        </a>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.08rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.5rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Step 2 - Meet your local guide
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.95rem',
+              lineHeight: 1.68,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.
+          </p>
+        </div>
+
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.02)',
+            border: '1px solid rgba(255, 255, 255, 0.07)',
+            borderRadius: '12px',
+            padding: '1.35rem',
+            boxSizing: 'border-box',
+            minWidth: 0,
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.08rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.5rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Step 3 - Get ready for your outdoor adventure
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.95rem',
+              lineHeight: 1.68,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.
+          </p>
+        </div>
+
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.02)',
+            border: '1px solid rgba(255, 255, 255, 0.07)',
+            borderRadius: '12px',
+            padding: '1.35rem',
+            boxSizing: 'border-box',
+            minWidth: 0,
+          }}
+        >
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.08rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.5rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Step 4 - Explore the surrounding landscapes
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.95rem',
+              lineHeight: 1.68,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!
+          </p>
+        </div>
       </div>
     </div>
   </div>
 </section>
-{/* --- FIN SECCIÓN: Motorcycle rental requirements --- */}
+{/* --- FIN SECCION 5 --- */}
 
+
+
+
+  
 
 
 
