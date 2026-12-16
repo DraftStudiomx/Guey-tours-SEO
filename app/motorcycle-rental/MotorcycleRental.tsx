@@ -169,6 +169,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     maxWidth: '1200px',
     marginLeft: 'auto',
     marginRight: 'auto',
+    boxSizing: 'border-box',
     overflowX: 'hidden',
   }}
 >
@@ -181,7 +182,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         color: 'var(--orange)',
         letterSpacing: '0.05em',
         lineHeight: 1.2,
-        marginBottom: '0.9rem',
+        marginTop: 0,
+        marginBottom: '0.85rem',
         wordBreak: 'break-word',
       }}
     >
@@ -193,7 +195,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         width: '70px',
         height: '2px',
         background: 'var(--orange)',
-        margin: '0 auto 1.5rem auto',
+        margin: '0 auto 1.35rem auto',
       }}
     />
 
@@ -213,20 +215,24 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   <div
     style={{
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
+      gap: '2rem',
+      alignItems: 'center',
       background: '#141414',
-      border: '1px solid rgba(255, 255, 255, 0.12)',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
       borderRadius: '14px',
-      padding: 'clamp(1.25rem, 3vw, 2.25rem)',
-      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45)',
+      padding: 'clamp(1.25rem, 3vw, 2rem)',
+      boxShadow: '0 12px 30px rgba(0, 0, 0, 0.45)',
+      boxSizing: 'border-box',
     }}
   >
     <div
       style={{
         borderRadius: '10px',
         overflow: 'hidden',
-        border: '1px solid rgba(255, 255, 255, 0.1)',
+        border: '1px solid rgba(255, 255, 255, 0.12)',
         background: '#0d0d0d',
-        maxHeight: '460px',
       }}
     >
       <img
@@ -235,75 +241,32 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
         style={{
           width: '100%',
-          height: '100%',
-          maxHeight: '460px',
+          height: 'auto',
           objectFit: 'cover',
           display: 'block',
         }}
       />
     </div>
 
-    <div
-      style={{
-        display: 'flex',
-        flexWrap: 'wrap',
-        gap: '0.75rem',
-        marginTop: '1.75rem',
-        paddingBottom: '1rem',
-        borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
-      }}
-    >
-      <button
-        type="button"
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem', minWidth: 0 }}>
+      <div
         style={{
-          background: 'var(--orange)',
-          color: '#fff',
-          border: '1px solid var(--orange)',
-          borderRadius: '6px',
-          padding: '0.65rem 1.25rem',
-          fontFamily: 'var(--font-heading)',
-          fontSize: '0.95rem',
-          fontWeight: 700,
-          textTransform: 'uppercase',
-          letterSpacing: '0.06em',
-          cursor: 'pointer',
+          background: '#0f0f0f',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderRadius: '10px',
+          padding: '1.15rem 1.35rem',
         }}
       >
-        Discover the city at your own pace
-      </button>
-
-      <button
-        type="button"
-        style={{
-          background: 'transparent',
-          color: 'rgba(255, 255, 255, 0.8)',
-          border: '1px solid rgba(255, 255, 255, 0.18)',
-          borderRadius: '6px',
-          padding: '0.65rem 1.25rem',
-          fontFamily: 'var(--font-heading)',
-          fontSize: '0.95rem',
-          fontWeight: 700,
-          textTransform: 'uppercase',
-          letterSpacing: '0.06em',
-          cursor: 'pointer',
-        }}
-      >
-        Enjoy a comfortable and agile riding experience
-      </button>
-    </div>
-
-    <div style={{ marginTop: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-      <div>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+            fontSize: 'clamp(1.05rem, 1.5vw, 1.2rem)',
             textTransform: 'uppercase',
-            color: '#fff',
+            color: 'var(--orange)',
             letterSpacing: '0.04em',
-            lineHeight: 1.3,
+            lineHeight: 1.25,
             marginTop: 0,
-            marginBottom: '0.65rem',
+            marginBottom: '0.45rem',
             wordBreak: 'break-word',
           }}
         >
@@ -312,8 +275,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         <p
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
+            fontSize: '0.96rem',
+            lineHeight: 1.65,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
@@ -323,17 +286,24 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         </p>
       </div>
 
-      <div>
+      <div
+        style={{
+          background: '#0f0f0f',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderRadius: '10px',
+          padding: '1.15rem 1.35rem',
+        }}
+      >
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+            fontSize: 'clamp(1.05rem, 1.5vw, 1.2rem)',
             textTransform: 'uppercase',
-            color: '#fff',
+            color: 'var(--orange)',
             letterSpacing: '0.04em',
-            lineHeight: 1.3,
+            lineHeight: 1.25,
             marginTop: 0,
-            marginBottom: '0.65rem',
+            marginBottom: '0.45rem',
             wordBreak: 'break-word',
           }}
         >
@@ -342,8 +312,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         <p
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
+            fontSize: '0.96rem',
+            lineHeight: 1.65,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
@@ -359,327 +329,290 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
-  <section
+
+
+         {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1200px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
     style={{
-      marginTop: '4.5rem',
-      padding: '0 1.5rem',
-      maxWidth: '1200px',
-      marginLeft: 'auto',
-      marginRight: 'auto',
+      background: 'linear-gradient(180deg, rgba(255,255,255,0.035) 0%, rgba(255,255,255,0.015) 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange)',
+      borderRadius: '16px',
+      padding: 'clamp(1.75rem, 4vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
       boxSizing: 'border-box',
-      overflowX: 'hidden',
     }}
   >
-    <div
-      style={{
-        background: 'linear-gradient(180deg, rgba(255,255,255,0.035) 0%, rgba(255,255,255,0.015) 100%)',
-        border: '1px solid rgba(255, 255, 255, 0.12)',
-        borderTop: '3px solid var(--orange)',
-        borderRadius: '16px',
-        padding: 'clamp(1.75rem, 4vw, 3rem)',
-        boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
-        boxSizing: 'border-box',
-      }}
-    >
-      <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.75rem auto' }}>
-        <h2
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.75rem, 3.6vw, 2.4rem)',
-            textTransform: 'uppercase',
-            color: 'var(--orange)',
-            letterSpacing: '0.05em',
-            lineHeight: 1.2,
-            marginTop: 0,
-            marginBottom: '0.85rem',
-            wordBreak: 'break-word',
-          }}
-        >
-          Honda 150 Motorcycle rental | Rates and options
-        </h2>
-  
-        <div
-          style={{
-            width: '72px',
-            height: '2px',
-            background: 'var(--orange)',
-            margin: '0 auto 1.35rem auto',
-          }}
-        />
-  
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
-            lineHeight: 1.75,
-            color: 'rgba(255, 255, 255, 0.88)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          We keep pricing simple and transparent so you can pick the plan that fits your itinerary. Check out our Honda 150 rental options:
-        </p>
-      </div>
-  
-      <div
+    <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.75rem auto' }}>
+      <h2
         style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))',
-          gap: '1.5rem',
-          alignItems: 'stretch',
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.85rem',
+          wordBreak: 'break-word',
         }}
       >
-        <div
-          style={{
-            background: '#141414',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            borderRadius: '12px',
-            padding: '1.75rem 1.5rem',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            gap: '1.25rem',
-            boxSizing: 'border-box',
-            minWidth: 0,
-          }}
-        >
-          <div>
-            <h3
+        Honda 150 Motorcycle rental | Rates and options
+      </h2>
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange)',
+          margin: '0 auto 1.35rem auto',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        We keep pricing simple and transparent so you can pick the plan that fits your itinerary. Check out our Honda 150 rental options:
+      </p>
+    </div>
+
+    <div
+      style={{
+        width: '100%',
+        overflowX: 'auto',
+        borderRadius: '12px',
+        border: '1px solid rgba(255, 255, 255, 0.12)',
+        background: '#121212',
+        boxShadow: '0 10px 28px rgba(0, 0, 0, 0.45)',
+      }}
+    >
+      <table
+        style={{
+          width: '100%',
+          borderCollapse: 'collapse',
+          textAlign: 'left',
+          minWidth: '560px',
+        }}
+      >
+        <thead>
+          <tr
+            style={{
+              background: '#191919',
+              borderBottom: '1px solid rgba(255, 255, 255, 0.14)',
+            }}
+          >
+            <th
               style={{
+                padding: '1.15rem 1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.25rem',
+                fontSize: '0.95rem',
                 textTransform: 'uppercase',
-                color: '#fff',
+                letterSpacing: '0.06em',
+                color: 'var(--orange)',
+              }}
+            >
+              Option
+            </th>
+            <th
+              style={{
+                padding: '1.15rem 1.5rem',
+                fontFamily: 'var(--font-heading)',
+                fontSize: '0.95rem',
+                textTransform: 'uppercase',
+                letterSpacing: '0.06em',
+                color: 'var(--orange)',
+              }}
+            >
+              Rate
+            </th>
+            <th
+              style={{
+                padding: '1.15rem 1.5rem',
+                fontFamily: 'var(--font-heading)',
+                fontSize: '0.95rem',
+                textTransform: 'uppercase',
+                letterSpacing: '0.06em',
+                color: 'var(--orange)',
+              }}
+            >
+              Details
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style={{ borderBottom: '1px solid rgba(255, 255, 255, 0.08)' }}>
+            <td
+              style={{
+                padding: '1.5rem',
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.2rem',
+                textTransform: 'uppercase',
                 letterSpacing: '0.04em',
-                lineHeight: 1.3,
-                marginTop: 0,
-                marginBottom: '0.85rem',
-                wordBreak: 'break-word',
+                color: '#fff',
+                verticalAlign: 'middle',
               }}
             >
               Hourly motorcycle rental
-            </h3>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
-                fontWeight: 800,
+                fontSize: '1.45rem',
+                fontWeight: 700,
                 color: 'var(--orange)',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '1rem',
-                wordBreak: 'break-word',
+                whiteSpace: 'nowrap',
+                verticalAlign: 'middle',
               }}
             >
               $500 MXN / hour
-            </p>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.98rem',
                 lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.82)',
-                margin: 0,
-                wordBreak: 'break-word',
+                color: 'rgba(255, 255, 255, 0.84)',
+                verticalAlign: 'middle',
               }}
             >
               Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
-            </p>
-          </div>
-  
-          <a
-            href="https://www.gueytours.com/contact"
+            </td>
+          </tr>
+
+          <tr
             style={{
-              display: 'inline-block',
-              textAlign: 'center',
-              background: 'var(--orange)',
-              color: '#ffffff',
-              fontFamily: 'var(--font-heading)',
-              fontSize: '0.95rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              fontWeight: '700',
-              padding: '0.85rem 1.75rem',
-              borderRadius: '50px',
-              textDecoration: 'none',
-              boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
+              background: 'rgba(255, 255, 255, 0.02)',
+              borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
             }}
           >
-            Book your motorcycle
-          </a>
-        </div>
-  
-        <div
-          style={{
-            background: '#171717',
-            border: '1px solid var(--orange)',
-            borderRadius: '12px',
-            padding: '1.75rem 1.5rem',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            gap: '1.25rem',
-            boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
-            boxSizing: 'border-box',
-            minWidth: 0,
-          }}
-        >
-          <div>
-            <h3
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.25rem',
+                fontSize: '1.2rem',
                 textTransform: 'uppercase',
-                color: '#fff',
                 letterSpacing: '0.04em',
-                lineHeight: 1.3,
-                marginTop: 0,
-                marginBottom: '0.85rem',
-                wordBreak: 'break-word',
+                color: '#fff',
+                verticalAlign: 'middle',
               }}
             >
               Full-Day motorcycle rental
-            </h3>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
-                fontWeight: 800,
+                fontSize: '1.45rem',
+                fontWeight: 700,
                 color: 'var(--orange)',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '1rem',
-                wordBreak: 'break-word',
+                whiteSpace: 'nowrap',
+                verticalAlign: 'middle',
               }}
             >
               $1,200 MXN / all day
-            </p>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.98rem',
                 lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.82)',
-                margin: 0,
-                wordBreak: 'break-word',
+                color: 'rgba(255, 255, 255, 0.84)',
+                verticalAlign: 'middle',
               }}
             >
               Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
-            </p>
-          </div>
-  
-          <a
-            href="https://www.gueytours.com/contact"
-            style={{
-              display: 'inline-block',
-              textAlign: 'center',
-              background: 'var(--orange)',
-              color: '#ffffff',
-              fontFamily: 'var(--font-heading)',
-              fontSize: '0.95rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              fontWeight: '700',
-              padding: '0.85rem 1.75rem',
-              borderRadius: '50px',
-              textDecoration: 'none',
-              boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            Book your motorcycle
-          </a>
-        </div>
-  
-        <div
-          style={{
-            background: '#141414',
-            border: '1px solid rgba(255, 255, 255, 0.1)',
-            borderRadius: '12px',
-            padding: '1.75rem 1.5rem',
-            display: 'flex',
-            flexDirection: 'column',
-            justifyContent: 'space-between',
-            gap: '1.25rem',
-            boxSizing: 'border-box',
-            minWidth: 0,
-          }}
-        >
-          <div>
-            <h3
+            </td>
+          </tr>
+
+          <tr>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: '1.25rem',
+                fontSize: '1.2rem',
                 textTransform: 'uppercase',
-                color: '#fff',
                 letterSpacing: '0.04em',
-                lineHeight: 1.3,
-                marginTop: 0,
-                marginBottom: '0.85rem',
-                wordBreak: 'break-word',
+                color: '#fff',
+                verticalAlign: 'middle',
               }}
             >
               24-Hour motorcycle rental
-            </h3>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
-                fontWeight: 800,
+                fontSize: '1.45rem',
+                fontWeight: 700,
                 color: 'var(--orange)',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '1rem',
-                wordBreak: 'break-word',
+                whiteSpace: 'nowrap',
+                verticalAlign: 'middle',
               }}
             >
               $1,500 MXN / 24 hours
-            </p>
-  
-            <p
+            </td>
+            <td
               style={{
+                padding: '1.5rem',
                 fontFamily: 'var(--font-body)',
                 fontSize: '0.98rem',
                 lineHeight: 1.7,
-                color: 'rgba(255, 255, 255, 0.82)',
-                margin: 0,
-                wordBreak: 'break-word',
+                color: 'rgba(255, 255, 255, 0.84)',
+                verticalAlign: 'middle',
               }}
             >
               Complete round-the-clock freedom for multi-day travelers and extended adventures.
-            </p>
-          </div>
-  
-          <a
-            href="https://www.gueytours.com/contact"
-            style={{
-              display: 'inline-block',
-              textAlign: 'center',
-              background: 'var(--orange)',
-              color: '#ffffff',
-              fontFamily: 'var(--font-heading)',
-              fontSize: '0.95rem',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              fontWeight: '700',
-              padding: '0.85rem 1.75rem',
-              borderRadius: '50px',
-              textDecoration: 'none',
-              boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            Book your motorcycle
-          </a>
-        </div>
-      </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
     </div>
-  </section>
-  {/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+
+    <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
+      <a
+        href="https://www.gueytours.com/contact"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange)',
+          color: '#ffffff',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1.1rem',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          fontWeight: '700',
+          padding: '1rem 2.5rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.4)',
+        }}
+      >
+        Book your motorcycle
+      </a>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
 
 
 
