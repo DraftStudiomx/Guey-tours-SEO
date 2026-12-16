@@ -103,6 +103,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'Tours en Guanajuato', href: '/es/tours-en-guanajuato' },
     { label: 'UTV', href: '/es/utv' },
     { label: 'Tours en cuatrimoto', href: '/es/tours-en-cuatrimoto' },
+    { label: 'Tours en cuatrimoto', href: '/es/renta-de-motocicletas' },
   ] : [
     { label: 'ATV Rentals', href: '/atv-rentals' },
     { label: 'San Miguel de Allende', href: '/san-miguel-de-allende-tours' },
@@ -110,6 +111,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'Tours Guanajuato', href: '/tours-guanajuato' },
     { label: 'UTV', href: '/utv' },
     { label: 'ATV tours', href: '/tours-in-cuatrimoto' },
+    { label: 'ATV tours', href: '/motorcycle-rental' },
   ]
 
   // Enlaces principales independientes y traducidos por idioma
