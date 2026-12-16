@@ -1179,7 +1179,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           href="https://www.gueytours.com/tours-guanajuato"
           style={{
             color: 'var(--orange, #d97736)',
-            textDecoration: 'underline',
+            textDecoration: 'none',
             fontWeight: 600,
           }}
         >
@@ -1190,7 +1190,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           href="https://www.gueytours.com/atv-rentals"
           style={{
             color: 'var(--orange, #d97736)',
-            textDecoration: 'underline',
+            textDecoration: 'none',
             fontWeight: 600,
           }}
         >
@@ -1335,165 +1335,131 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
+          {/* --- SECCIÓN CTA: Ready for your next motorcycle adventure? --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    marginBottom: '4rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background:
+        'radial-gradient(circle at 50% 0%, rgba(217, 119, 54, 0.14) 0%, rgba(20, 20, 20, 0.98) 60%, #101010 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.14)',
+      borderTop: '3px solid var(--orange, #d97736)',
+      borderRadius: '16px',
+      padding: 'clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3.5vw, 3rem)',
+      textAlign: 'center',
+      boxShadow: '0 16px 40px rgba(0, 0, 0, 0.6)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+        textTransform: 'uppercase',
+        color: 'var(--orange, #d97736)',
+        letterSpacing: '0.05em',
+        lineHeight: 1.2,
+        marginTop: 0,
+        marginBottom: '0.9rem',
+        wordBreak: 'break-word',
+      }}
+    >
+      Ready for your next motorcycle aAdventure?
+    </h2>
+
+    <div
+      style={{
+        width: '72px',
+        height: '2px',
+        background: 'var(--orange, #d97736)',
+        margin: '0 auto 1.4rem auto',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.55vw, 1.08rem)',
+        lineHeight: 1.78,
+        color: 'rgba(255, 255, 255, 0.88)',
+        maxWidth: '820px',
+        margin: '0 auto 2.25rem auto',
+        wordBreak: 'break-word',
+      }}
+    >
+      Don&apos;t let transportation hold back your trip. Grab the handlebars of a reliable Honda 150 and experience the freedom, comfort, and excitement of San Miguel de Allende on two wheels with <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours.</a>
+    </p>
+
+    <div
+      style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: '1rem',
+      }}
+    >
+      <a
+        href="https://www.gueytours.com/contact"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange, #d97736)',
+          color: '#ffffff',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1.05rem',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          fontWeight: 700,
+          padding: '1rem 2.25rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
+        }}
+      >
+        Reserve Your Honda 150 Today
+      </a>
+
+      <a
+        href="https://wa.me/5214151090021?text=Hi!%20I%27d%20like%20to%20reserve%20the%20Honda%20150%20Motorbike.%20Could%20you%20let%20me%20know%20availability%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+          display: 'inline-block',
+          background: 'transparent',
+          color: '#ffffff',
+          border: '1px solid rgba(255, 255, 255, 0.28)',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1.05rem',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          fontWeight: 700,
+          padding: '1rem 2.25rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+        }}
+      >
+        Contact Us on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN CTA: Ready for your next motorcycle adventure? --- */}
+
           
 
 
 
-          {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
-      <section
-        id="faq"
-        style={{
-          background: 'var(--dark)',
-          padding: '6rem 0 4rem 0',
-          position: 'relative',
-        }}
-      >
-        {/* Fondo con brillo sutil */}
-        <div style={{
-          position: 'absolute',
-          top: '50%',
-          left: '50%',
-          transform: 'translate(-50%, -50%)',
-          width: '600px',
-          height: '600px',
-          background: 'radial-gradient(circle, rgba(232,84,26,0.04) 0%, transparent 70%)',
-          pointerEvents: 'none',
-        }} />
-
-        <div style={{ maxWidth: '860px', margin: '0 auto', padding: '0 2rem' }}>
-
-          {/* Encabezado */}
-          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-            <div style={{
-              fontFamily: 'var(--font-heading)',
-              color: 'var(--orange)',
-              fontSize: '0.85rem',
-              letterSpacing: '0.3em',
-              textTransform: 'uppercase',
-              marginBottom: '0.5rem',
-            }}>
-              ——— {lang === 'en' ? 'Got questions?' : '¿Tienes preguntas?'} ———
-            </div>
-            <h2 className="section-heading">
-              {lang === 'en' ? 'FREQUENTLY ASKED QUESTIONS' : 'PREGUNTAS FRECUENTES'}
-            </h2>
-            <div className="section-divider" style={{ marginTop: '1rem' }} />
-          </div>
-
-          {/* Acordeón de Preguntas */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-            {[
-              {
-                q_en: 'Do I need prior driving experience to join an off-road tour?',
-                q_es: '¿Necesito experiencia previa en conducción para participar en una excursión todoterreno?',
-                a_en: 'No previous experience is required! Before starting the tour, our expert guides provide a comprehensive safety briefing and hands-on instructions so you can handle our off-road vehicles with complete confidence.',
-                a_es: '¡No se requiere experiencia previa! Antes de comenzar el recorrido, nuestros guías expertos ofrecen una charla de seguridad completa e instrucciones prácticas para que puedas manejar nuestros vehículos todoterreno con total confianza.',
-              },
-              {
-                q_en: 'What should I wear for an off-road adventure in San Miguel de Allende?',
-                q_es: '¿Qué debería ponerme para una aventura todoterreno en San Miguel de Allende?',
-                a_en: 'We recommend wearing comfortable long pants, closed-toe shoes (like sneakers or hiking boots), and sunglasses. Dust and mud are part of the fun, so bring clothes you dont mind getting a little dirty!',
-                a_es: 'Recomendamos usar pantalones largos y cómodos, calzado cerrado (como zapatillas deportivas o botas de senderismo) y gafas de sol. El polvo y el barro son parte de la diversión, ¡así que trae ropa que no te importe ensuciar un poco!',
-              },
-              {
-                q_en: 'Are your ATV rentals and tour routes safe for international tourists?',
-                q_es: '¿Son seguros para los turistas internacionales sus servicios de alquiler de vehículos todoterreno (ATV) y sus rutas de excursión?',
-                a_en: 'Absolutely. Safety is our top priority at Guey Tours. All our vehicles undergo strict maintenance inspections, and we provide certified helmets, goggles, and full guide support along every route.',
-                a_es: 'Por supuesto. La seguridad es nuestra máxima prioridad en Guey Tours. Todos nuestros vehículos se someten a estrictas revisiones de mantenimiento y proporcionamos cascos y gafas certificados, además de contar con el acompañamiento completo de un guía en todas las rutas.',
-              },
-              {
-                q_en: 'Can I drive a SIDE BY SIDE vehicle with my family?',
-                q_es: '¿Puedo conducir un vehículo tipo «side-by-side» con mi familia?',
-                a_en: 'Yes! Our SIDE BY SIDE vehicles are designed for multi-passenger comfort and safety, making them the perfect choice for families or groups of friends who want to enjoy an off-road tour together.',
-                a_es: '¡Sí! Nuestros vehículos SIDE BY SIDE están diseñados para la comodidad y seguridad de varios pasajeros, lo que los convierte en la opción perfecta para familias o grupos de amigos que quieren disfrutar juntos de un recorrido todoterreno.',
-              },
-            ].map((faq, i) => {
-              const isOpen = openIndex === i
-              const question = lang === 'es' ? faq.q_es : faq.q_en
-              const answer = lang === 'es' ? faq.a_es : faq.a_en
-
-              return (
-                <div
-                  key={i}
-                  style={{
-                    background: isOpen ? 'rgba(232,84,26,0.06)' : 'rgba(255,255,255,0.03)',
-                    border: `1px solid ${isOpen ? 'rgba(232,84,26,0.35)' : 'rgba(255,255,255,0.07)'}`,
-                    transition: 'background 0.3s, border-color 0.3s',
-                  }}
-                >
-                  <button
-                    onClick={() => toggle(i)}
-                    aria-expanded={isOpen}
-                    style={{
-                      width: '100%',
-                      background: 'none',
-                      border: 'none',
-                      cursor: 'pointer',
-                      padding: '1.4rem 1.75rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'space-between',
-                      gap: '1rem',
-                      textAlign: 'left',
-                    }}
-                  >
-                    <span style={{
-                      fontFamily: 'var(--font-heading)',
-                      fontWeight: 700,
-                      fontSize: '1rem',
-                      letterSpacing: '0.02em',
-                      color: isOpen ? 'var(--orange)' : 'white',
-                      transition: 'color 0.3s',
-                      lineHeight: 1.4,
-                    }}>
-                      {question}
-                    </span>
-
-                    <span style={{
-                      flexShrink: 0,
-                      width: 28,
-                      height: 28,
-                      borderRadius: '50%',
-                      border: `1.5px solid ${isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.25)'}`,
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      color: isOpen ? 'var(--orange)' : 'rgba(255,255,255,0.5)',
-                      fontSize: '1.2rem',
-                      lineHeight: 1,
-                      transition: 'border-color 0.3s, color 0.3s, transform 0.3s',
-                      transform: isOpen ? 'rotate(45deg)' : 'rotate(0deg)',
-                      fontWeight: 300,
-                    }}>
-                      +
-                    </span>
-                  </button>
-
-                  <div style={{
-                    overflow: 'hidden',
-                    maxHeight: isOpen ? '400px' : '0',
-                    transition: 'max-height 0.4s ease',
-                  }}>
-                    <p style={{
-                      color: 'rgba(255,255,255,0.7)',
-                      fontSize: '0.95rem',
-                      lineHeight: 1.75,
-                      padding: '0 1.75rem 1.5rem',
-                      margin: 0,
-                      fontFamily: 'var(--font-body)',
-                    }}>
-                      {answer}
-                    </p>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-        </div>
-      </section>
-
-          {/* --- OCTAVA SECCIÓN: Preguntas Frecuentes (FAQ) --- */}
+          
 
           
 
