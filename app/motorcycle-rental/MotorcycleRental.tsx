@@ -155,237 +155,198 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    {lang === 'es' ? 'Contáctanos' : 'Contact Us'}
+    Reserve now
   </a>
 </div>
 
 
 
-          {/* Segunda sección: Tres tarjetas (Videos con Alt/Title + Títulos + Botones) */}
-<div style={{ marginTop: '4rem' }}>
-  {/* Título de la sección */}
-  <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-    <h2 style={{
-      fontFamily: 'var(--font-heading)',
-      fontSize: 'clamp(2rem, 4vw, 2.5rem)',
-      textTransform: 'uppercase',
-      color: '#fff',
-      letterSpacing: '0.05em',
-      marginBottom: '0.5rem',
-      wordBreak: 'break-word',
-    }}>
-      {lang === 'es' ? 'Nuestras Experiencias y Vehículos' : 'Our Experiences & Vehicles'}
-    </h2>
-    <div style={{
-      width: '80px',
-      height: '2px',
-      background: 'var(--orange, #d97736)',
-      margin: '0 auto',
-      boxShadow: '0 0 8px var(--orange, #d97736)'
-    }} />
-  </div>
-
-  {/* Contenedor de las 3 Tarjetas (Responsive Grid) */}
-  <div style={{
-    display: 'grid',
-    gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-    gap: '2rem',
+          {/* --- SECCIÓN: Explore San Miguel de Allende with our motorcycle rentals --- */}
+<section
+  style={{
+    marginTop: '4rem',
     padding: '0 1rem',
     maxWidth: '1200px',
-    margin: '0 auto'
-  }}>
-    
-    {/* --- TARJETA 1: Video Motorcycle --- */}
-    <div style={{
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
       background: '#1a1a1a',
       borderRadius: '16px',
       border: '1px solid rgba(255, 255, 255, 0.1)',
-      overflow: 'hidden',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'space-between',
-      boxShadow: '0 10px 30px rgba(0,0,0,0.5)'
-    }}>
-      <div style={{ width: '100%', height: '220px', background: '#000', position: 'relative' }}>
-        <video 
-          autoPlay 
-          loop 
-          muted 
-          playsInline 
-          title={lang === 'es' ? 'Alquiler de motos todoterreno de Guey Tours' : 'Guey Tours Motorcycle Rentals for Off-Road'}
-          aria-label={lang === 'es' ? 'Imagen de las motocicletas todoterreno de alquiler de Guey Tours sobre fondo negro.' : 'Image of Guey Tours Motorcycle Rentals for off-road with a black background'}
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-        >
-          <source src="/images/SEO/Guey Tours Motorcycle Rentals for Off-Road.mp4" type="video/mp4" />
-          Tu navegador no soporta videos.
-        </video>
-      </div>
-
-      <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between' }}>
-        <h3 style={{
+      padding: 'clamp(1.5rem, 3.5vw, 2.75rem)',
+      boxShadow: '0 10px 30px rgba(0, 0, 0, 0.45)',
+    }}
+  >
+    {/* --- Encabezado principal: H2 + Párrafo 1 --- */}
+    <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.5rem auto' }}>
+      {/* Título principal (H2) */}
+      <h2
+        style={{
           fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
           textTransform: 'uppercase',
-          marginBottom: '1.5rem',
-          wordBreak: 'break-word'
-        }}>
-          {lang === 'es' ? 'Renta de Motorcycle' : 'Motorcycle rentals'}
-        </h3>
+          color: '#fff',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginBottom: '0.75rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Explore San Miguel de Allende with our motorcycle rentals
+      </h2>
 
-        <div>
-          <a 
-            href="https://www.gueytours.com/rentals/moto" 
+      {/* Línea divisoria */}
+      <div
+        style={{
+          width: '80px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.5rem auto',
+          boxShadow: '0 0 8px var(--orange, #d97736)',
+        }}
+      />
+
+      {/* Párrafo 1 */}
+      <p
+        style={{
+          fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+          fontSize: 'clamp(0.98rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.85)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
+      </p>
+    </div>
+    {/* --- Fin Encabezado principal: H2 + Párrafo 1 --- */}
+
+    {/* --- Grid principal: Imagen + Bloques H3 --- */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+        gap: '2rem',
+        alignItems: 'center',
+      }}
+    >
+      {/* --- Imagen de la sección --- */}
+      <div
+        style={{
+          borderRadius: '14px',
+          overflow: 'hidden',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          background: '#111',
+          aspectRatio: '4 / 3',
+        }}
+      >
+        <img
+          src="/images/SEO/tu-imagen-motorcycle.jpg" // Cambia por la ruta real de tu imagen
+          alt="Explore San Miguel de Allende with our motorcycle rentals"
+          title="Explore San Miguel de Allende with our motorcycle rentals"
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'cover',
+            display: 'block',
+          }}
+        />
+      </div>
+      {/* --- Fin Imagen de la sección --- */}
+
+      {/* --- Columna de subsecciones: H3 + Párrafos --- */}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+        {/* --- Subsección 1: H3 + Párrafo 2 --- */}
+        <div
+          style={{
+            background: '#141414',
+            border: '1px solid rgba(255, 255, 255, 0.08)',
+            borderLeft: '3px solid var(--orange, #d97736)',
+            borderRadius: '12px',
+            padding: '1.35rem 1.5rem',
+          }}
+        >
+          <h3
             style={{
-              display: 'block',
-              textAlign: 'center',
-              background: 'var(--orange, #d97736)',
-              color: '#fff',
-              padding: '0.75rem 1.5rem',
-              borderRadius: '8px',
-              fontWeight: 'bold',
               fontFamily: 'var(--font-heading)',
-              textDecoration: 'none',
+              fontSize: 'clamp(1.2rem, 2vw, 1.4rem)',
               textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              transition: 'opacity 0.3s ease'
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.6rem',
+              wordBreak: 'break-word',
             }}
           >
-            {lang === 'es' ? 'Ver Más' : 'View More'}
-          </a>
-        </div>
-      </div>
-    </div>
-
-
-    {/* --- TARJETA 2: Video ATV --- */}
-    <div style={{
-      background: '#1a1a1a',
-      borderRadius: '16px',
-      border: '1px solid rgba(255, 255, 255, 0.1)',
-      overflow: 'hidden',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'space-between',
-      boxShadow: '0 10px 30px rgba(0,0,0,0.5)'
-    }}>
-      <div style={{ width: '100%', height: '220px', background: '#000', position: 'relative' }}>
-        <video 
-          autoPlay 
-          loop 
-          muted 
-          playsInline 
-          title={lang === 'es' ? 'Alquiler de cuatrimotos (ATV) de Guey Tours para rutas todoterreno' : 'ATV Rentals from Guey Tours for off-road '}
-          aria-label={lang === 'es' ? 'Imagen de los vehículos todoterreno (ATV) de alquiler de Guey Tours para conducción fuera de carretera, con fondo negro.' : 'Image of the ATV Rentals from Guey Tours for off-road with a black background'}
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-        >
-          <source src="/images/SEO/ATV Rentals from Guey Tours for off-road.mp4" type="video/mp4" />
-          Tu navegador no soporta videos.
-        </video>
-      </div>
-
-      <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between' }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          marginBottom: '1.5rem',
-          wordBreak: 'break-word'
-        }}>
-          {lang === 'es' ? 'Renta un ATV' : 'ATV rentals'}
-        </h3>
-
-        <div>
-          <a 
-            href="https://www.gueytours.com/rentals/atv" 
+            Discover the city at your own pace
+          </h3>
+          <p
             style={{
-              display: 'block',
-              textAlign: 'center',
-              background: 'var(--orange, #d97736)',
-              color: '#fff',
-              padding: '0.75rem 1.5rem',
-              borderRadius: '8px',
-              fontWeight: 'bold',
-              fontFamily: 'var(--font-heading)',
-              textDecoration: 'none',
-              textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              transition: 'opacity 0.3s ease'
+              fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.8)',
+              margin: 0,
+              wordBreak: 'break-word',
             }}
           >
-            {lang === 'es' ? 'Ver Más' : 'View More'}
-          </a>
+            Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
+          </p>
         </div>
-      </div>
-    </div>
+        {/* --- Fin Subsección 1: H3 + Párrafo 2 --- */}
 
-
-    {/* --- TARJETA 3: Video RZR --- */}
-    <div style={{
-      background: '#1a1a1a',
-      borderRadius: '16px',
-      border: '1px solid rgba(255, 255, 255, 0.1)',
-      overflow: 'hidden',
-      display: 'flex',
-      flexDirection: 'column',
-      justifyContent: 'space-between',
-      boxShadow: '0 10px 30px rgba(0,0,0,0.5)'
-    }}>
-      <div style={{ width: '100%', height: '220px', background: '#000', position: 'relative' }}>
-        <video 
-          autoPlay 
-          loop 
-          muted 
-          playsInline 
-          title={lang === 'es' ? 'Alquiler de RZR de Guey Tours para rutas todoterreno' : 'RZR Rentals from Guey Tours for off-road'}
-          aria-label={lang === 'es' ? 'Imagen de los RZR de alquiler de Guey Tours para conducción todoterreno, con fondo negro.' : 'Image of the RZR Rentals from Guey Tours for off-road with a black background'}
-          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+        {/* --- Subsección 2: H3 + Párrafo 3 --- */}
+        <div
+          style={{
+            background: '#141414',
+            border: '1px solid rgba(255, 255, 255, 0.08)',
+            borderLeft: '3px solid var(--orange, #d97736)',
+            borderRadius: '12px',
+            padding: '1.35rem 1.5rem',
+          }}
         >
-          <source src="/images/SEO/RZR Rentals from Guey Tours for off-road.mp4" type="video/mp4" />
-          Tu navegador no soporta videos.
-        </video>
-      </div>
-
-      <div style={{ padding: '1.5rem', display: 'flex', flexDirection: 'column', flexGrow: 1, justifyContent: 'space-between' }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          marginBottom: '1.5rem',
-          wordBreak: 'break-word'
-        }}>
-          {lang === 'es' ? 'Renta un RZR' : 'RZR rentals'}
-        </h3>
-
-        <div>
-          <a 
-            href="https://www.gueytours.com/rentals/defender" 
+          <h3
             style={{
-              display: 'block',
-              textAlign: 'center',
-              background: 'var(--orange, #d97736)',
-              color: '#fff',
-              padding: '0.75rem 1.5rem',
-              borderRadius: '8px',
-              fontWeight: 'bold',
               fontFamily: 'var(--font-heading)',
-              textDecoration: 'none',
+              fontSize: 'clamp(1.2rem, 2vw, 1.4rem)',
               textTransform: 'uppercase',
-              letterSpacing: '0.05em',
-              transition: 'opacity 0.3s ease'
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.6rem',
+              wordBreak: 'break-word',
             }}
           >
-            {lang === 'es' ? 'Ver Más' : 'View More'}
-          </a>
+            Enjoy a comfortable and agile riding experience
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.8)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
+          </p>
         </div>
+        {/* --- Fin Subsección 2: H3 + Párrafo 3 --- */}
       </div>
+      {/* --- Fin Columna de subsecciones --- */}
     </div>
-
+    {/* --- Fin Grid principal --- */}
   </div>
-</div>
-{/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+</section>
+{/* --- FIN SECCIÓN: Explore San Miguel de Allende with our motorcycle rentals --- */}
           
           
 
