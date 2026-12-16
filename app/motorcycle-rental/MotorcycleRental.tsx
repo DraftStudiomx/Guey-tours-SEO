@@ -382,7 +382,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           
 
 
-         {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+        {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -405,7 +405,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxSizing: 'border-box',
     }}
   >
-    {/* Encabezado de precios */}
     <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.75rem auto' }}>
       <h2
         style={{
@@ -446,7 +445,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    {/* Grid de las 3 opciones de tarifa */}
     <div
       style={{
         display: 'grid',
@@ -455,7 +453,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         alignItems: 'stretch',
       }}
     >
-      {/* Opción 1: Hourly */}
       <div
         style={{
           background: '#141414',
@@ -465,7 +462,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          gap: '1rem',
+          gap: '1.25rem',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
@@ -515,9 +512,28 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
           </p>
         </div>
+
+        <a
+          href="https://www.gueytours.com/contact"
+          style={{
+            display: 'inline-block',
+            textAlign: 'center',
+            background: 'var(--orange)',
+            color: '#fff',
+            padding: '0.75rem 1.5rem',
+            borderRadius: '8px',
+            fontFamily: 'var(--font-heading)',
+            fontWeight: 800,
+            fontSize: '0.9rem',
+            textTransform: 'uppercase',
+            letterSpacing: '0.08em',
+            textDecoration: 'none',
+          }}
+        >
+          Book your motorcycle
+        </a>
       </div>
 
-      {/* Opción 2: Full-Day */}
       <div
         style={{
           background: '#171717',
@@ -527,7 +543,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          gap: '1rem',
+          gap: '1.25rem',
           boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
           boxSizing: 'border-box',
           minWidth: 0,
@@ -578,9 +594,28 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
           </p>
         </div>
+
+        <a
+          href="https://www.gueytours.com/contact"
+          style={{
+            display: 'inline-block',
+            textAlign: 'center',
+            background: 'var(--orange)',
+            color: '#fff',
+            padding: '0.75rem 1.5rem',
+            borderRadius: '8px',
+            fontFamily: 'var(--font-heading)',
+            fontWeight: 800,
+            fontSize: '0.9rem',
+            textTransform: 'uppercase',
+            letterSpacing: '0.08em',
+            textDecoration: 'none',
+          }}
+        >
+          Book your motorcycle
+        </a>
       </div>
 
-      {/* Opción 3: 24-Hour */}
       <div
         style={{
           background: '#141414',
@@ -590,7 +625,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           display: 'flex',
           flexDirection: 'column',
           justifyContent: 'space-between',
-          gap: '1rem',
+          gap: '1.25rem',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
@@ -640,35 +675,32 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             Complete round-the-clock freedom for multi-day travelers and extended adventures.
           </p>
         </div>
-      </div>
-    </div>
 
-    {/* Botón de reserva */}
-    <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
-      <a
-        href="https://www.gueytours.com/contact"
-        style={{
-          display: 'inline-block',
-          background: 'var(--orange)',
-          color: '#fff',
-          padding: '0.9rem 2.2rem',
-          borderRadius: '8px',
-          fontFamily: 'var(--font-heading)',
-          fontWeight: 800,
-          fontSize: '0.95rem',
-          textTransform: 'uppercase',
-          letterSpacing: '0.08em',
-          textDecoration: 'none',
-          maxWidth: '100%',
-          boxSizing: 'border-box',
-        }}
-      >
-        Book your motorcycle
-      </a>
+        <a
+          href="https://www.gueytours.com/contact"
+          style={{
+            display: 'inline-block',
+            textAlign: 'center',
+            background: 'var(--orange)',
+            color: '#fff',
+            padding: '0.75rem 1.5rem',
+            borderRadius: '8px',
+            fontFamily: 'var(--font-heading)',
+            fontWeight: 800,
+            fontSize: '0.9rem',
+            textTransform: 'uppercase',
+            letterSpacing: '0.08em',
+            textDecoration: 'none',
+          }}
+        >
+          Book your motorcycle
+        </a>
+      </div>
     </div>
   </div>
 </section>
 {/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+
 
           
 
