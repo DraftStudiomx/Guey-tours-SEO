@@ -161,7 +161,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-        {/* --- SEGUNDA SECCIÓN: Discover San Miguel de Allende with a local tour guide --- */}
+       {/* --- SEGUNDA SECCIÓN --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -173,303 +173,352 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
+  {/* Encabezado centrado y proporcionado */}
+  <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.55rem)',
+        color: 'var(--orange, #d97736)',
+        textTransform: 'uppercase',
+        letterSpacing: '0.06em',
+        lineHeight: 1.2,
+        marginTop: 0,
+        marginBottom: '0.9rem',
+        wordBreak: 'break-word',
+      }}
+    >
+      Discover San Miguel de Allende with a local tour guide
+    </h2>
+
+    <div
+      style={{
+        width: '100px',
+        height: '2px',
+        background: 'var(--orange, #d97736)',
+        margin: '0 auto 1.4rem auto',
+        boxShadow: '0 0 10px var(--orange, #d97736)',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.9)',
+        maxWidth: '780px',
+        margin: '0 auto 0.85rem auto',
+        wordBreak: 'break-word',
+      }}
+    >
+      Exploring a new destination feels completely different when you ride alongside people who truly call it home.
+    </p>
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.84)',
+        maxWidth: '820px',
+        margin: '0 auto',
+        wordBreak: 'break-word',
+      }}
+    >
+      Booking a local tour guide ensures you never miss the hidden viewpoints, cultural stories, and backroads that make{' '}
+      <a
+        href="https://www.gueytours.com/tours-guanajuato"
+        style={{
+          color: 'var(--orange, #d97736)',
+          textDecoration: 'underline',
+          textUnderlineOffset: '4px',
+          fontWeight: 600,
+        }}
+      >
+        Tours Guanajuato
+      </a>{' '}
+      so special.
+    </p>
+  </div>
+
+  {/* Contenedor principal estilo Guía de Ruta */}
   <div
     style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
-      gap: 'clamp(2rem, 4vw, 3.5rem)',
-      alignItems: 'start',
+      background: '#111111',
+      border: '1px solid rgba(217, 119, 54, 0.28)',
+      borderRadius: '16px',
+      overflow: 'hidden',
+      boxShadow: '0 18px 40px rgba(0, 0, 0, 0.65)',
       boxSizing: 'border-box',
     }}
   >
-    {/* Columna Izquierda: Bloque Editorial */}
+    {/* Fotografía panorámica superior de ancho completo */}
     <div
       style={{
-        background: 'linear-gradient(160deg, #141414 0%, #0c0c0c 100%)',
-        border: '1px solid rgba(255, 255, 255, 0.08)',
-        borderTop: '3px solid var(--orange, #d97736)',
-        borderRadius: '16px',
-        padding: 'clamp(2rem, 3.5vw, 3rem)',
-        boxShadow: '0 18px 40px rgba(0, 0, 0, 0.55)',
-        boxSizing: 'border-box',
+        width: '100%',
+        background: '#080808',
+        borderBottom: '1px solid rgba(217, 119, 54, 0.25)',
       }}
     >
-      <h2
+      <img
+        src="/images/RUTA-DE-TU-IMAGEN.jpg"
+        alt="Discover San Miguel de Allende with a local tour guide"
+        title="Discover San Miguel de Allende with a local tour guide"
         style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(1.85rem, 3.6vw, 2.55rem)',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          lineHeight: 1.18,
-          marginTop: 0,
-          marginBottom: '1.25rem',
-          wordBreak: 'break-word',
-        }}
-      >
-        Discover San Miguel de Allende with a local tour guide
-      </h2>
-
-      <div
-        style={{
-          width: '72px',
-          height: '2px',
-          background: 'var(--orange, #d97736)',
-          marginBottom: '1.5rem',
-          boxShadow: '0 0 10px var(--orange, #d97736)',
+          width: '100%',
+          height: 'clamp(260px, 38vw, 410px)',
+          objectFit: 'cover',
+          display: 'block',
         }}
       />
-
-      <p
-        style={{
-          fontFamily: 'var(--font-body)',
-          fontSize: 'clamp(1rem, 1.45vw, 1.08rem)',
-          lineHeight: 1.8,
-          color: 'rgba(255, 255, 255, 0.9)',
-          marginTop: 0,
-          marginBottom: '1.25rem',
-          wordBreak: 'break-word',
-        }}
-      >
-        Exploring a new destination feels completely different when you ride alongside people who truly call it home.
-      </p>
-
-      <p
-        style={{
-          fontFamily: 'var(--font-body)',
-          fontSize: 'clamp(1rem, 1.45vw, 1.08rem)',
-          lineHeight: 1.8,
-          color: 'rgba(255, 255, 255, 0.84)',
-          margin: 0,
-          wordBreak: 'break-word',
-        }}
-      >
-        Booking a local tour guide ensures you never miss the hidden viewpoints, cultural stories, and backroads that make{' '}
-        <a
-          href="https://www.gueytours.com/tours-guanajuato"
-          style={{
-            color: 'var(--orange, #d97736)',
-            textDecoration: 'underline',
-            textUnderlineOffset: '4px',
-            fontWeight: 600,
-          }}
-        >
-          Tours Guanajuato
-        </a>{' '}
-        so special.
-      </p>
     </div>
 
-    {/* Columna Derecha: Imagen Panorámica + 3 Pilares Horizontales Numerados */}
+    {/* Recorrido de guía en 3 paradas simétricas */}
     <div
       style={{
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.35rem',
-        minWidth: 0,
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
         boxSizing: 'border-box',
       }}
     >
+      {/* Parada 01 */}
       <div
         style={{
-          position: 'relative',
-          borderRadius: '16px',
-          overflow: 'hidden',
-          border: '1px solid rgba(217, 119, 54, 0.32)',
-          background: '#080808',
-          boxShadow: '0 16px 36px rgba(0, 0, 0, 0.65)',
-        }}
-      >
-        <img
-          src="/images/RUTA-DE-TU-IMAGEN.jpg"
-          alt="Discover San Miguel de Allende with a local tour guide"
-          title="Discover San Miguel de Allende with a local tour guide"
-          style={{
-            width: '100%',
-            height: '290px',
-            objectFit: 'cover',
-            display: 'block',
-          }}
-        />
-      </div>
-
-      {/* Pilar 01 */}
-      <div
-        style={{
-          background: '#111111',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
-          borderLeft: '3px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.35rem 1.5rem',
-          display: 'grid',
-          gridTemplateColumns: '42px 1fr',
-          gap: '1rem',
-          alignItems: 'start',
+          padding: 'clamp(1.75rem, 3vw, 2.35rem)',
+          borderRight: '1px solid rgba(255, 255, 255, 0.08)',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+          display: 'flex',
+          flexDirection: 'column',
           boxSizing: 'border-box',
+          minWidth: 0,
         }}
       >
-        <span
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            lineHeight: 1.1,
-            letterSpacing: '0.04em',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.75rem',
+            marginBottom: '1.1rem',
           }}
         >
-          01
-        </span>
-        <div style={{ minWidth: 0 }}>
-          <h3
+          <span
             style={{
+              width: '34px',
+              height: '34px',
+              borderRadius: '50%',
+              background: 'rgba(217, 119, 54, 0.14)',
+              border: '1px solid var(--orange, #d97736)',
+              color: 'var(--orange, #d97736)',
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: '#ffffff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              marginTop: 0,
-              marginBottom: '0.45rem',
-              lineHeight: 1.25,
-              wordBreak: 'break-word',
+              fontSize: '0.95rem',
+              fontWeight: 800,
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
             }}
           >
-            Explore local landscapes and hidden places
-          </h3>
-          <p
+            01
+          </span>
+          <div
             style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.97rem',
-              lineHeight: 1.7,
-              color: 'rgba(255, 255, 255, 0.8)',
-              margin: 0,
-              wordBreak: 'break-word',
+              height: '1px',
+              flex: 1,
+              background: 'linear-gradient(90deg, rgba(217, 119, 54, 0.65), rgba(255, 255, 255, 0.08))',
             }}
-          >
-            Venture down scenic countryside trails, cross open valleys, and reach secluded spots that typical sightseeing buses simply cannot access.
-          </p>
+          />
         </div>
-      </div>
 
-      {/* Pilar 02 */}
-      <div
-        style={{
-          background: '#111111',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
-          borderLeft: '3px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.35rem 1.5rem',
-          display: 'grid',
-          gridTemplateColumns: '42px 1fr',
-          gap: '1rem',
-          alignItems: 'start',
-          boxSizing: 'border-box',
-        }}
-      >
-        <span
+        <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            lineHeight: 1.1,
+            fontSize: '1.2rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
             letterSpacing: '0.04em',
+            lineHeight: 1.25,
+            marginTop: 0,
+            marginBottom: '0.75rem',
+            wordBreak: 'break-word',
           }}
         >
-          02
-        </span>
-        <div style={{ minWidth: 0 }}>
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: '#ffffff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              marginTop: 0,
-              marginBottom: '0.45rem',
-              lineHeight: 1.25,
-              wordBreak: 'break-word',
-            }}
-          >
-            Enjoy an authentic local experience
-          </h3>
-          <p
-            style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.97rem',
-              lineHeight: 1.7,
-              color: 'rgba(255, 255, 255, 0.8)',
-              margin: 0,
-              wordBreak: 'break-word',
-            }}
-          >
-            Connect with the genuine spirit of the region through insider history, local traditions, and unscripted moments along the way.
-          </p>
-        </div>
+          Explore local landscapes and hidden places
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Venture down scenic countryside trails, cross open valleys, and reach secluded spots that typical sightseeing buses simply cannot access.
+        </p>
       </div>
 
-      {/* Pilar 03 */}
+      {/* Parada 02 */}
       <div
         style={{
-          background: '#111111',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
-          borderLeft: '3px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.35rem 1.5rem',
-          display: 'grid',
-          gridTemplateColumns: '42px 1fr',
-          gap: '1rem',
-          alignItems: 'start',
+          padding: 'clamp(1.75rem, 3vw, 2.35rem)',
+          borderRight: '1px solid rgba(255, 255, 255, 0.08)',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+          display: 'flex',
+          flexDirection: 'column',
           boxSizing: 'border-box',
+          minWidth: 0,
         }}
       >
-        <span
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.35rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            lineHeight: 1.1,
-            letterSpacing: '0.04em',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.75rem',
+            marginBottom: '1.1rem',
           }}
         >
-          03
-        </span>
-        <div style={{ minWidth: 0 }}>
-          <h3
+          <span
             style={{
+              width: '34px',
+              height: '34px',
+              borderRadius: '50%',
+              background: 'rgba(217, 119, 54, 0.14)',
+              border: '1px solid var(--orange, #d97736)',
+              color: 'var(--orange, #d97736)',
               fontFamily: 'var(--font-heading)',
-              fontSize: '1.15rem',
-              color: '#ffffff',
-              textTransform: 'uppercase',
-              letterSpacing: '0.04em',
-              marginTop: 0,
-              marginBottom: '0.45rem',
-              lineHeight: 1.25,
-              wordBreak: 'break-word',
+              fontSize: '0.95rem',
+              fontWeight: 800,
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
             }}
           >
-            Discover more beyond traditional tourist routes
-          </h3>
-          <p
+            02
+          </span>
+          <div
             style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.97rem',
-              lineHeight: 1.7,
-              color: 'rgba(255, 255, 255, 0.8)',
-              margin: 0,
-              wordBreak: 'break-word',
+              height: '1px',
+              flex: 1,
+              background: 'linear-gradient(90deg, rgba(217, 119, 54, 0.65), rgba(255, 255, 255, 0.08))',
+            }}
+          />
+        </div>
+
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.25,
+            marginTop: 0,
+            marginBottom: '0.75rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Enjoy an authentic local experience
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Connect with the genuine spirit of the region through insider history, local traditions, and unscripted moments along the way.
+        </p>
+      </div>
+
+      {/* Parada 03 */}
+      <div
+        style={{
+          padding: 'clamp(1.75rem, 3vw, 2.35rem)',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+          display: 'flex',
+          flexDirection: 'column',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.75rem',
+            marginBottom: '1.1rem',
+          }}
+        >
+          <span
+            style={{
+              width: '34px',
+              height: '34px',
+              borderRadius: '50%',
+              background: 'rgba(217, 119, 54, 0.14)',
+              border: '1px solid var(--orange, #d97736)',
+              color: 'var(--orange, #d97736)',
+              fontFamily: 'var(--font-heading)',
+              fontSize: '0.95rem',
+              fontWeight: 800,
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              flexShrink: 0,
             }}
           >
-            Skip the crowded plazas and experience the rugged outdoors with organized excursions built around real adventure.
-          </p>
+            03
+          </span>
+          <div
+            style={{
+              height: '1px',
+              flex: 1,
+              background: 'linear-gradient(90deg, rgba(217, 119, 54, 0.65), rgba(255, 255, 255, 0.08))',
+            }}
+          />
         </div>
+
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.2rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.25,
+            marginTop: 0,
+            marginBottom: '0.75rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Discover more beyond traditional tourist routes
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Skip the crowded plazas and experience the rugged outdoors with organized excursions built around real adventure.
+        </p>
       </div>
     </div>
   </div>
 </section>
-{/* --- FIN SEGUNDA SECCIÓN: Discover San Miguel de Allende with a local tour guide --- */}
+{/* --- FIN SEGUNDA SECCIÓN: */}
+
 
 
 
