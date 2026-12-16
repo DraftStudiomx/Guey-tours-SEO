@@ -161,7 +161,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-        {/* Segunda sección: Tres tarjetas (Videos con Alt/Title + Títulos + Botones) */}
+        {/* --- SEGUNDA SECCIÓN: Discover San Miguel de Allende with a local tour guide --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -173,171 +173,304 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  <div style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 2.75rem auto' }}>
-    <h2
-      style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
-        textTransform: 'uppercase',
-        color: 'var(--orange)',
-        letterSpacing: '0.05em',
-        lineHeight: 1.2,
-        marginTop: 0,
-        marginBottom: '0.9rem',
-        wordBreak: 'break-word',
-      }}
-    >
-      Explore San Miguel de Allende with our motorcycle rentals
-    </h2>
-
-    <div
-      style={{
-        width: '72px',
-        height: '2px',
-        background: 'var(--orange)',
-        margin: '0 auto 1.45rem auto',
-      }}
-    />
-
-    <p
-      style={{
-        fontFamily: 'var(--font-body)',
-        fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
-        lineHeight: 1.75,
-        color: 'rgba(255, 255, 255, 0.86)',
-        margin: 0,
-        wordBreak: 'break-word',
-      }}
-    >
-      Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
-    </p>
-  </div>
-
   <div
     style={{
-      background:
-        'radial-gradient(circle at 50% 0%, rgba(217, 119, 54, 0.11) 0%, rgba(20, 20, 20, 0.98) 55%, #111111 100%)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      borderRadius: '16px',
-      padding: 'clamp(1.35rem, 3.2vw, 2.5rem)',
-      boxShadow: '0 18px 42px rgba(0, 0, 0, 0.6)',
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 420px), 1fr))',
+      gap: 'clamp(2rem, 4vw, 3.5rem)',
+      alignItems: 'start',
       boxSizing: 'border-box',
     }}
   >
+    {/* Columna Izquierda: Bloque Editorial */}
     <div
       style={{
-        borderRadius: '12px',
-        overflow: 'hidden',
-        border: '1px solid rgba(255, 255, 255, 0.14)',
-        background: '#080808',
-        boxShadow: '0 12px 28px rgba(0, 0, 0, 0.55)',
+        background: 'linear-gradient(160deg, #141414 0%, #0c0c0c 100%)',
+        border: '1px solid rgba(255, 255, 255, 0.08)',
+        borderTop: '3px solid var(--orange, #d97736)',
+        borderRadius: '16px',
+        padding: 'clamp(2rem, 3.5vw, 3rem)',
+        boxShadow: '0 18px 40px rgba(0, 0, 0, 0.55)',
+        boxSizing: 'border-box',
       }}
     >
-      <img
-        src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
-        alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
-        title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+      <h2
         style={{
-          width: '100%',
-          height: 'auto',
-          objectFit: 'cover',
-          display: 'block',
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.6vw, 2.55rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          lineHeight: 1.18,
+          marginTop: 0,
+          marginBottom: '1.25rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Discover San Miguel de Allende with a local tour guide
+      </h2>
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          marginBottom: '1.5rem',
+          boxShadow: '0 0 10px var(--orange, #d97736)',
         }}
       />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.45vw, 1.08rem)',
+          lineHeight: 1.8,
+          color: 'rgba(255, 255, 255, 0.9)',
+          marginTop: 0,
+          marginBottom: '1.25rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Exploring a new destination feels completely different when you ride alongside people who truly call it home.
+      </p>
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.45vw, 1.08rem)',
+          lineHeight: 1.8,
+          color: 'rgba(255, 255, 255, 0.84)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Booking a local tour guide ensures you never miss the hidden viewpoints, cultural stories, and backroads that make{' '}
+        <a
+          href="https://www.gueytours.com/tours-guanajuato"
+          style={{
+            color: 'var(--orange, #d97736)',
+            textDecoration: 'underline',
+            textUnderlineOffset: '4px',
+            fontWeight: 600,
+          }}
+        >
+          Tours Guanajuato
+        </a>{' '}
+        so special.
+      </p>
     </div>
 
+    {/* Columna Derecha: Imagen Panorámica + 3 Pilares Horizontales Numerados */}
     <div
       style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
-        gap: '1.75rem',
-        marginTop: '2.25rem',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '1.35rem',
+        minWidth: 0,
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
-          background: 'rgba(15, 15, 15, 0.9)',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderTop: '2px solid var(--orange)',
-          borderRadius: '12px',
-          padding: '1.5rem 1.65rem',
-          boxShadow: '0 8px 22px rgba(0, 0, 0, 0.4)',
-          minWidth: 0,
+          position: 'relative',
+          borderRadius: '16px',
+          overflow: 'hidden',
+          border: '1px solid rgba(217, 119, 54, 0.32)',
+          background: '#080808',
+          boxShadow: '0 16px 36px rgba(0, 0, 0, 0.65)',
         }}
       >
-        <h3
+        <img
+          src="/images/RUTA-DE-TU-IMAGEN.jpg"
+          alt="Discover San Miguel de Allende with a local tour guide"
+          title="Discover San Miguel de Allende with a local tour guide"
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.15rem, 1.75vw, 1.35rem)',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
+            width: '100%',
+            height: '290px',
+            objectFit: 'cover',
+            display: 'block',
           }}
-        >
-          Discover the city at your own pace
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
-            color: 'rgba(255, 255, 255, 0.84)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
-        </p>
+        />
       </div>
 
+      {/* Pilar 01 */}
       <div
         style={{
-          background: 'rgba(15, 15, 15, 0.9)',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderTop: '2px solid var(--orange)',
+          background: '#111111',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderLeft: '3px solid var(--orange, #d97736)',
           borderRadius: '12px',
-          padding: '1.5rem 1.65rem',
-          boxShadow: '0 8px 22px rgba(0, 0, 0, 0.4)',
-          minWidth: 0,
+          padding: '1.35rem 1.5rem',
+          display: 'grid',
+          gridTemplateColumns: '42px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
+          boxSizing: 'border-box',
         }}
       >
-        <h3
+        <span
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.15rem, 1.75vw, 1.35rem)',
-            textTransform: 'uppercase',
-            color: '#fff',
+            fontSize: '1.35rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.1,
             letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
           }}
         >
-          Enjoy a comfortable and agile riding experience
-        </h3>
-        <p
+          01
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              lineHeight: 1.25,
+              wordBreak: 'break-word',
+            }}
+          >
+            Explore local landscapes and hidden places
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.97rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.8)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Venture down scenic countryside trails, cross open valleys, and reach secluded spots that typical sightseeing buses simply cannot access.
+          </p>
+        </div>
+      </div>
+
+      {/* Pilar 02 */}
+      <div
+        style={{
+          background: '#111111',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderLeft: '3px solid var(--orange, #d97736)',
+          borderRadius: '12px',
+          padding: '1.35rem 1.5rem',
+          display: 'grid',
+          gridTemplateColumns: '42px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
+          boxSizing: 'border-box',
+        }}
+      >
+        <span
           style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
-            color: 'rgba(255, 255, 255, 0.84)',
-            margin: 0,
-            wordBreak: 'break-word',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.35rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.1,
+            letterSpacing: '0.04em',
           }}
         >
-          Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
-        </p>
+          02
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              lineHeight: 1.25,
+              wordBreak: 'break-word',
+            }}
+          >
+            Enjoy an authentic local experience
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.97rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.8)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Connect with the genuine spirit of the region through insider history, local traditions, and unscripted moments along the way.
+          </p>
+        </div>
+      </div>
+
+      {/* Pilar 03 */}
+      <div
+        style={{
+          background: '#111111',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderLeft: '3px solid var(--orange, #d97736)',
+          borderRadius: '12px',
+          padding: '1.35rem 1.5rem',
+          display: 'grid',
+          gridTemplateColumns: '42px 1fr',
+          gap: '1rem',
+          alignItems: 'start',
+          boxSizing: 'border-box',
+        }}
+      >
+        <span
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.35rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            lineHeight: 1.1,
+            letterSpacing: '0.04em',
+          }}
+        >
+          03
+        </span>
+        <div style={{ minWidth: 0 }}>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              marginTop: 0,
+              marginBottom: '0.45rem',
+              lineHeight: 1.25,
+              wordBreak: 'break-word',
+            }}
+          >
+            Discover more beyond traditional tourist routes
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.97rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.8)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Skip the crowded plazas and experience the rugged outdoors with organized excursions built around real adventure.
+          </p>
+        </div>
       </div>
     </div>
   </div>
 </section>
-{/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+{/* --- FIN SEGUNDA SECCIÓN: Discover San Miguel de Allende with a local tour guide --- */}
+
 
 
 
