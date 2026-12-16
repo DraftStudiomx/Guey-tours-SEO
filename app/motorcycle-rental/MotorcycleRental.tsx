@@ -172,8 +172,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  {/* --- Encabezado principal: H2 + Párrafo 1 --- */}
-  <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 3rem auto' }}>
+  <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.5rem auto' }}>
     <h2
       style={{
         fontFamily: 'var(--font-heading)',
@@ -211,24 +210,23 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
     </p>
   </div>
-  {/* --- Fin Encabezado principal: H2 + Párrafo 1 --- */}
 
-  {/* --- Grid principal: Imagen + Bloques H3 --- */}
   <div
     style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
-      gap: '2.5rem',
-      alignItems: 'center',
+      background: '#141414',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '14px',
+      padding: 'clamp(1.25rem, 3vw, 2.25rem)',
+      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45)',
     }}
   >
-    {/* --- Imagen de la sección --- */}
     <div
       style={{
         borderRadius: '10px',
         overflow: 'hidden',
-        border: '1px solid rgba(255, 255, 255, 0.12)',
-        background: '#111',
+        border: '1px solid rgba(255, 255, 255, 0.1)',
+        background: '#0d0d0d',
+        maxHeight: '460px',
       }}
     >
       <img
@@ -237,185 +235,441 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
         style={{
           width: '100%',
-          height: 'auto',
+          height: '100%',
+          maxHeight: '460px',
           objectFit: 'cover',
           display: 'block',
         }}
       />
     </div>
-    {/* --- Fin Imagen de la sección --- */}
 
-    {/* --- Columna de subsecciones: H3 + Párrafos --- */}
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
-      {/* --- Subsección 1: H3 + Párrafo 2 --- */}
-      <div
+    <div
+      role="tablist"
+      aria-label="Motorcycle rental highlights"
+      style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        gap: '0.75rem',
+        marginTop: '1.75rem',
+        paddingBottom: '1rem',
+        borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+      }}
+    >
+      <button
+        type="button"
+        role="tab"
+        aria-selected={activeTab === 'discover'}
+        onClick={() => setActiveTab('discover')}
         style={{
-          paddingBottom: '1.75rem',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+          background: activeTab === 'discover' ? 'var(--orange)' : 'transparent',
+          color: activeTab === 'discover' ? '#fff' : 'rgba(255, 255, 255, 0.75)',
+          border: activeTab === 'discover' ? '1px solid var(--orange)' : '1px solid rgba(255, 255, 255, 0.18)',
+          borderRadius: '6px',
+          padding: '0.65rem 1.25rem',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '0.95rem',
+          fontWeight: 700,
+          textTransform: 'uppercase',
+          letterSpacing: '0.06em',
+          cursor: 'pointer',
+          transition: 'all 0.2s ease',
         }}
       >
-        <h3
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
-          }}
-        >
-          Discover the city at your own pace
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
-            color: 'rgba(255, 255, 255, 0.8)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
-        </p>
-      </div>
-      {/* --- Fin Subsección 1: H3 + Párrafo 2 --- */}
+        Discover the city at your own pace
+      </button>
 
-      {/* --- Subsección 2: H3 + Párrafo 3 --- */}
-      <div>
-        <h3
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
-          }}
-        >
-          Enjoy a comfortable and agile riding experience
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.75,
-            color: 'rgba(255, 255, 255, 0.8)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
-        </p>
-      </div>
-      {/* --- Fin Subsección 2: H3 + Párrafo 3 --- */}
+      <button
+        type="button"
+        role="tab"
+        aria-selected={activeTab === 'enjoy'}
+        onClick={() => setActiveTab('enjoy')}
+        style={{
+          background: activeTab === 'enjoy' ? 'var(--orange)' : 'transparent',
+          color: activeTab === 'enjoy' ? '#fff' : 'rgba(255, 255, 255, 0.75)',
+          border: activeTab === 'enjoy' ? '1px solid var(--orange)' : '1px solid rgba(255, 255, 255, 0.18)',
+          borderRadius: '6px',
+          padding: '0.65rem 1.25rem',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '0.95rem',
+          fontWeight: 700,
+          textTransform: 'uppercase',
+          letterSpacing: '0.06em',
+          cursor: 'pointer',
+          transition: 'all 0.2s ease',
+        }}
+      >
+        Enjoy a comfortable and agile riding experience
+      </button>
     </div>
-    {/* --- Fin Columna de subsecciones --- */}
+
+    <div style={{ marginTop: '1.5rem' }}>
+      {activeTab === 'discover' && (
+        <div>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+              textTransform: 'uppercase',
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.65rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Discover the city at your own pace
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.75,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
+          </p>
+        </div>
+      )}
+
+      {activeTab === 'enjoy' && (
+        <div>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+              textTransform: 'uppercase',
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.65rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Enjoy a comfortable and agile riding experience
+          </h3>
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.75,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
+          </p>
+        </div>
+      )}
+    </div>
   </div>
-  {/* --- Fin Grid principal --- */}
 </section>
 {/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
 
 
           
+
+
+          
           
 
           
           
 
 
-         {/* Segunda sección: Dos columnas responsivas (Texto H2 + Imagen) */}
-<div style={{
-  display: 'flex',
-  flexDirection: 'row',
-  flexWrap: 'wrap',
-  alignItems: 'center',
-  gap: '2.5rem',
-  marginTop: '5rem',
-  background: 'rgba(255, 255, 255, 0.02)',
-  padding: 'clamp(1.5rem, 4vw, 3rem)', // Se adapta en móviles para no desbordar
-  borderRadius: '16px',
-  border: '1px solid rgba(255, 255, 255, 0.08)',
-  boxSizing: 'border-box',
-  width: '100%',
-  overflow: 'hidden'
-}}>
-  {/* Columna de Texto H2 y Párrafos */}
-  <div style={{ 
-    flex: '1 1 280px', 
-    minWidth: 0, // Evita desbordamientos en grid/flex con textos largos
-    display: 'flex', 
-    flexDirection: 'column', 
-    gap: '1.2rem' 
-  }}>
-    <h2 style={{
-      fontFamily: 'var(--font-heading)',
-      fontSize: 'clamp(1.5rem, 3vw, 1.8rem)',
-      color: 'var(--orange, #d97736)',
-      textTransform: 'uppercase',
-      letterSpacing: '0.05em',
-      margin: 0,
-      wordBreak: 'break-word'
-    }}>
-      {lang === 'es' ? '¿Qué es una experiencia todoterreno?' : 'What is an off-road experience?'}
-    </h2>
+         {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1200px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background: 'linear-gradient(180deg, rgba(255,255,255,0.035) 0%, rgba(255,255,255,0.015) 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange)',
+      borderRadius: '16px',
+      padding: 'clamp(1.75rem, 4vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
+      boxSizing: 'border-box',
+    }}
+  >
+    {/* Encabezado de precios */}
+    <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.75rem auto' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.75rem, 3.6vw, 2.4rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.85rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Honda 150 Motorcycle rental | Rates and options
+      </h2>
 
-    {/* NUEVO PÁRRAFO ABAJO DEL H2 */}
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.9)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Una experiencia todoterreno consiste en dejar atrás las carreteras pavimentadas para conquistar paisajes naturales e impredecibles.'
-        : 'An off-road experience is all about leaving paved highways behind to conquer natural, unpredictable landscapes. '}
-    </p>
-
-    {/* TUS 3 PÁRRAFOS ORIGINALES */}
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' 
-        ? 'A diferencia de la conducción urbana cotidiana, conducir en terrenos difíciles pone a prueba tus habilidades y despierta tu espíritu aventurero mientras te desplazas por tierra, barro, rocas y pendientes pronunciadas.'
-        : 'Unlike everyday city driving, driving on challenging terrain tests your skills and sparks your sense of adventure as you navigate dirt, mud, rocks, and steep hills.'}
-    </p>
-
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es' ? (
-        <>Al unirte a nosotros, pilotarás vehículos recreativos de alto rendimiento diseñados para dominar terrenos abruptos.</>
-      ) : (
-        <>When you join us, you will pilot high-performance recreational vehicles designed to master rugged paths. </>
-      )}
-    </p>
-
-    <p style={{ margin: 0, lineHeight: 1.7, color: 'rgba(255,255,255,0.85)', fontSize: '1.05rem', wordBreak: 'break-word' }}>
-      {lang === 'es'
-        ? 'Recorrerás caminos de tierra, cauces de ríos y senderos ocultos por donde los automóviles convencionales simplemente no pueden pasar. No es solo un paseo; es una emocionante experiencia todoterreno diseñada para viajeros que buscan una emoción auténtica.'
-        : 'You will traverse dirt roads, riverbeds, and hidden trails where standard cars simply cannot go. It is not just a ride; it is a thrilling off-road experience created for travelers seeking genuine excitement.'}
-    </p>
-  </div>
-
-  {/* Columna de la Imagen (Adaptada y fluida para móviles) */}
-  <div style={{ flex: '1 1 280px', minWidth: 0, width: '100%' }}>
-    <div style={{
-      width: '100%',
-      height: '320px',
-      position: 'relative',
-      borderRadius: '12px',
-      overflow: 'hidden',
-      border: '1px solid rgba(255,255,255,0.1)',
-      boxShadow: '0 8px 24px rgba(0,0,0,0.5)'
-    }}>
-      <Image
-        src="/images/SEO/Guided off-road ATV quad tour group exploring picturesque streets.webp" 
-        alt="Group of tourists wearing helmets riding all-terrain off-road quads together on a sunny outdoor guided adventure."
-        title="Guided off-road ATV quad tour group exploring picturesque streets"
-        fill
-        style={{ objectFit: 'cover' }}
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange)',
+          margin: '0 auto 1.35rem auto',
+        }}
       />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        We keep pricing simple and transparent so you can pick the plan that fits your itinerary. Check out our Honda 150 rental options:
+      </p>
+    </div>
+
+    {/* Grid de las 3 opciones de tarifa */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))',
+        gap: '1.5rem',
+        alignItems: 'stretch',
+      }}
+    >
+      {/* Opción 1: Hourly */}
+      <div
+        style={{
+          background: '#141414',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.5rem',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          gap: '1rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              textTransform: 'uppercase',
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.85rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Hourly motorcycle rental
+          </h3>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
+              fontWeight: 800,
+              color: 'var(--orange)',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '1rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            $500 MXN / hour
+          </p>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
+          </p>
+        </div>
+      </div>
+
+      {/* Opción 2: Full-Day */}
+      <div
+        style={{
+          background: '#171717',
+          border: '1px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.5rem',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          gap: '1rem',
+          boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              textTransform: 'uppercase',
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.85rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            Full-Day motorcycle rental
+          </h3>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
+              fontWeight: 800,
+              color: 'var(--orange)',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '1rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            $1,200 MXN / all day
+          </p>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
+          </p>
+        </div>
+      </div>
+
+      {/* Opción 3: 24-Hour */}
+      <div
+        style={{
+          background: '#141414',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.5rem',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'space-between',
+          gap: '1rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div>
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.25rem',
+              textTransform: 'uppercase',
+              color: '#fff',
+              letterSpacing: '0.04em',
+              lineHeight: 1.3,
+              marginTop: 0,
+              marginBottom: '0.85rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            24-Hour motorcycle rental
+          </h3>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: 'clamp(1.45rem, 2.5vw, 1.8rem)',
+              fontWeight: 800,
+              color: 'var(--orange)',
+              lineHeight: 1.25,
+              marginTop: 0,
+              marginBottom: '1rem',
+              wordBreak: 'break-word',
+            }}
+          >
+            $1,500 MXN / 24 hours
+          </p>
+
+          <p
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              lineHeight: 1.7,
+              color: 'rgba(255, 255, 255, 0.82)',
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Complete round-the-clock freedom for multi-day travelers and extended adventures.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    {/* Botón de reserva */}
+    <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
+      <a
+        href="https://www.gueytours.com/contact"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange)',
+          color: '#fff',
+          padding: '0.9rem 2.2rem',
+          borderRadius: '8px',
+          fontFamily: 'var(--font-heading)',
+          fontWeight: 800,
+          fontSize: '0.95rem',
+          textTransform: 'uppercase',
+          letterSpacing: '0.08em',
+          textDecoration: 'none',
+          maxWidth: '100%',
+          boxSizing: 'border-box',
+        }}
+      >
+        Book your motorcycle
+      </a>
     </div>
   </div>
-</div>
+</section>
+{/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+
           
 
 
