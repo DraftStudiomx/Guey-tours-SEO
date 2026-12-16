@@ -814,18 +814,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* --- FIN TERCERA SECCIÓN */}
 
 
-
-
-
-
-
-
-
-
-          
-
-
-        {/* --- SECCIÓN 4: What's Included in your motorcycle rental --- */}
+          {/* --- SECCION 4 --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -839,166 +828,329 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 >
   <div
     style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
-      gap: '2.5rem',
-      alignItems: 'start',
-      background: '#111111',
-      border: '1px solid rgba(255, 255, 255, 0.12)',
-      borderRadius: '14px',
-      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      background: 'linear-gradient(155deg, #141414 0%, #0b0b0b 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.09)',
+      borderRadius: '18px',
+      padding: 'clamp(2rem, 4vw, 3.25rem)',
+      boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
       boxSizing: 'border-box',
     }}
   >
-    <div style={{ minWidth: 0 }}>
+    <div
+      style={{
+        textAlign: 'center',
+        maxWidth: '820px',
+        margin: '0 auto 2.75rem auto',
+      }}
+    >
       <h2
         style={{
           fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(1.85rem, 3.6vw, 2.45rem)',
+          fontSize: 'clamp(1.85rem, 3.7vw, 2.55rem)',
+          color: 'var(--orange, #d97736)',
           textTransform: 'uppercase',
-          color: 'var(--orange)',
           letterSpacing: '0.05em',
-          lineHeight: 1.2,
+          lineHeight: 1.18,
           marginTop: 0,
           marginBottom: '1rem',
           wordBreak: 'break-word',
         }}
       >
-        What's Included in your motorcycle rental?
+        Why choose Guey Tours for your guided experiences?
       </h2>
 
       <div
         style={{
-          width: '68px',
+          width: '96px',
           height: '2px',
-          background: 'var(--orange)',
-          marginBottom: '1.25rem',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.35rem auto',
+          boxShadow: '0 0 10px var(--orange, #d97736)',
         }}
       />
 
       <p
         style={{
           fontFamily: 'var(--font-body)',
-          fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
           lineHeight: 1.75,
-          color: 'rgba(255, 255, 255, 0.86)',
+          color: 'rgba(255, 255, 255, 0.88)',
           margin: 0,
           wordBreak: 'break-word',
         }}
       >
-        Every motorcycle rental with us comes fully equipped so you can hit the road with total confidence:
+        We focus on quality, safety, and hospitality so you can relax and enjoy every mile of our guided experiences:
       </p>
     </div>
 
-    <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 380px), 1fr))',
+        gap: 'clamp(2rem, 3.5vw, 3rem)',
+        alignItems: 'center',
+        boxSizing: 'border-box',
+      }}
+    >
       <div
         style={{
-          paddingBottom: '1.35rem',
-          marginBottom: '1.35rem',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+          background: '#080808',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '16px',
+          padding: '0.65rem',
+          boxShadow: '0 18px 40px rgba(0, 0, 0, 0.7), 0 0 28px rgba(217, 119, 54, 0.12)',
+          boxSizing: 'border-box',
+          minWidth: 0,
         }}
       >
-        <p
+        <img
+          src="/images/RUTA-DE-TU-IMAGEN.jpg"
+          alt="Why choose Guey Tours for your guided experiences?"
+          title="Why choose Guey Tours for your guided experiences?"
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            fontWeight: 700,
-            marginTop: 0,
-            marginBottom: '0.4rem',
-            wordBreak: 'break-word',
+            width: '100%',
+            aspectRatio: '4 / 3',
+            objectFit: 'cover',
+            borderRadius: '12px',
+            display: 'block',
           }}
-        >
-          Helmet and Fuel Included:
-        </p>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.7,
-            color: 'rgba(255, 255, 255, 0.82)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Certified protective gear and a full tank ready to go from minute one.
-        </p>
+        />
       </div>
 
       <div
         style={{
-          paddingBottom: '1.35rem',
-          marginBottom: '1.35rem',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+          display: 'flex',
+          flexDirection: 'column',
+          minWidth: 0,
+          boxSizing: 'border-box',
         }}
       >
-        <p
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            fontWeight: 700,
-            marginTop: 0,
-            marginBottom: '0.4rem',
-            wordBreak: 'break-word',
+            display: 'grid',
+            gridTemplateColumns: '42px 1fr',
+            gap: '1rem',
+            alignItems: 'start',
+            paddingBottom: '1.25rem',
+            marginBottom: '1.25rem',
+            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
+            boxSizing: 'border-box',
           }}
         >
-          Driving Instructions:
-        </p>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.7,
-            color: 'rgba(255, 255, 255, 0.82)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Clear, step-by-step orientation on handling and local traffic rules before you depart.
-        </p>
-      </div>
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.2rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1.3,
+              letterSpacing: '0.05em',
+            }}
+          >
+            01
+          </span>
+          <div style={{ minWidth: 0 }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.15rem',
+                color: 'var(--orange, #d97736)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.04em',
+                lineHeight: 1.25,
+                marginTop: 0,
+                marginBottom: '0.35rem',
+                wordBreak: 'break-word',
+              }}
+            >
+              Knowledgeable Local Guides
+            </h3>
+            <p
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: '0.98rem',
+                lineHeight: 1.7,
+                color: 'rgba(255, 255, 255, 0.88)',
+                margin: 0,
+                wordBreak: 'break-word',
+              }}
+            >
+              Our team knows every trail, shortcut, and historic landmark across San Miguel de Allende.
+            </p>
+          </div>
+        </div>
 
-      <div>
-        <p
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
-            textTransform: 'uppercase',
-            color: '#fff',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            fontWeight: 700,
-            marginTop: 0,
-            marginBottom: '0.4rem',
-            wordBreak: 'break-word',
+            display: 'grid',
+            gridTemplateColumns: '42px 1fr',
+            gap: '1rem',
+            alignItems: 'start',
+            paddingBottom: '1.25rem',
+            marginBottom: '1.25rem',
+            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
+            boxSizing: 'border-box',
           }}
         >
-          Medical Expenses Insurance:
-        </p>
-        <p
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.2rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1.3,
+              letterSpacing: '0.05em',
+            }}
+          >
+            02
+          </span>
+          <div style={{ minWidth: 0 }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.15rem',
+                color: 'var(--orange, #d97736)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.04em',
+                lineHeight: 1.25,
+                marginTop: 0,
+                marginBottom: '0.35rem',
+                wordBreak: 'break-word',
+              }}
+            >
+              English-Speaking Tour Guides
+            </h3>
+            <p
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: '0.98rem',
+                lineHeight: 1.7,
+                color: 'rgba(255, 255, 255, 0.88)',
+                margin: 0,
+                wordBreak: 'break-word',
+              }}
+            >
+              Communicate effortlessly with bilingual professionals who ensure nothing gets lost in translation.
+            </p>
+          </div>
+        </div>
+
+        <div
           style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.7,
-            color: 'rgba(255, 255, 255, 0.82)',
-            margin: 0,
-            wordBreak: 'break-word',
+            display: 'grid',
+            gridTemplateColumns: '42px 1fr',
+            gap: '1rem',
+            alignItems: 'start',
+            paddingBottom: '1.25rem',
+            marginBottom: '1.25rem',
+            borderBottom: '1px solid rgba(255, 255, 255, 0.09)',
+            boxSizing: 'border-box',
           }}
         >
-          Built-in coverage for your safety and peace of mind throughout your trip.
-        </p>
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.2rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1.3,
+              letterSpacing: '0.05em',
+            }}
+          >
+            03
+          </span>
+          <div style={{ minWidth: 0 }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.15rem',
+                color: 'var(--orange, #d97736)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.04em',
+                lineHeight: 1.25,
+                marginTop: 0,
+                marginBottom: '0.35rem',
+                wordBreak: 'break-word',
+              }}
+            >
+              Safety-Focused Adventures
+            </h3>
+            <p
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: '0.98rem',
+                lineHeight: 1.7,
+                color: 'rgba(255, 255, 255, 0.88)',
+                margin: 0,
+                wordBreak: 'break-word',
+              }}
+            >
+              Every outing includes top-notch protective gear, well-maintained vehicles, and medical insurance.
+            </p>
+          </div>
+        </div>
+
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: '42px 1fr',
+            gap: '1rem',
+            alignItems: 'start',
+            boxSizing: 'border-box',
+          }}
+        >
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.2rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1.3,
+              letterSpacing: '0.05em',
+            }}
+          >
+            04
+          </span>
+          <div style={{ minWidth: 0 }}>
+            <h3
+              style={{
+                fontFamily: 'var(--font-heading)',
+                fontSize: '1.15rem',
+                color: 'var(--orange, #d97736)',
+                textTransform: 'uppercase',
+                letterSpacing: '0.04em',
+                lineHeight: 1.25,
+                marginTop: 0,
+                marginBottom: '0.35rem',
+                wordBreak: 'break-word',
+              }}
+            >
+              Personalized Customer Service
+            </h3>
+            <p
+              style={{
+                fontFamily: 'var(--font-body)',
+                fontSize: '0.98rem',
+                lineHeight: 1.7,
+                color: 'rgba(255, 255, 255, 0.88)',
+                margin: 0,
+                wordBreak: 'break-word',
+              }}
+            >
+              From your first message to your final stop, we treat you like a close friend.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
-{/* --- FIN SECCIÓN 4: What's Included in your motorcycle rental --- */}
+{/* --- FIN SECCION 4 --- */}
+
+
+
+          
+  
 
           {/* --- SECCIÓN: Motorcycle rental requirements --- */}
 <section
