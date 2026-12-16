@@ -165,185 +165,163 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 <section
   style={{
     marginTop: '4rem',
-    padding: '0 1rem',
+    padding: '0 1.5rem',
     maxWidth: '1200px',
     marginLeft: 'auto',
     marginRight: 'auto',
     overflowX: 'hidden',
   }}
 >
-  <div
-    style={{
-      background: '#1a1a1a',
-      borderRadius: '16px',
-      border: '1px solid rgba(255, 255, 255, 0.1)',
-      padding: 'clamp(1.5rem, 3.5vw, 2.75rem)',
-      boxShadow: '0 10px 30px rgba(0, 0, 0, 0.45)',
-    }}
-  >
-    {/* --- Encabezado principal: H2 + Párrafo 1 --- */}
-    <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.5rem auto' }}>
-      <h2
-        style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
-          textTransform: 'uppercase',
-          color: '#fff',
-          letterSpacing: '0.05em',
-          lineHeight: 1.2,
-          marginBottom: '0.75rem',
-          wordBreak: 'break-word',
-        }}
-      >
-        Explore San Miguel de Allende with our motorcycle rentals
-      </h2>
-
-      <div
-        style={{
-          width: '80px',
-          height: '2px',
-          background: 'var(--orange)',
-          margin: '0 auto 1.5rem auto',
-          boxShadow: '0 0 8px var(--orange)',
-        }}
-      />
-
-      <p
-        style={{
-          fontFamily: 'var(--font-body)',
-          fontSize: 'clamp(0.98rem, 1.5vw, 1.08rem)',
-          lineHeight: 1.75,
-          color: 'rgba(255, 255, 255, 0.85)',
-          margin: 0,
-          wordBreak: 'break-word',
-        }}
-      >
-        Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
-      </p>
-    </div>
-    {/* --- Fin Encabezado principal: H2 + Párrafo 1 --- */}
-
-    {/* --- Grid principal: Imagen + Bloques H3 --- */}
-    <div
+  {/* --- Encabezado principal: H2 + Párrafo 1 --- */}
+  <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 3rem auto' }}>
+    <h2
       style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
-        gap: '2rem',
-        alignItems: 'center',
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+        textTransform: 'uppercase',
+        color: 'var(--orange)',
+        letterSpacing: '0.05em',
+        lineHeight: 1.2,
+        marginBottom: '0.9rem',
+        wordBreak: 'break-word',
       }}
     >
-      {/* --- Imagen de la sección --- */}
+      Explore San Miguel de Allende with our motorcycle rentals
+    </h2>
+
+    <div
+      style={{
+        width: '70px',
+        height: '2px',
+        background: 'var(--orange)',
+        margin: '0 auto 1.5rem auto',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(0.98rem, 1.5vw, 1.05rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.85)',
+        margin: 0,
+        wordBreak: 'break-word',
+      }}
+    >
+      Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
+    </p>
+  </div>
+  {/* --- Fin Encabezado principal: H2 + Párrafo 1 --- */}
+
+  {/* --- Grid principal: Imagen + Bloques H3 --- */}
+  <div
+    style={{
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 320px), 1fr))',
+      gap: '2.5rem',
+      alignItems: 'center',
+    }}
+  >
+    {/* --- Imagen de la sección --- */}
+    <div
+      style={{
+        borderRadius: '10px',
+        overflow: 'hidden',
+        border: '1px solid rgba(255, 255, 255, 0.12)',
+        background: '#111',
+      }}
+    >
+      <img
+        src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
+        alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        style={{
+          width: '100%',
+          height: 'auto',
+          objectFit: 'cover',
+          display: 'block',
+        }}
+      />
+    </div>
+    {/* --- Fin Imagen de la sección --- */}
+
+    {/* --- Columna de subsecciones: H3 + Párrafos --- */}
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '2rem' }}>
+      {/* --- Subsección 1: H3 + Párrafo 2 --- */}
       <div
         style={{
-          borderRadius: '14px',
-          overflow: 'hidden',
-          border: '1px solid rgba(255, 255, 255, 0.12)',
-          background: '#111',
-          aspectRatio: '4 / 3',
+          paddingBottom: '1.75rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
         }}
       >
-        <img
-          src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
-          alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
-          title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        <h3
           style={{
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            display: 'block',
-          }}
-        />
-      </div>
-      {/* --- Fin Imagen de la sección --- */}
-
-      {/* --- Columna de subsecciones: H3 + Párrafos --- */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
-        {/* --- Subsección 1: H3 + Párrafo 2 --- */}
-        <div
-          style={{
-            background: '#141414',
-            border: '1px solid rgba(255, 255, 255, 0.08)',
-            borderLeft: '3px solid var(--orange)',
-            borderRadius: '12px',
-            padding: '1.35rem 1.5rem',
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
           }}
         >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(1.2rem, 2vw, 1.4rem)',
-              textTransform: 'uppercase',
-              color: '#fff',
-              letterSpacing: '0.04em',
-              lineHeight: 1.3,
-              marginTop: 0,
-              marginBottom: '0.6rem',
-              wordBreak: 'break-word',
-            }}
-          >
-            Discover the city at your own pace
-          </h3>
-          <p
-            style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.98rem',
-              lineHeight: 1.7,
-              color: 'rgba(255, 255, 255, 0.8)',
-              margin: 0,
-              wordBreak: 'break-word',
-            }}
-          >
-            Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
-          </p>
-        </div>
-        {/* --- Fin Subsección 1: H3 + Párrafo 2 --- */}
-
-        {/* --- Subsección 2: H3 + Párrafo 3 --- */}
-        <div
+          Discover the city at your own pace
+        </h3>
+        <p
           style={{
-            background: '#141414',
-            border: '1px solid rgba(255, 255, 255, 0.08)',
-            borderLeft: '3px solid var(--orange)',
-            borderRadius: '12px',
-            padding: '1.35rem 1.5rem',
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.8)',
+            margin: 0,
+            wordBreak: 'break-word',
           }}
         >
-          <h3
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: 'clamp(1.2rem, 2vw, 1.4rem)',
-              textTransform: 'uppercase',
-              color: '#fff',
-              letterSpacing: '0.04em',
-              lineHeight: 1.3,
-              marginTop: 0,
-              marginBottom: '0.6rem',
-              wordBreak: 'break-word',
-            }}
-          >
-            Enjoy a comfortable and agile riding experience
-          </h3>
-          <p
-            style={{
-              fontFamily: 'var(--font-body)',
-              fontSize: '0.98rem',
-              lineHeight: 1.7,
-              color: 'rgba(255, 255, 255, 0.8)',
-              margin: 0,
-              wordBreak: 'break-word',
-            }}
-          >
-            Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
-          </p>
-        </div>
-        {/* --- Fin Subsección 2: H3 + Párrafo 3 --- */}
+          Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
+        </p>
       </div>
-      {/* --- Fin Columna de subsecciones --- */}
+      {/* --- Fin Subsección 1: H3 + Párrafo 2 --- */}
+
+      {/* --- Subsección 2: H3 + Párrafo 3 --- */}
+      <div>
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 2vw, 1.45rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Enjoy a comfortable and agile riding experience
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.8)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
+        </p>
+      </div>
+      {/* --- Fin Subsección 2: H3 + Párrafo 3 --- */}
     </div>
-    {/* --- Fin Grid principal --- */}
+    {/* --- Fin Columna de subsecciones --- */}
   </div>
+  {/* --- Fin Grid principal --- */}
 </section>
 {/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+
 
           
           
