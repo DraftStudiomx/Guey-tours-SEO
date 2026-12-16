@@ -1,0 +1,1709 @@
+'use client'
+
+import { useLang } from '@/lib/i18n'
+import { useState } from 'react'
+import { MapPin, Mail, Phone, ExternalLink } from 'lucide-react'
+import Image from 'next/image'
+import Navbares from '@/components/Navbares'   // <-- NUEVO: Menú multilenguaje
+import Footer from '@/components/Footer'
+
+export default function MotorcycleRental() {
+  const { lang } = useLang()
+
+  const [form, setForm] = useState({ name: '', email: '', message: '' })
+  const [sent, setSent] = useState(false)
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault()
+    setSent(true)
+    setForm({ name: '', email: '', message: '' })
+    setTimeout(() => setSent(false), 5000)
+  }
+
+const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const toggle = (i: number) => setOpenIndex(prev => prev === i ? null : i)
+
+  
+  return (
+    <>
+      <Navbares 
+        esHref="/es/renta-de-motocicletas" 
+        enHref="/motorcycle-rental" 
+        lang="en"
+      />
+      <main style={{
+        background: 'var(--dark, #0b0b0b)',
+        minHeight: '100vh',
+        paddingTop: '11rem',
+        paddingBottom: '5rem'
+      }}>
+        {/* Contenido principal con ancho equilibrado */}
+        <div style={{
+          maxWidth: '1100px',
+          margin: '0 auto',
+          padding: '0 2rem',
+          color: '#fff',
+          fontFamily: 'sans-serif',
+          textAlign: 'left'
+        }}>
+
+          <div style={{
+  position: 'relative',
+  width: '100vw',
+  left: '50%',
+  right: '50%',
+  marginLeft: '-50vw',
+  marginRight: '-50vw',
+  height: '75vh',
+  minHeight: '450px',
+  marginBottom: '4rem',
+  overflow: 'hidden'
+}}>
+  <img 
+    src="/images/SEO/Motorcycle Rental 1 - Friends Touring San Miguel de Allende.webp" 
+    alt="Photo of Motorcycle Rental 1 - Friends touring San Miguel de Allende on a Honda 150" 
+    title="Motorcycle Rental 1 - Friends Touring San Miguel de Allende"
+    style={{
+      position: 'absolute',
+      top: 0,
+      left: 0,
+      width: '100%',
+      height: '100%',
+      objectFit: 'cover',
+      display: 'block'
+    }}
+  />
+  <div style={{
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    width: '100%',
+    height: '100%',
+    background: 'linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%)',
+    zIndex: 1
+  }} />
+</div>
+         {/* Encabezado estilo galería */}
+<div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
+  <div style={{
+    color: 'var(--orange, #d97736)',
+    fontFamily: 'var(--font-heading)',
+    fontSize: '0.9rem',
+    letterSpacing: '0.2em',
+    textTransform: 'uppercase',
+    marginBottom: '0.5rem'
+  }}>
+    --- Discover the Freedom of the Open Road ---
+  </div>
+  
+  <h1 style={{
+    fontFamily: 'var(--font-heading)',
+    fontSize: 'clamp(1.8rem, 4vw, 3rem)',
+    letterSpacing: '0.08em',
+    textTransform: 'uppercase',
+    color: '#fff',
+    margin: '0 0 0.8rem 0',
+    wordBreak: 'break-word',
+  }}>
+    Motorcycle rental in San Miguel de Allende
+  </h1>
+
+  <div style={{
+    width: '120px',
+    height: '2px',
+    background: 'var(--orange, #d97736)',
+    margin: '0 auto',
+    boxShadow: '0 0 10px var(--orange, #d97736)'
+  }} />
+</div>
+
+{/* Sección de texto unificada y optimizada para móviles */}
+<div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
+  <p style={{ margin: 0, wordBreak: 'break-word' }}>
+    Looking for a practical, exciting way to move around town without dealing with traffic or parking headaches? Our motorcycle rental service gives you the freedom to discover San Miguel de Allende entirely at your own pace.
+  </p>
+
+  <p style={{ margin: 0, wordBreak: 'break-word' }}>
+    At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we provide reliable, easy-to-handle bikes so you can navigate historic streets and scenic surroundings effortlessly.
+  </p>
+</div>
+
+{/* Botón de contacto */}
+<div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
+  <a 
+    href="https://www.gueytours.com/contact" 
+    style={{
+      display: 'inline-block',
+      background: 'transparent',
+      color: 'var(--orange, #d97736)',
+      border: '2px solid var(--orange, #d97736)',
+      padding: '0.75rem 2.5rem',
+      borderRadius: '50px',
+      fontWeight: 'bold',
+      fontFamily: 'var(--font-heading)',
+      textDecoration: 'none',
+      textTransform: 'uppercase',
+      letterSpacing: '0.08em',
+      transition: 'all 0.3s ease',
+    }}
+    onMouseEnter={(e) => {
+      e.currentTarget.style.background = 'var(--orange, #d97736)';
+      e.currentTarget.style.color = '#fff';
+    }}
+    onMouseLeave={(e) => {
+      e.currentTarget.style.background = 'transparent';
+      e.currentTarget.style.color = 'var(--orange, #d97736)';
+    }}
+  >
+    Reserve now
+  </a>
+</div>
+
+
+
+        {/* Segunda sección: Tres tarjetas (Videos con Alt/Title + Títulos + Botones) */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 2.75rem auto' }}>
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+        textTransform: 'uppercase',
+        color: 'var(--orange)',
+        letterSpacing: '0.05em',
+        lineHeight: 1.2,
+        marginTop: 0,
+        marginBottom: '0.9rem',
+        wordBreak: 'break-word',
+      }}
+    >
+      Explore San Miguel de Allende with our motorcycle rentals
+    </h2>
+
+    <div
+      style={{
+        width: '72px',
+        height: '2px',
+        background: 'var(--orange)',
+        margin: '0 auto 1.45rem auto',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.86)',
+        margin: 0,
+        wordBreak: 'break-word',
+      }}
+    >
+      Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
+    </p>
+  </div>
+
+  <div
+    style={{
+      background:
+        'radial-gradient(circle at 50% 0%, rgba(217, 119, 54, 0.11) 0%, rgba(20, 20, 20, 0.98) 55%, #111111 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.14)',
+      borderRadius: '16px',
+      padding: 'clamp(1.35rem, 3.2vw, 2.5rem)',
+      boxShadow: '0 18px 42px rgba(0, 0, 0, 0.6)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div
+      style={{
+        borderRadius: '12px',
+        overflow: 'hidden',
+        border: '1px solid rgba(255, 255, 255, 0.14)',
+        background: '#080808',
+        boxShadow: '0 12px 28px rgba(0, 0, 0, 0.55)',
+      }}
+    >
+      <img
+        src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
+        alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        style={{
+          width: '100%',
+          height: 'auto',
+          objectFit: 'cover',
+          display: 'block',
+        }}
+      />
+    </div>
+
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+        gap: '1.75rem',
+        marginTop: '2.25rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
+        style={{
+          background: 'rgba(15, 15, 15, 0.9)',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderTop: '2px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.5rem 1.65rem',
+          boxShadow: '0 8px 22px rgba(0, 0, 0, 0.4)',
+          minWidth: 0,
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.75vw, 1.35rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Discover the city at your own pace
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: 'rgba(15, 15, 15, 0.9)',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderTop: '2px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.5rem 1.65rem',
+          boxShadow: '0 8px 22px rgba(0, 0, 0, 0.4)',
+          minWidth: 0,
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.75vw, 1.35rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Enjoy a comfortable and agile riding experience
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+
+
+
+
+{/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1320px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background: 'linear-gradient(180deg, rgba(255,255,255,0.035) 0%, rgba(255,255,255,0.015) 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange)',
+      borderRadius: '16px',
+      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 2.75rem auto' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.85rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Honda 150 Motorcycle rental | Rates and options
+      </h2>
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange)',
+          margin: '0 auto 1.35rem auto',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        We keep pricing simple and transparent so you can pick the plan that fits your itinerary. Check out our Honda 150 rental options:
+      </p>
+    </div>
+
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 260px), 1fr))',
+        gap: '1.5rem',
+        alignItems: 'stretch',
+      }}
+    >
+      <div
+        style={{
+          background: '#141414',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '2.15rem 1.75rem',
+          minHeight: '260px',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          gap: '1rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 1.6vw, 1.38rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.25rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Full-Day motorcycle rental
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.5rem, 2.3vw, 1.85rem)',
+            fontWeight: 800,
+            color: 'var(--orange)',
+            lineHeight: 1.2,
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          $1,200 MXN / all day
+        </p>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#171717',
+          border: '1px solid var(--orange)',
+          borderRadius: '14px',
+          padding: '2.15rem 1.75rem',
+          minHeight: '260px',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          gap: '1rem',
+          boxShadow: '0 8px 24px rgba(0, 0, 0, 0.45)',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 1.6vw, 1.38rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.25rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Hourly motorcycle rental
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.5rem, 2.3vw, 1.85rem)',
+            fontWeight: 800,
+            color: 'var(--orange)',
+            lineHeight: 1.2,
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          $500 MXN / hour
+        </p>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#141414',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '2.15rem 1.75rem',
+          minHeight: '260px',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'flex-start',
+          gap: '1rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 1.6vw, 1.38rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.25rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          24-Hour motorcycle rental
+        </h3>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.5rem, 2.3vw, 1.85rem)',
+            fontWeight: 800,
+            color: 'var(--orange)',
+            lineHeight: 1.2,
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          $1,500 MXN / 24 hours
+        </p>
+
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Complete round-the-clock freedom for multi-day travelers and extended adventures.
+        </p>
+      </div>
+    </div>
+
+    <div style={{ marginTop: '2.5rem', textAlign: 'center' }}>
+      <a
+        href="https://www.gueytours.com/contact"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange)',
+          color: '#ffffff',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1.1rem',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          fontWeight: '700',
+          padding: '1rem 2.5rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.4)',
+        }}
+      >
+        Book your motorcycle
+      </a>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+
+
+
+
+
+          
+
+
+        {/* --- SECCIÓN 4: What's Included in your motorcycle rental --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+      gap: '2.5rem',
+      alignItems: 'start',
+      background: '#111111',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '14px',
+      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div style={{ minWidth: 0 }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.6vw, 2.45rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '1rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        What's Included in your motorcycle rental?
+      </h2>
+
+      <div
+        style={{
+          width: '68px',
+          height: '2px',
+          background: 'var(--orange)',
+          marginBottom: '1.25rem',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.86)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Every motorcycle rental with us comes fully equipped so you can hit the road with total confidence:
+      </p>
+    </div>
+
+    <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
+      <div
+        style={{
+          paddingBottom: '1.35rem',
+          marginBottom: '1.35rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.4rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Helmet and Fuel Included:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Certified protective gear and a full tank ready to go from minute one.
+        </p>
+      </div>
+
+      <div
+        style={{
+          paddingBottom: '1.35rem',
+          marginBottom: '1.35rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.4rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Driving Instructions:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Clear, step-by-step orientation on handling and local traffic rules before you depart.
+        </p>
+      </div>
+
+      <div>
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.4rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Medical Expenses Insurance:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Built-in coverage for your safety and peace of mind throughout your trip.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN 4: What's Included in your motorcycle rental --- */}
+
+          {/* --- SECCIÓN: Motorcycle rental requirements --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+        color: 'var(--orange, #d97736)',
+        textTransform: 'uppercase',
+        letterSpacing: '0.08em',
+        lineHeight: 1.2,
+        margin: '0 0 0.85rem 0',
+        wordBreak: 'break-word',
+      }}
+    >
+      Motorcycle rental requirements
+    </h2>
+
+    <div
+      style={{
+        width: '100px',
+        height: '2px',
+        background: 'var(--orange, #d97736)',
+        margin: '0 auto 1.35rem auto',
+        boxShadow: '0 0 10px var(--orange, #d97736)',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.88)',
+        maxWidth: '820px',
+        margin: '0 auto',
+        wordBreak: 'break-word',
+      }}
+    >
+      Before picking up your bike, make sure you meet these simple requirements:
+    </p>
+  </div>
+
+  <div
+    style={{
+      background: '#000',
+      border: '1px solid rgba(217, 119, 54, 0.3)',
+      borderRadius: '16px',
+      overflow: 'hidden',
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+      boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div
+      style={{
+        width: '100%',
+        minHeight: '320px',
+        height: '100%',
+        overflow: 'hidden',
+        background: '#000',
+        position: 'relative',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '1rem',
+        borderRight: '1px solid rgba(217, 119, 54, 0.15)',
+        boxSizing: 'border-box',
+      }}
+    >
+      <video
+        src="/images/SEO/Motorcycle Rental 3 - Video Showcasing the Honda 150.mp4"
+        autoPlay
+        loop
+        muted
+        playsInline
+        title="Motorcycle Rental 3 - Video Showcasing the Honda 150"
+        style={{
+          width: '100%',
+          height: '100%',
+          maxHeight: '420px',
+          objectFit: 'contain',
+          display: 'block',
+        }}
+      />
+    </div>
+
+    <div
+      style={{
+        padding: '2rem',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        flex: 1,
+        gap: '1.35rem',
+        boxSizing: 'border-box',
+        minWidth: 0,
+      }}
+    >
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem' }} id="card-requirements">
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(3, 1fr)',
+            gap: '6px',
+            background: 'rgba(255,255,255,0.05)',
+            padding: '5px',
+            borderRadius: '8px',
+            border: '1px solid rgba(255,255,255,0.08)',
+          }}
+        >
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = "Valid and Current Driver's License:";
+              if (contentEl) {
+                contentEl.textContent =
+                  "You must present an active, valid driver's license (and be over 18 years old).";
+              }
+            }}
+            style={{
+              background: 'var(--orange, #d97736)',
+              color: '#fff',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            License
+          </button>
+
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = 'Security Deposit:';
+              if (contentEl) {
+                contentEl.textContent =
+                  'A refundable security deposit is required at the time of pickup.';
+              }
+            }}
+            style={{
+              background: 'transparent',
+              color: 'rgba(255,255,255,0.7)',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            Deposit
+          </button>
+
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = 'Signed Rental Agreement:';
+              if (contentEl) {
+                contentEl.textContent =
+                  'Review and sign our straightforward rental terms before starting your ride.';
+              }
+            }}
+            style={{
+              background: 'transparent',
+              color: 'rgba(255,255,255,0.7)',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            Agreement
+          </button>
+        </div>
+
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.03)',
+            border: '1px solid rgba(217, 119, 54, 0.2)',
+            borderRadius: '10px',
+            padding: '1.25rem',
+            minHeight: '115px',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center',
+            gap: '0.5rem',
+          }}
+        >
+          <p
+            className="req-title"
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              fontWeight: 700,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Valid and Current Driver's License:
+          </p>
+          <p
+            className="req-content"
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              color: 'rgba(255,255,255,0.9)',
+              lineHeight: 1.65,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            You must present an active, valid driver's license (and be over 18 years old).
+          </p>
+        </div>
+      </div>
+
+      <div style={{ marginTop: 'auto', paddingTop: '0.5rem', textAlign: 'center' }}>
+        <a
+          href="https://www.gueytours.com/contact"
+          style={{
+            display: 'inline-block',
+            background: 'transparent',
+            color: 'var(--orange, #d97736)',
+            border: '2px solid var(--orange, #d97736)',
+            padding: '0.8rem 1.8rem',
+            borderRadius: '50px',
+            fontWeight: 'bold',
+            fontFamily: 'var(--font-heading)',
+            textDecoration: 'none',
+            textTransform: 'uppercase',
+            fontSize: '0.85rem',
+            letterSpacing: '0.08em',
+            transition: 'all 0.3s ease',
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.background = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#fff';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.background = 'transparent';
+            e.currentTarget.style.color = 'var(--orange, #d97736)';
+          }}
+        >
+          Book your motorcycle
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN: Motorcycle rental requirements --- */}
+
+
+
+
+          
+
+        
+
+          
+
+       {/* --- SECCIÓN 6: Discover motorcycle adventure tours in Mexico --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background: '#111111',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange, #d97736)',
+      borderRadius: '16px',
+      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div style={{ textAlign: 'center', maxWidth: '860px', margin: '0 auto 2.75rem auto' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange, #d97736)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.9rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Discover motorcycle adventure tours in Mexico
+      </h2>
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.35rem auto',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.78,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Want to take your experience beyond city limits? As specialists in{' '}
+        <a
+          href="https://www.gueytours.com/tours-guanajuato"
+          style={{
+            color: 'var(--orange, #d97736)',
+            textDecoration: 'none',
+            fontWeight: 600,
+          }}
+        >
+          Tours Guanajuato
+        </a>{' '}
+        and{' '}
+        <a
+          href="https://www.gueytours.com/atv-rentals"
+          style={{
+            color: 'var(--orange, #d97736)',
+            textDecoration: 'none',
+            fontWeight: 600,
+          }}
+        >
+          ATV Rentals
+        </a>
+        , we connect independent riders with thrilling motorcycle adventure tours across central Mexico.
+      </p>
+    </div>
+
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+        gap: '1.5rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
+        style={{
+          background: '#161616',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '1.85rem 1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.65vw, 1.32rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Explore motorcycle routes
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Venture onto scenic countryside roads, historic trails, and rural paths that showcase the authentic beauty of the region.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#161616',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '1.85rem 1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.65vw, 1.32rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Enjoy two-wheel adventures
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Our well-maintained adventure motorcycles give you the confidence to tackle diverse terrains while soaking in unforgettable landscapes.
+        </p>
+      </div>
+
+      <div
+        style={{
+          gridColumn: '1 / -1',
+          background: 'linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '2rem 1.85rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 1.75vw, 1.4rem)',
+            textTransform: 'uppercase',
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Discover guided motorcycle tours
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.86)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Prefer riding with an expert? Join our guided motorcycle tours led by bilingual local guides who know every curve, landmark, and hidden gem in motorcycle tours Mexico.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN 6: Discover motorcycle adventure tours in Mexico --- */}
+
+
+
+         {/* --- NOVENA SECCIÓN: Call to Action (CTA) --- */}
+<section
+  style={{
+    background: 'linear-gradient(180deg, #0b0b0b 0%, #141414 100%)',
+    padding: '6rem 0',
+    position: 'relative',
+    textAlign: 'center',
+    overflow: 'hidden',
+  }}
+>
+  {/* Elemento decorativo de fondo */}
+  <div
+    style={{
+      position: 'absolute',
+      top: '50%',
+      left: '50%',
+      transform: 'translate(-50%, -50%)',
+      width: '500px',
+      height: '500px',
+      background: 'radial-gradient(circle, rgba(217, 119, 54, 0.08) 0%, transparent 70%)',
+      pointerEvents: 'none',
+    }}
+  />
+
+  <div style={{ maxWidth: '800px', margin: '0 auto', padding: '0 2rem', position: 'relative', zIndex: 1 }}>
+    <div
+      style={{
+        fontFamily: 'var(--font-heading)',
+        color: 'var(--orange, #d97736)',
+        fontSize: '0.85rem',
+        letterSpacing: '0.3em',
+        textTransform: 'uppercase',
+        marginBottom: '0.75rem',
+      }}
+    >
+      ——— Ready for action? ———
+    </div>
+
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(2rem, 4vw, 3rem)',
+        color: '#fff',
+        fontWeight: 800,
+        lineHeight: 1.2,
+        marginBottom: '1.5rem',
+        textTransform: 'uppercase',
+      }}
+    >
+      Ready for your next motorcycle aAdventure?
+    </h2>
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: '1.1rem',
+        color: 'rgba(255, 255, 255, 0.75)',
+        lineHeight: 1.6,
+        maxWidth: '650px',
+        margin: '0 auto 2.5rem auto',
+      }}
+    >
+      Don&apos;t let transportation hold back your trip. Grab the handlebars of a reliable Honda 150 and experience the freedom, comfort, and excitement of San Miguel de Allende on two wheels with Guey Tours.
+    </p>
+
+    <div
+      style={{
+        display: 'flex',
+        flexWrap: 'wrap',
+        justifyContent: 'center',
+        alignItems: 'center',
+        gap: '1rem',
+      }}
+    >
+      <a
+        href="https://www.gueytours.com/contact"
+        style={{
+          display: 'inline-block',
+          background: 'var(--orange, #d97736)',
+          color: '#fff',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1rem',
+          textTransform: 'uppercase',
+          padding: '1rem 2.5rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+          letterSpacing: '0.08em',
+          fontWeight: 'bold',
+          boxShadow: '0 0 25px rgba(217, 119, 54, 0.4)',
+          transition: 'transform 0.2s, background 0.2s',
+        }}
+      >
+        Reserve Your Honda 150 Today
+      </a>
+
+      <a
+        href="https://wa.me/5214151090021?text=Hi!%20I%27d%20like%20to%20reserve%20the%20Honda%20150%20Motorbike.%20Could%20you%20let%20me%20know%20availability%3F"
+        target="_blank"
+        rel="noopener noreferrer"
+        style={{
+          display: 'inline-block',
+          background: 'transparent',
+          color: '#fff',
+          border: '1px solid rgba(255, 255, 255, 0.28)',
+          fontFamily: 'var(--font-heading)',
+          fontSize: '1rem',
+          textTransform: 'uppercase',
+          padding: '1rem 2.5rem',
+          borderRadius: '50px',
+          textDecoration: 'none',
+          letterSpacing: '0.08em',
+          fontWeight: 'bold',
+          transition: 'transform 0.2s, background 0.2s',
+        }}
+      >
+        Contact Us on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+{/* --- FIN NOVENA SECCIÓN: Call to Action (CTA) --- */}
+
+
+          
+
+
+
+          
+
+          
+
+         
+
+          {/* --- DÉCIMA SECCIÓN: Contacto y Formulario --- */}
+      <section
+        id="contact"
+        style={{
+          background: 'var(--dark, #0b0b0b)',
+          padding: '6rem 0',
+          position: 'relative',
+        }}
+      >
+        <div style={{
+          position: 'absolute',
+          bottom: 0,
+          left: 0,
+          right: 0,
+          height: '3px',
+          background: 'linear-gradient(90deg, transparent, var(--orange, #d97736), transparent)',
+        }} />
+
+        <div style={{ maxWidth: '1300px', margin: '0 auto', padding: '0 2rem' }}>
+          {/* Header */}
+          <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
+            <h2 className="section-heading" style={{ color: '#fff', fontFamily: 'var(--font-heading)' }}>
+              {lang === 'es' ? 'Contáctanos' : 'Get in touch'}
+            </h2>
+            <div className="section-divider" style={{ marginTop: '1rem' }} />
+          </div>
+
+          <div style={{
+            display: 'grid',
+            gridTemplateColumns: '1fr 1fr',
+            gap: '5rem',
+            alignItems: 'start',
+          }}
+          className="contact-grid"
+          >
+            {/* Info side */}
+            <div>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.8rem' }}>
+                {[
+                  {
+                    icon: MapPin,
+                    label: lang === 'es' ? 'Calle Refugio Sur #52, Colonia San Antonio, San Miguel de Allende, Guanajuato, Mexico' : 'Calle Refugio Sur #52, Colonia San Antonio, San Miguel de Allende, Guanajuato, Mexico',
+                  },
+                  {
+                    icon: Mail,
+                    label: 'gueycuatritours@gmail.com',
+                    href: 'mailto:gueycuatritours@gmail.com',
+                  },
+                  {
+                    icon: Phone,
+                    label: '+52 1 415 109 0021',
+                    href: 'tel:+5214151090021',
+                  },
+                ].map((item, i) => {
+                  const Icon = item.icon
+                  return (
+                    <div key={i} style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start' }}>
+                      <div style={{
+                        width: '44px',
+                        height: '44px',
+                        background: 'var(--orange, #d97736)',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        flexShrink: 0,
+                        marginTop: '0.1rem',
+                        borderRadius: '4px',
+                      }}>
+                        <Icon size={18} color="white" />
+                      </div>
+                      {item.href ? (
+                        <a href={item.href} style={{
+                          color: 'rgba(255,255,255,0.75)',
+                          textDecoration: 'none',
+                          fontSize: '0.95rem',
+                          lineHeight: 1.5,
+                          paddingTop: '0.6rem',
+                          transition: 'color 0.2s',
+                        }}
+                        onMouseEnter={e => { (e.target as HTMLElement).style.color = 'var(--orange, #d97736)' }}
+                        onMouseLeave={e => { (e.target as HTMLElement).style.color = 'rgba(255,255,255,0.75)' }}
+                        >
+                          {item.label}
+                        </a>
+                      ) : (
+                        <span style={{
+                          color: 'rgba(255,255,255,0.75)',
+                          fontSize: '0.95rem',
+                          lineHeight: 1.5,
+                          paddingTop: '0.6rem',
+                        }}>
+                          {item.label}
+                        </span>
+                      )}
+                    </div>
+                  )
+                })}
+
+                <a
+                  href="https://www.google.com/maps/place/Tours+en+cuatrimoto+ATV+San+Miguel+Allende+Guey+Tours/@20.9073889,-100.7531316,17z/data=!3m1!4b1!4m6!3m5!1s0x842b51bb20a11cff:0x815817733a05fa9b!8m2!3d20.9073889!4d-100.7531316!16s%2Fg%2F11lhjy63cg?entry=ttu&g_ep=EgoyMDI2MDkwMi4wIKXMDSoASAFQAw%3D%3D"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-outline"
+                  style={{ 
+                    marginTop: '1rem', 
+                    display: 'inline-flex', 
+                    alignItems: 'center', 
+                    gap: '0.5rem', 
+                    width: 'fit-content',
+                    padding: '0.75rem 1.5rem',
+                    color: '#fff',
+                    border: '1px solid var(--orange, #d97736)',
+                    borderRadius: '4px',
+                    textDecoration: 'none',
+                    fontFamily: 'var(--font-heading)'
+                  }}
+                >
+                  {lang === 'es' ? 'Ver en Google Maps' : 'View on Google Maps'} <ExternalLink size={14} />
+                </a>
+              </div>
+            </div>
+
+            {/* Form side */}
+            <div>
+              {sent ? (
+                <div style={{
+                  background: 'rgba(232,84,26,0.1)',
+                  border: '1px solid var(--orange, #d97736)',
+                  padding: '2rem',
+                  textAlign: 'center',
+                  borderRadius: '8px',
+                }}>
+                  <div style={{ fontFamily: 'var(--font-heading)', color: '#fff', fontSize: '1.5rem', marginBottom: '0.5rem' }}>
+                    ✓ {lang === 'es' ? '¡Mensaje enviado!' : 'Message sent!'}
+                  </div>
+                  <p style={{ color: 'rgba(255,255,255,0.6)', fontSize: '0.9rem' }}>
+                    {lang === 'es' ? 'Nos pondremos en contacto contigo en menos de 24 horas.' : "We'll get back to you within 24 hours."}
+                  </p>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem' }}>
+                  <input
+                    type="text"
+                    placeholder={lang === 'es' ? 'Tu nombre' : 'Your Name'}
+                    value={form.name}
+                    onChange={e => setForm({ ...form, name: e.target.value })}
+                    required
+                    style={{
+                      width: '100%',
+                      padding: '0.9rem 1rem',
+                      background: 'rgba(255,255,255,0.05)',
+                      border: '1px solid rgba(255,255,255,0.1)',
+                      color: 'white',
+                      fontFamily: 'var(--font-body)',
+                      fontSize: '0.9rem',
+                      outline: 'none',
+                      borderRadius: '2px',
+                    }}
+                    onFocus={e => { (e.target as HTMLElement).style.borderColor = 'var(--orange, #d97736)' }}
+                    onBlur={e => { (e.target as HTMLElement).style.borderColor = 'rgba(255,255,255,0.1)' }}
+                  />
+                  <input
+                    type="email"
+                    placeholder={lang === 'es' ? 'Tu correo electrónico' : 'Your Email'}
+                    value={form.email}
+                    onChange={e => setForm({ ...form, email: e.target.value })}
+                    required
+                    style={{
+                      width: '100%',
+                      padding: '0.9rem 1rem',
+                      background: 'rgba(255,255,255,0.05)',
+                      border: '1px solid rgba(255,255,255,0.1)',
+                      color: 'white',
+                      fontFamily: 'var(--font-body)',
+                      fontSize: '0.9rem',
+                      outline: 'none',
+                      borderRadius: '2px',
+                    }}
+                    onFocus={e => { (e.target as HTMLElement).style.borderColor = 'var(--orange, #d97736)' }}
+                    onBlur={e => { (e.target as HTMLElement).style.borderColor = 'rgba(255,255,255,0.1)' }}
+                  />
+                  <textarea
+                    placeholder={lang === 'es' ? 'Tu mensaje' : 'Your Message'}
+                    value={form.message}
+                    onChange={e => setForm({ ...form, message: e.target.value })}
+                    required
+                    rows={5}
+                    style={{
+                      width: '100%',
+                      padding: '0.9rem 1rem',
+                      background: 'rgba(255,255,255,0.05)',
+                      border: '1px solid rgba(255,255,255,0.1)',
+                      color: 'white',
+                      fontFamily: 'var(--font-body)',
+                      fontSize: '0.9rem',
+                      outline: 'none',
+                      borderRadius: '2px',
+                      resize: 'vertical',
+                    }}
+                    onFocus={e => { (e.target as HTMLElement).style.borderColor = 'var(--orange, #d97736)' }}
+                    onBlur={e => { (e.target as HTMLElement).style.borderColor = 'rgba(255,255,255,0.1)' }}
+                  />
+                  <button type="submit" className="btn-orange" style={{ cursor: 'pointer', border: 'none', width: '100%', textAlign: 'center', padding: '1rem', borderRadius: '4px', fontWeight: 'bold' }}>
+                    {lang === 'es' ? 'Enviar Mensaje' : 'Send Message'}
+                  </button>
+                </form>
+              )}
+            </div>
+          </div>
+        </div>
+
+        <style jsx>{`
+          @media (max-width: 768px) {
+            .contact-grid {
+              grid-template-columns: 1fr !important;
+              gap: 3rem !important;
+            }
+          }
+        `}</style>
+      </section>
+      {/* --- FIN DE LA DÉCIMA SECCIÓN --- */}
+
+{/* --- DATOS ESTRUCTURADOS (SEO: FAQPage) --- */}
+     {/* SCRIPT DE DATOS ESTRUCTURADOS JSON-LD PARA PREGUNTAS FRECUENTES (SEO FAQ SCHEMA) */}
+
+
+          
+
+          {/* Aquí puedes seguir pegando los demás scripts de FAQPage, Breadcrumb, etc. con el mismo formato */}
+          
+          
+
+          
+        </div>
+      </main>
+      <Footer />
+    </>
+  )
+}
