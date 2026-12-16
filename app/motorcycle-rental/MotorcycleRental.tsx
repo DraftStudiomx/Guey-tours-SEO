@@ -161,7 +161,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          {/* --- SECCIÓN: Explore San Miguel de Allende with our motorcycle rentals --- */}
+          {/* Segunda sección: Tres tarjetas (Videos con Alt/Title + Títulos + Botones) */}
 <section
   style={{
     marginTop: '4rem',
@@ -183,7 +183,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   >
     {/* --- Encabezado principal: H2 + Párrafo 1 --- */}
     <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.5rem auto' }}>
-      {/* Título principal (H2) */}
       <h2
         style={{
           fontFamily: 'var(--font-heading)',
@@ -199,21 +198,19 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         Explore San Miguel de Allende with our motorcycle rentals
       </h2>
 
-      {/* Línea divisoria */}
       <div
         style={{
           width: '80px',
           height: '2px',
-          background: 'var(--orange, #d97736)',
+          background: 'var(--orange)',
           margin: '0 auto 1.5rem auto',
-          boxShadow: '0 0 8px var(--orange, #d97736)',
+          boxShadow: '0 0 8px var(--orange)',
         }}
       />
 
-      {/* Párrafo 1 */}
       <p
         style={{
-          fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+          fontFamily: 'var(--font-body)',
           fontSize: 'clamp(0.98rem, 1.5vw, 1.08rem)',
           lineHeight: 1.75,
           color: 'rgba(255, 255, 255, 0.85)',
@@ -246,9 +243,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         }}
       >
         <img
-          src="/images/SEO/tu-imagen-motorcycle.jpg" // Cambia por la ruta real de tu imagen
-          alt="Explore San Miguel de Allende with our motorcycle rentals"
-          title="Explore San Miguel de Allende with our motorcycle rentals"
+          src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
+          alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+          title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
           style={{
             width: '100%',
             height: '100%',
@@ -266,7 +263,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             background: '#141414',
             border: '1px solid rgba(255, 255, 255, 0.08)',
-            borderLeft: '3px solid var(--orange, #d97736)',
+            borderLeft: '3px solid var(--orange)',
             borderRadius: '12px',
             padding: '1.35rem 1.5rem',
           }}
@@ -288,7 +285,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           </h3>
           <p
             style={{
-              fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+              fontFamily: 'var(--font-body)',
               fontSize: '0.98rem',
               lineHeight: 1.7,
               color: 'rgba(255, 255, 255, 0.8)',
@@ -306,7 +303,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             background: '#141414',
             border: '1px solid rgba(255, 255, 255, 0.08)',
-            borderLeft: '3px solid var(--orange, #d97736)',
+            borderLeft: '3px solid var(--orange)',
             borderRadius: '12px',
             padding: '1.35rem 1.5rem',
           }}
@@ -328,7 +325,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           </h3>
           <p
             style={{
-              fontFamily: 'var(--font-body, var(--font-inter, sans-serif))',
+              fontFamily: 'var(--font-body)',
               fontSize: '0.98rem',
               lineHeight: 1.7,
               color: 'rgba(255, 255, 255, 0.8)',
@@ -346,7 +343,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     {/* --- Fin Grid principal --- */}
   </div>
 </section>
-{/* --- FIN SECCIÓN: Explore San Miguel de Allende with our motorcycle rentals --- */}
+{/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+
           
           
 
