@@ -521,7 +521,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-{/* --- TERCERA SECCIÓN: Private tour guide services for a personalized experience --- */}
+{/* --- TERCERA SECCIÓN */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -599,46 +599,61 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
     <div
       style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 290px), 1fr))',
-        gap: '1.5rem',
-        marginTop: '2.25rem',
+        display: 'flex',
+        flexDirection: 'column',
+        marginTop: '0.5rem',
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
-          background: 'rgba(255, 255, 255, 0.025)',
-          border: '1px solid rgba(255, 255, 255, 0.07)',
-          borderTop: '2px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.75rem',
-          display: 'flex',
-          flexDirection: 'column',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+          gap: '1rem 2.5rem',
+          alignItems: 'center',
+          padding: '1.65rem 0',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           boxSizing: 'border-box',
-          minWidth: 0,
         }}
       >
-        <h3
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.2rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.25,
-            marginTop: 0,
-            marginBottom: '0.8rem',
-            wordBreak: 'break-word',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.9rem',
+            minWidth: 0,
           }}
         >
-          Private tours for couples and families
-        </h3>
+          <span
+            style={{
+              width: '10px',
+              height: '10px',
+              borderRadius: '50%',
+              background: 'var(--orange, #d97736)',
+              boxShadow: '0 0 8px var(--orange, #d97736)',
+              flexShrink: 0,
+            }}
+          />
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.22rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Private tours for couples and families
+          </h3>
+        </div>
 
         <p
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
+            fontSize: '1rem',
             lineHeight: 1.72,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
@@ -651,37 +666,53 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: 'rgba(255, 255, 255, 0.025)',
-          border: '1px solid rgba(255, 255, 255, 0.07)',
-          borderTop: '2px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.75rem',
-          display: 'flex',
-          flexDirection: 'column',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+          gap: '1rem 2.5rem',
+          alignItems: 'center',
+          padding: '1.65rem 0',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           boxSizing: 'border-box',
-          minWidth: 0,
         }}
       >
-        <h3
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.2rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.25,
-            marginTop: 0,
-            marginBottom: '0.8rem',
-            wordBreak: 'break-word',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.9rem',
+            minWidth: 0,
           }}
         >
-          Personalized tours for groups
-        </h3>
+          <span
+            style={{
+              width: '10px',
+              height: '10px',
+              borderRadius: '50%',
+              background: 'var(--orange, #d97736)',
+              boxShadow: '0 0 8px var(--orange, #d97736)',
+              flexShrink: 0,
+            }}
+          />
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.22rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Personalized tours for groups
+          </h3>
+        </div>
 
         <p
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
+            fontSize: '1rem',
             lineHeight: 1.72,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
@@ -694,37 +725,53 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: 'rgba(255, 255, 255, 0.025)',
-          border: '1px solid rgba(255, 255, 255, 0.07)',
-          borderTop: '2px solid var(--orange, #d97736)',
-          borderRadius: '12px',
-          padding: '1.75rem',
-          display: 'flex',
-          flexDirection: 'column',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+          gap: '1rem 2.5rem',
+          alignItems: 'center',
+          padding: '1.65rem 0',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           boxSizing: 'border-box',
-          minWidth: 0,
         }}
       >
-        <h3
+        <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.2rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.25,
-            marginTop: 0,
-            marginBottom: '0.8rem',
-            wordBreak: 'break-word',
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.9rem',
+            minWidth: 0,
           }}
         >
-          Flexible experiences based on your interests
-        </h3>
+          <span
+            style={{
+              width: '10px',
+              height: '10px',
+              borderRadius: '50%',
+              background: 'var(--orange, #d97736)',
+              boxShadow: '0 0 8px var(--orange, #d97736)',
+              flexShrink: 0,
+            }}
+          />
+          <h3
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.22rem',
+              color: '#ffffff',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              lineHeight: 1.25,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Flexible experiences based on your interests
+          </h3>
+        </div>
 
         <p
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
+            fontSize: '1rem',
             lineHeight: 1.72,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
@@ -738,7 +785,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
     <div
       style={{
-        marginTop: '2.5rem',
+        marginTop: '2.25rem',
         textAlign: 'center',
       }}
     >
@@ -764,7 +811,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     </div>
   </div>
 </section>
-{/* --- FIN TERCERA SECCIÓN: Private tour guide services for a personalized experience --- */}
+{/* --- FIN TERCERA SECCIÓN */}
+
 
 
 
