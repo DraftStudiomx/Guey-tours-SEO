@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Exciting off-road vehicle tour through colorful streets of Mexico.webp" 
-    alt="Tourists driving off-road ATVs and utility vehicles along a narrow cobblestone street past colonial buildings." 
-    title="Exciting off-road vehicle tour through colorful streets of Mexico"
+    src="/images/SEO/Motorcycle Rental 1 - Friends Touring San Miguel de Allende.webp" 
+    alt="Photo of Motorcycle Rental 1 - Friends touring San Miguel de Allende on a Honda 150" 
+    title="Motorcycle Rental 1 - Friends Touring San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -93,7 +93,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     textTransform: 'uppercase',
     marginBottom: '0.5rem'
   }}>
-    --- {lang === 'es' ? '¡Prepárate para el viaje de tu vida!' : 'Get ready for the ultimate ride of your life!'} ---
+    --- Discover the Freedom of the Open Road ---
   </div>
   
   <h1 style={{
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    {lang === 'es' ? 'Off-Road: Vive una aventura todoterreno en Guanajuato.' : 'Off-Road: Live an All-Terrain adventure in Guanajuato'}
+    Motorcycle rental in San Miguel de Allende
   </h1>
 
   <div style={{
@@ -120,19 +120,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>En Guey Tours, te ofrecemos una experiencia todoterreno inolvidable a través del impresionante campo de Guanajuato. Si buscas una aventura al aire libre que combine adrenalina, libertad y paisajes impresionantes, nuestros tours te llevarán mucho más allá de los caminos turísticos habituales.</>
-    ) : (
-      <>At Guey Tours, we bring you an unforgettable off-road experience through the stunning countryside of Guanajuato. If you are looking for an outdoor adventure that combines adrenaline, freedom, and breathtaking landscapes, our tours will take you way beyond the typical tourist paths.</>
-    )}
+    Looking for a practical, exciting way to move around town without dealing with traffic or parking headaches? Our motorcycle rental service gives you the freedom to discover San Miguel de Allende entirely at your own pace.
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    {lang === 'es' ? (
-      <>¡Ponte al volante y explora la rica herencia de México desde una perspectiva completamente nueva!</>
-    ) : (
-      <>Get behind the wheel and explore Mexico’s rich heritage from a whole new perspective!</>
-    )}
+    At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we provide reliable, easy-to-handle bikes so you can navigate historic streets and scenic surroundings effortlessly.
   </p>
 </div>
 
