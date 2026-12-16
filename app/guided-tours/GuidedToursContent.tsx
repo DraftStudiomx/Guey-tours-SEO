@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Motorcycle Rental 1 - Friends Touring San Miguel de Allende.webp" 
-    alt="Photo of Motorcycle Rental 1 - Friends touring San Miguel de Allende on a Honda 150" 
-    title="Motorcycle Rental 1 - Friends Touring San Miguel de Allende"
+    src="/images/SEO/Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende.webp" 
+    alt="Photo of Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende" 
+    title=" Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    Motorcycle rental in San Miguel de Allende
+    Guided tours in San Miguel de Allende
   </h1>
 
   <div style={{
@@ -120,11 +120,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    Looking for a practical, exciting way to move around town without dealing with traffic or parking headaches? Our motorcycle rental service gives you the freedom to discover San Miguel de Allende entirely at your own pace.
+    Want to see the real heart of Mexico beyond the standard tourist brochures? At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we invite you to discover San Miguel de Allende through unforgettable guided tours, dedicated personal attention, and exciting routes winding through natural landscapes and rural dirt roads. 
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we provide reliable, easy-to-handle bikes so you can navigate historic streets and scenic surroundings effortlessly.
+    Whether you want rugged outdoor exploration or flexible <a href="https://www.gueytours.com/atv-rentals" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>ATV Rentals,</a> we take you straight to the region's best-kept secrets.
   </p>
 </div>
 
@@ -155,7 +155,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    Reserve now
+    Book your experience
   </a>
 </div>
 
