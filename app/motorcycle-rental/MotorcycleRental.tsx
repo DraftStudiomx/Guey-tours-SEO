@@ -164,7 +164,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
          {/* Segunda sección: Tres tarjetas (Videos con Alt/Title + Títulos + Botones) */}
 <section
   style={{
-    marginTop: '4.5rem',
+    marginTop: '4rem',
     padding: '0 1.5rem',
     maxWidth: '1200px',
     marginLeft: 'auto',
@@ -173,7 +173,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 3rem auto' }}>
+  <div style={{ textAlign: 'center', maxWidth: '820px', margin: '0 auto 2.5rem auto' }}>
     <h2
       style={{
         fontFamily: 'var(--font-heading)',
@@ -182,7 +182,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         color: 'var(--orange)',
         letterSpacing: '0.05em',
         lineHeight: 1.2,
-        marginTop: 0,
         marginBottom: '0.9rem',
         wordBreak: 'break-word',
       }}
@@ -192,17 +191,17 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
     <div
       style={{
-        width: '72px',
+        width: '70px',
         height: '2px',
         background: 'var(--orange)',
-        margin: '0 auto 1.4rem auto',
+        margin: '0 auto 1.5rem auto',
       }}
     />
 
     <p
       style={{
         fontFamily: 'var(--font-body)',
-        fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
+        fontSize: 'clamp(0.98rem, 1.5vw, 1.05rem)',
         lineHeight: 1.75,
         color: 'rgba(255, 255, 255, 0.85)',
         margin: 0,
@@ -215,10 +214,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
   <div
     style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
-      gap: '2.5rem',
-      alignItems: 'center',
+      background: '#141414',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderRadius: '14px',
+      padding: 'clamp(1.25rem, 3vw, 2.25rem)',
+      boxShadow: '0 12px 32px rgba(0, 0, 0, 0.45)',
       boxSizing: 'border-box',
     }}
   >
@@ -226,8 +226,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       style={{
         borderRadius: '10px',
         overflow: 'hidden',
-        border: '1px solid rgba(255, 255, 255, 0.14)',
-        background: '#0a0a0a',
+        border: '1px solid rgba(255, 255, 255, 0.1)',
+        background: '#0d0d0d',
       }}
     >
       <img
@@ -243,23 +243,26 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       />
     </div>
 
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '1.75rem', minWidth: 0 }}>
-      <div
-        style={{
-          paddingBottom: '1.75rem',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
-        }}
-      >
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))',
+        gap: '2rem',
+        marginTop: '2rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div style={{ minWidth: 0 }}>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.1rem, 1.6vw, 1.25rem)',
+            fontSize: 'clamp(1.15rem, 1.8vw, 1.35rem)',
             textTransform: 'uppercase',
             color: '#fff',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.5rem',
+            marginBottom: '0.6rem',
             wordBreak: 'break-word',
           }}
         >
@@ -269,7 +272,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.98rem',
-            lineHeight: 1.72,
+            lineHeight: 1.75,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
@@ -279,17 +282,17 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         </p>
       </div>
 
-      <div>
+      <div style={{ minWidth: 0 }}>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.1rem, 1.6vw, 1.25rem)',
+            fontSize: 'clamp(1.15rem, 1.8vw, 1.35rem)',
             textTransform: 'uppercase',
             color: '#fff',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.5rem',
+            marginBottom: '0.6rem',
             wordBreak: 'break-word',
           }}
         >
@@ -299,7 +302,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.98rem',
-            lineHeight: 1.72,
+            lineHeight: 1.75,
             color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
@@ -312,6 +315,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* Segunda sección: Tres tarjetas (Videos + Títulos + Botones) */}
+
 
 
 {/* --- SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
