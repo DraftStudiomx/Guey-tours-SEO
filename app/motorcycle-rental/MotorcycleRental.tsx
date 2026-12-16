@@ -519,15 +519,16 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             display: 'inline-block',
             textAlign: 'center',
             background: 'var(--orange)',
-            color: '#fff',
-            padding: '0.75rem 1.5rem',
-            borderRadius: '8px',
+            color: '#ffffff',
             fontFamily: 'var(--font-heading)',
-            fontWeight: 800,
-            fontSize: '0.9rem',
+            fontSize: '0.95rem',
             textTransform: 'uppercase',
-            letterSpacing: '0.08em',
+            letterSpacing: '0.05em',
+            fontWeight: '700',
+            padding: '0.85rem 1.75rem',
+            borderRadius: '50px',
             textDecoration: 'none',
+            boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
           }}
         >
           Book your motorcycle
@@ -601,15 +602,16 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             display: 'inline-block',
             textAlign: 'center',
             background: 'var(--orange)',
-            color: '#fff',
-            padding: '0.75rem 1.5rem',
-            borderRadius: '8px',
+            color: '#ffffff',
             fontFamily: 'var(--font-heading)',
-            fontWeight: 800,
-            fontSize: '0.9rem',
+            fontSize: '0.95rem',
             textTransform: 'uppercase',
-            letterSpacing: '0.08em',
+            letterSpacing: '0.05em',
+            fontWeight: '700',
+            padding: '0.85rem 1.75rem',
+            borderRadius: '50px',
             textDecoration: 'none',
+            boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
           }}
         >
           Book your motorcycle
@@ -682,15 +684,16 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             display: 'inline-block',
             textAlign: 'center',
             background: 'var(--orange)',
-            color: '#fff',
-            padding: '0.75rem 1.5rem',
-            borderRadius: '8px',
+            color: '#ffffff',
             fontFamily: 'var(--font-heading)',
-            fontWeight: 800,
-            fontSize: '0.9rem',
+            fontSize: '0.95rem',
             textTransform: 'uppercase',
-            letterSpacing: '0.08em',
+            letterSpacing: '0.05em',
+            fontWeight: '700',
+            padding: '0.85rem 1.75rem',
+            borderRadius: '50px',
             textDecoration: 'none',
+            boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
           }}
         >
           Book your motorcycle
@@ -700,6 +703,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* --- FIN SECCIÓN 3: Tarifas de renta de motocicleta Honda 150 --- */}
+
 
 
           
