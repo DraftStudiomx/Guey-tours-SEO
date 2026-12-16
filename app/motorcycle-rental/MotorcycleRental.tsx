@@ -638,26 +638,28 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 >
   <div
     style={{
-      background: '#121212',
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+      gap: '2.5rem',
+      alignItems: 'start',
+      background: '#111111',
       border: '1px solid rgba(255, 255, 255, 0.12)',
-      borderTop: '3px solid var(--orange)',
-      borderRadius: '16px',
+      borderRadius: '14px',
       padding: 'clamp(1.75rem, 3.5vw, 3rem)',
-      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
       boxSizing: 'border-box',
     }}
   >
-    <div style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 2.75rem auto' }}>
+    <div style={{ minWidth: 0 }}>
       <h2
         style={{
           fontFamily: 'var(--font-heading)',
-          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          fontSize: 'clamp(1.85rem, 3.6vw, 2.45rem)',
           textTransform: 'uppercase',
           color: 'var(--orange)',
           letterSpacing: '0.05em',
           lineHeight: 1.2,
           marginTop: 0,
-          marginBottom: '0.9rem',
+          marginBottom: '1rem',
           wordBreak: 'break-word',
         }}
       >
@@ -666,19 +668,19 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          width: '72px',
+          width: '68px',
           height: '2px',
           background: 'var(--orange)',
-          margin: '0 auto 1.35rem auto',
+          marginBottom: '1.25rem',
         }}
       />
 
       <p
         style={{
           fontFamily: 'var(--font-body)',
-          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.06rem)',
           lineHeight: 1.75,
-          color: 'rgba(255, 255, 255, 0.88)',
+          color: 'rgba(255, 255, 255, 0.86)',
           margin: 0,
           wordBreak: 'break-word',
         }}
@@ -687,37 +689,25 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    <div
-      style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))',
-        gap: '1.5rem',
-        alignItems: 'stretch',
-        boxSizing: 'border-box',
-      }}
-    >
+    <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
       <div
         style={{
-          background: '#171717',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderLeft: '3px solid var(--orange)',
-          borderRadius: '12px',
-          padding: '1.75rem 1.6rem',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          paddingBottom: '1.35rem',
+          marginBottom: '1.35rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
         }}
       >
         <p
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            fontSize: '1.15rem',
             textTransform: 'uppercase',
-            color: 'var(--orange)',
+            color: '#fff',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             fontWeight: 700,
             marginTop: 0,
-            marginBottom: '0.65rem',
+            marginBottom: '0.4rem',
             wordBreak: 'break-word',
           }}
         >
@@ -727,8 +717,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.84)',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
           }}
@@ -739,26 +729,22 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: '#171717',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderLeft: '3px solid var(--orange)',
-          borderRadius: '12px',
-          padding: '1.75rem 1.6rem',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          paddingBottom: '1.35rem',
+          marginBottom: '1.35rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.12)',
         }}
       >
         <p
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            fontSize: '1.15rem',
             textTransform: 'uppercase',
-            color: 'var(--orange)',
+            color: '#fff',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             fontWeight: 700,
             marginTop: 0,
-            marginBottom: '0.65rem',
+            marginBottom: '0.4rem',
             wordBreak: 'break-word',
           }}
         >
@@ -768,8 +754,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.84)',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
           }}
@@ -778,28 +764,18 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         </p>
       </div>
 
-      <div
-        style={{
-          background: '#171717',
-          border: '1px solid rgba(255, 255, 255, 0.1)',
-          borderLeft: '3px solid var(--orange)',
-          borderRadius: '12px',
-          padding: '1.75rem 1.6rem',
-          boxSizing: 'border-box',
-          minWidth: 0,
-        }}
-      >
+      <div>
         <p
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            fontSize: '1.15rem',
             textTransform: 'uppercase',
-            color: 'var(--orange)',
+            color: '#fff',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             fontWeight: 700,
             marginTop: 0,
-            marginBottom: '0.65rem',
+            marginBottom: '0.4rem',
             wordBreak: 'break-word',
           }}
         >
@@ -809,8 +785,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           style={{
             fontFamily: 'var(--font-body)',
             fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.84)',
+            lineHeight: 1.7,
+            color: 'rgba(255, 255, 255, 0.82)',
             margin: 0,
             wordBreak: 'break-word',
           }}
@@ -822,6 +798,314 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* --- FIN SECCIÓN 4: What's Included in your motorcycle rental --- */}
+
+          {/* --- SECCIÓN: Motorcycle rental requirements --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
+    <h2
+      style={{
+        fontFamily: 'var(--font-heading)',
+        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+        color: 'var(--orange, #d97736)',
+        textTransform: 'uppercase',
+        letterSpacing: '0.08em',
+        lineHeight: 1.2,
+        margin: '0 0 0.85rem 0',
+        wordBreak: 'break-word',
+      }}
+    >
+      Motorcycle rental requirements
+    </h2>
+
+    <div
+      style={{
+        width: '100px',
+        height: '2px',
+        background: 'var(--orange, #d97736)',
+        margin: '0 auto 1.35rem auto',
+        boxShadow: '0 0 10px var(--orange, #d97736)',
+      }}
+    />
+
+    <p
+      style={{
+        fontFamily: 'var(--font-body)',
+        fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+        lineHeight: 1.75,
+        color: 'rgba(255, 255, 255, 0.88)',
+        maxWidth: '820px',
+        margin: '0 auto',
+        wordBreak: 'break-word',
+      }}
+    >
+      Before picking up your bike, make sure you meet these simple requirements:
+    </p>
+  </div>
+
+  <div
+    style={{
+      background: '#000',
+      border: '1px solid rgba(217, 119, 54, 0.3)',
+      borderRadius: '16px',
+      overflow: 'hidden',
+      display: 'grid',
+      gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 340px), 1fr))',
+      boxShadow: '0 15px 35px rgba(0,0,0,0.6)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div
+      style={{
+        width: '100%',
+        minHeight: '320px',
+        height: '100%',
+        overflow: 'hidden',
+        background: '#000',
+        position: 'relative',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '1rem',
+        borderRight: '1px solid rgba(217, 119, 54, 0.15)',
+        boxSizing: 'border-box',
+      }}
+    >
+      <video
+        src="/images/SEO/Motorcycle Rental 3 - Video Showcasing the Honda 150.mp4"
+        autoPlay
+        loop
+        muted
+        playsInline
+        title="Motorcycle Rental 3 - Video Showcasing the Honda 150"
+        style={{
+          width: '100%',
+          height: '100%',
+          maxHeight: '420px',
+          objectFit: 'contain',
+          display: 'block',
+        }}
+      />
+    </div>
+
+    <div
+      style={{
+        padding: '2rem',
+        display: 'flex',
+        flexDirection: 'column',
+        justifyContent: 'space-between',
+        flex: 1,
+        gap: '1.35rem',
+        boxSizing: 'border-box',
+        minWidth: 0,
+      }}
+    >
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '1.15rem' }} id="card-requirements">
+        <div
+          style={{
+            display: 'grid',
+            gridTemplateColumns: 'repeat(3, 1fr)',
+            gap: '6px',
+            background: 'rgba(255,255,255,0.05)',
+            padding: '5px',
+            borderRadius: '8px',
+            border: '1px solid rgba(255,255,255,0.08)',
+          }}
+        >
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = "Valid and Current Driver's License:";
+              if (contentEl) {
+                contentEl.textContent =
+                  "You must present an active, valid driver's license (and be over 18 years old).";
+              }
+            }}
+            style={{
+              background: 'var(--orange, #d97736)',
+              color: '#fff',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            License
+          </button>
+
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = 'Security Deposit:';
+              if (contentEl) {
+                contentEl.textContent =
+                  'A refundable security deposit is required at the time of pickup.';
+              }
+            }}
+            style={{
+              background: 'transparent',
+              color: 'rgba(255,255,255,0.7)',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            Deposit
+          </button>
+
+          <button
+            type="button"
+            onClick={(e) => {
+              const container = e.currentTarget.closest('#card-requirements');
+              container?.querySelectorAll('button').forEach((b) => {
+                b.style.background = 'transparent';
+                b.style.color = 'rgba(255,255,255,0.7)';
+              });
+              e.currentTarget.style.background = 'var(--orange, #d97736)';
+              e.currentTarget.style.color = '#fff';
+              const titleEl = container?.querySelector('.req-title');
+              const contentEl = container?.querySelector('.req-content');
+              if (titleEl) titleEl.textContent = 'Signed Rental Agreement:';
+              if (contentEl) {
+                contentEl.textContent =
+                  'Review and sign our straightforward rental terms before starting your ride.';
+              }
+            }}
+            style={{
+              background: 'transparent',
+              color: 'rgba(255,255,255,0.7)',
+              border: 'none',
+              padding: '0.55rem 0.5rem',
+              fontSize: '0.75rem',
+              fontWeight: 'bold',
+              borderRadius: '6px',
+              cursor: 'pointer',
+              fontFamily: 'var(--font-heading)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+            }}
+          >
+            Agreement
+          </button>
+        </div>
+
+        <div
+          style={{
+            background: 'rgba(255, 255, 255, 0.03)',
+            border: '1px solid rgba(217, 119, 54, 0.2)',
+            borderRadius: '10px',
+            padding: '1.25rem',
+            minHeight: '115px',
+            display: 'flex',
+            flexDirection: 'column',
+            justifyContent: 'center',
+            gap: '0.5rem',
+          }}
+        >
+          <p
+            className="req-title"
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.15rem',
+              color: 'var(--orange, #d97736)',
+              textTransform: 'uppercase',
+              letterSpacing: '0.04em',
+              fontWeight: 700,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            Valid and Current Driver's License:
+          </p>
+          <p
+            className="req-content"
+            style={{
+              fontFamily: 'var(--font-body)',
+              fontSize: '0.98rem',
+              color: 'rgba(255,255,255,0.9)',
+              lineHeight: 1.65,
+              margin: 0,
+              wordBreak: 'break-word',
+            }}
+          >
+            You must present an active, valid driver's license (and be over 18 years old).
+          </p>
+        </div>
+      </div>
+
+      <div style={{ marginTop: 'auto', paddingTop: '0.5rem', textAlign: 'center' }}>
+        <a
+          href="https://www.gueytours.com/contact"
+          style={{
+            display: 'inline-block',
+            background: 'transparent',
+            color: 'var(--orange, #d97736)',
+            border: '2px solid var(--orange, #d97736)',
+            padding: '0.8rem 1.8rem',
+            borderRadius: '50px',
+            fontWeight: 'bold',
+            fontFamily: 'var(--font-heading)',
+            textDecoration: 'none',
+            textTransform: 'uppercase',
+            fontSize: '0.85rem',
+            letterSpacing: '0.08em',
+            transition: 'all 0.3s ease',
+          }}
+          onMouseEnter={(e) => {
+            e.currentTarget.style.background = 'var(--orange, #d97736)';
+            e.currentTarget.style.color = '#fff';
+          }}
+          onMouseLeave={(e) => {
+            e.currentTarget.style.background = 'transparent';
+            e.currentTarget.style.color = 'var(--orange, #d97736)';
+          }}
+        >
+          Book your motorcycle
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+{/* --- FIN SECCIÓN: Motorcycle rental requirements --- */}
+
 
 
 
