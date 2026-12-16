@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Motorcycle Rental 1 - Friends Touring San Miguel de Allende.webp" 
-    alt="Photo of Motorcycle Rental 1 - Friends touring San Miguel de Allende on a Honda 150" 
-    title="Motorcycle Rental 1 - Friends Touring San Miguel de Allende"
+    src="/images/SEO-ES/Renta de motocicletas 1 - Amigos recorriendo San Miguel de Allende.webp" 
+    alt="Fotografía sobre Renta de motocicletas 1 - Amigos recorriendo San Miguel de Allende en una Honda 150" 
+    title="Renta de motocicletas 1 - Amigos recorriendo San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -93,7 +93,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     textTransform: 'uppercase',
     marginBottom: '0.5rem'
   }}>
-    --- Discover the Freedom of the Open Road ---
+    --- Descubre la libertad de la carretera abierta ---
   </div>
   
   <h1 style={{
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    Motorcycle rental in San Miguel de Allende
+    Renta de motocicletas en San Miguel de Allende
   </h1>
 
   <div style={{
@@ -120,11 +120,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    Looking for a practical, exciting way to move around town without dealing with traffic or parking headaches? Our motorcycle rental service gives you the freedom to discover San Miguel de Allende entirely at your own pace.
+    ¿Buscas una forma práctica, ágil y diferente de moverte por la ciudad sin preocuparte por el tráfico o el estacionamiento? Nuestro servicio de renta de motocicletas te brinda la libertad total de descubrir San Miguel de Allende completamente a tu propio ritmo. 
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we provide reliable, easy-to-handle bikes so you can navigate historic streets and scenic surroundings effortlessly.
+    En <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> ponemos a tu alcance unidades confiables y fáciles de manejar para que explores calles coloniales y alrededores con total comodidad.
   </p>
 </div>
 
@@ -155,7 +155,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    Reserve now
+    Reserva ahora
   </a>
 </div>
 
@@ -187,7 +187,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Explore San Miguel de Allende with our motorcycle rentals
+      Explora San Miguel de Allende con nuestra renta de motocicletas
     </h2>
 
     <div
@@ -209,7 +209,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Choosing our motorcycle rentals lets you experience the city like a local. Whether you are visiting hidden viewpoints, local markets, or charming neighborhoods, our motorcycle hire option delivers unmatched convenience and flexibility.
+      Elegir nuestro alquiler de motocicletas te permite vivir el destino con mucha mayor independencia. Ya sea que quieras visitar miradores panorámicos, barrios tradicionales o rincones poco conocidos, moverte en moto transforma tu viaje en una experiencia dinámica y flexible.
     </p>
   </div>
 
@@ -234,9 +234,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       }}
     >
       <img
-        src="/images/SEO/Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background.webp"
-        alt="Photo of Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
-        title="Motorcycle Rental 2 - Red Honda 150 from Guey Tours on a black background"
+        src="/images/SEO-ES/Renta de motocicletas 2 - Honda 150 de Guey Tours en color rojo con fondo negro.webp"
+        alt="Fotografía sobre Renta de motocicletas 2 - Honda 150 de Guey Tours en color rojo con fondo negro"
+        title=" Renta de motocicletas 2 - Honda 150 de Guey Tours en color rojo con fondo negro"
         style={{
           width: '100%',
           height: 'auto',
@@ -279,7 +279,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Discover the city at your own pace
+          Descubre la ciudad a tu propio ritmo
         </h3>
         <p
           style={{
@@ -291,7 +291,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Forget rigid bus schedules and crowded tours. Having your own bike means you decide where to stop, how long to stay, and which streets to explore next.
+          ¡Olvídate de los horarios rígidos y las esperas innecesarias! Al contar con tu propia moto, tú decides dónde detenerte, cuánto tiempo quedarte y qué camino tomar en cada momento.
         </p>
       </div>
 
@@ -319,7 +319,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Enjoy a comfortable and agile riding experience
+          Disfruta de una experiencia de conducción cómoda y ágil
         </h3>
         <p
           style={{
@@ -331,7 +331,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Our bikes are lightweight, responsive, and built for urban comfort. You can glide smoothly through narrow colonial alleys and open avenues alike during your motorcycle rides.
+          Nuestras unidades son ligeras, maniobrables y ideales para el entorno urbano. Podrás desplazarte con suavidad tanto por callejones empedrados como por avenidas abiertas durante tus recorridos en motocicleta.
         </p>
       </div>
     </div>
@@ -379,7 +379,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Honda 150 Motorcycle rental | Rates and options
+        Renta de motocicleta Honda 150 | Tarifas y opciones
       </h2>
 
       <div
@@ -401,7 +401,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        We keep pricing simple and transparent so you can pick the plan that fits your itinerary. Check out our Honda 150 rental options:
+        Mantenemos opciones claras y accesibles para que elijas el plan que mejor se adapte a tu itinerario. Conoce nuestras opciones de Honda 150 – Tarifas de renta:
       </p>
     </div>
 
@@ -441,7 +441,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Full-Day motorcycle rental
+          Renta de motocicleta por día completo
         </h3>
 
         <p
@@ -455,7 +455,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          $1,200 MXN / all day
+          $1,200 MXN / Día completo
         </p>
 
         <p
@@ -468,7 +468,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
+          Acceso durante todo el día, en un horario de 10:00 a. m. a 5:00 p. m., para recorrer San Miguel sin prisas.
         </p>
       </div>
 
@@ -501,7 +501,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Hourly motorcycle rental
+          Renta de motocicleta por hora
         </h3>
 
         <p
@@ -515,7 +515,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          $500 MXN / hour
+          $500 MXN / Por hora
         </p>
 
         <p
@@ -528,7 +528,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
+          Ideal para traslados rápidos, paseos cortos por la ciudad y recorridos espontáneos.
         </p>
       </div>
 
@@ -560,7 +560,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          24-Hour motorcycle rental
+          Renta de motocicleta por 24 horas
         </h3>
 
         <p
@@ -574,7 +574,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          $1,500 MXN / 24 hours
+          $1,500 MXN / 24 horas
         </p>
 
         <p
@@ -587,7 +587,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Complete round-the-clock freedom for multi-day travelers and extended adventures.
+          Libertad total durante un día completo de corrido para viajeros que buscan máxima flexibilidad.
         </p>
       </div>
     </div>
@@ -610,7 +610,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           boxShadow: '0 8px 20px rgba(217, 119, 54, 0.4)',
         }}
       >
-        Book your motorcycle
+        Reserva tu motocicleta
       </a>
     </div>
   </div>
@@ -663,7 +663,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        What's Included in your motorcycle rental?
+        ¿Qué incluye la renta de tu motocicleta?
       </h2>
 
       <div
@@ -685,7 +685,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Every motorcycle rental with us comes fully equipped so you can hit the road with total confidence:
+        Cada servicio de renta de motocicletas con nosotros está preparado para que salgas a rodar con total confianza desde el primer minuto:
       </p>
     </div>
 
@@ -711,7 +711,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Helmet and Fuel Included:
+          Casco y combustible incluidos
         </p>
         <p
           style={{
@@ -723,7 +723,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Certified protective gear and a full tank ready to go from minute one.
+          Equipo de protección certificado y tanque listo para iniciar tu recorrido sin contratiempos.
         </p>
       </div>
 
@@ -748,7 +748,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Driving Instructions:
+          Instrucciones de conducción:
         </p>
         <p
           style={{
@@ -760,7 +760,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Clear, step-by-step orientation on handling and local traffic rules before you depart.
+          Orientación clara sobre el funcionamiento de la unidad y recomendaciones viales locales antes de salir.
         </p>
       </div>
 
@@ -779,7 +779,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Medical Expenses Insurance:
+          Seguro de gastos médicos:
         </p>
         <p
           style={{
@@ -791,7 +791,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Built-in coverage for your safety and peace of mind throughout your trip.
+          Cobertura incluida para respaldar tu seguridad y tranquilidad en todo momento.
         </p>
       </div>
     </div>
@@ -799,7 +799,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 </section>
 {/* --- FIN SECCIÓN 4: What's Included in your motorcycle rental --- */}
 
-          {/* --- SECCIÓN: Motorcycle rental requirements --- */}
+          {/* --- SECCIÓN: Requisitos para rentar una motocicleta --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -824,7 +824,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Motorcycle rental requirements
+      Requisitos para rentar una motocicleta
     </h2>
 
     <div
@@ -848,7 +848,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Before picking up your bike, make sure you meet these simple requirements:
+      Antes de recoger tu unidad, asegúrate de cumplir con estos sencillos requisitos:
     </p>
   </div>
 
@@ -881,12 +881,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       }}
     >
       <video
-        src="/images/SEO/Motorcycle Rental 3 - Video Showcasing the Honda 150.mp4"
+        src="/images/SEO-ES/Renta de motocicletas 3 - Video para mostrar la Honda 150.mp4"
         autoPlay
         loop
         muted
         playsInline
-        title="Motorcycle Rental 3 - Video Showcasing the Honda 150"
+        title="Renta de motocicletas 3 - Video para mostrar la Honda 150"
         style={{
           width: '100%',
           height: '100%',
@@ -933,10 +933,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               e.currentTarget.style.color = '#fff';
               const titleEl = container?.querySelector('.req-title');
               const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = "Valid and Current Driver's License:";
+              if (titleEl) titleEl.textContent = 'Licencia de conducir vigente:';
               if (contentEl) {
                 contentEl.textContent =
-                  "You must present an active, valid driver's license (and be over 18 years old).";
+                  'Es indispensable presentar una licencia de conducir activa y vigente (ser mayor de 18 años).';
               }
             }}
             style={{
@@ -953,7 +953,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               letterSpacing: '0.04em',
             }}
           >
-            License
+            Licencia
           </button>
 
           <button
@@ -968,10 +968,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               e.currentTarget.style.color = '#fff';
               const titleEl = container?.querySelector('.req-title');
               const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = 'Security Deposit:';
+              if (titleEl) titleEl.textContent = 'Depósito de garantía:';
               if (contentEl) {
                 contentEl.textContent =
-                  'A refundable security deposit is required at the time of pickup.';
+                  'Se solicita un depósito reembolsable al momento de la entrega de la motocicleta.';
               }
             }}
             style={{
@@ -988,7 +988,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               letterSpacing: '0.04em',
             }}
           >
-            Deposit
+            Depósito
           </button>
 
           <button
@@ -1003,10 +1003,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               e.currentTarget.style.color = '#fff';
               const titleEl = container?.querySelector('.req-title');
               const contentEl = container?.querySelector('.req-content');
-              if (titleEl) titleEl.textContent = 'Signed Rental Agreement:';
+              if (titleEl) titleEl.textContent = 'Contrato de renta firmado:';
               if (contentEl) {
                 contentEl.textContent =
-                  'Review and sign our straightforward rental terms before starting your ride.';
+                  'Revisión y firma de nuestro acuerdo de renta antes de comenzar tu trayecto.';
               }
             }}
             style={{
@@ -1023,7 +1023,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               letterSpacing: '0.04em',
             }}
           >
-            Agreement
+            Contrato
           </button>
         </div>
 
@@ -1053,7 +1053,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Valid and Current Driver's License:
+            Licencia de conducir vigente:
           </p>
           <p
             className="req-content"
@@ -1066,7 +1066,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            You must present an active, valid driver's license (and be over 18 years old).
+            Es indispensable presentar una licencia de conducir activa y vigente (ser mayor de 18 años).
           </p>
         </div>
       </div>
@@ -1098,13 +1098,14 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             e.currentTarget.style.color = 'var(--orange, #d97736)';
           }}
         >
-          Book your motorcycle
+          Reserva tu motocicleta
         </a>
       </div>
     </div>
   </div>
 </section>
-{/* --- FIN SECCIÓN: Motorcycle rental requirements --- */}
+{/* --- FIN SECCIÓN: Requisitos para rentar una motocicleta --- */}
+
 
 
 
@@ -1152,7 +1153,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Discover motorcycle adventure tours in Mexico
+        Descubre las aventuras en motocicleta en México
       </h2>
 
       <div
@@ -1174,7 +1175,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Want to take your experience beyond city limits? As specialists in{' '}
+        ¿Quieres llevar tu experiencia más allá de los límites de la ciudad? Como especialistas en{' '}
         <a
           href="https://www.gueytours.com/tours-guanajuato"
           style={{
@@ -1183,9 +1184,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             fontWeight: 600,
           }}
         >
-          Tours Guanajuato
+          tours por Guanajuato
         </a>{' '}
-        and{' '}
+        y{' '}
         <a
           href="https://www.gueytours.com/atv-rentals"
           style={{
@@ -1194,9 +1195,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             fontWeight: 600,
           }}
         >
-          ATV Rentals
+          renta de cuatrimotos
         </a>
-        , we connect independent riders with thrilling motorcycle adventure tours across central Mexico.
+        , conectamos a motociclistas independientes con emocionantes tours de aventura en moto por el centro de México.
       </p>
     </div>
 
@@ -1232,7 +1233,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Explore motorcycle routes
+          Explora rutas en motocicleta
         </p>
         <p
           style={{
@@ -1244,7 +1245,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Venture onto scenic countryside roads, historic trails, and rural paths that showcase the authentic beauty of the region.
+          Atrévete a conocer caminos escénicos, brechas rurales y paisajes naturales que muestran la riqueza del Bajío a través de distintas rutas en motocicleta.
         </p>
       </div>
 
@@ -1272,7 +1273,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Enjoy two-wheel adventures
+          Disfruta de aventuras sobre dos ruedas
         </p>
         <p
           style={{
@@ -1284,7 +1285,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Our well-maintained adventure motorcycles give you the confidence to tackle diverse terrains while soaking in unforgettable landscapes.
+          Nuestras motocicletas de aventura y unidades todo terreno están listas para brindarte estabilidad y diversión en cada trayecto, impulsando verdaderas aventuras sobre dos ruedas.
         </p>
       </div>
 
@@ -1313,7 +1314,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Discover guided motorcycle tours
+          Descubre recorridos guiados en motocicleta
         </p>
         <p
           style={{
@@ -1325,7 +1326,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Prefer riding with an expert? Join our guided motorcycle tours led by bilingual local guides who know every curve, landmark, and hidden gem in motorcycle tours Mexico.
+          Si prefieres ir acompañado por expertos locales, súmate a nuestros tours guiados en motocicleta y vive lo mejor de los tours en motocicleta por México con atención personalizada.
         </p>
       </div>
     </div>
@@ -1370,7 +1371,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         marginBottom: '0.75rem',
       }}
     >
-      ——— Ready for action? ———
+      ——— ¿Listo para la acción? ———
     </div>
 
     <h2
@@ -1384,7 +1385,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         textTransform: 'uppercase',
       }}
     >
-      Ready for your next motorcycle aAdventure?
+      ¿Listo para tu próxima aventura en motocicleta?
     </h2>
 
     <p
@@ -1397,7 +1398,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         margin: '0 auto 2.5rem auto',
       }}
     >
-      Don&apos;t let transportation hold back your trip. Grab the handlebars of a reliable Honda 150 and experience the freedom, comfort, and excitement of San Miguel de Allende on two wheels with Guey Tours.
+      No dejes que el transporte limite tus planes de viaje. Toma el manubrio de una confiable Honda 150 y disfruta la comodidad, libertad y emoción de recorrer San Miguel de Allende con nosotros.
     </p>
 
     <div
@@ -1427,7 +1428,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           transition: 'transform 0.2s, background 0.2s',
         }}
       >
-        Reserve Your Honda 150 Today
+        Reserva hoy tu Honda 150
       </a>
 
       <a
@@ -1450,7 +1451,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           transition: 'transform 0.2s, background 0.2s',
         }}
       >
-        Contact Us on WhatsApp
+        Contáctanos por WhatsApp
       </a>
     </div>
   </div>
