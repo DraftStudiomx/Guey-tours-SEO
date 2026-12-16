@@ -1335,69 +1335,69 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          {/* --- SECCIÓN CTA: Ready for your next motorcycle adventure? --- */}
+         {/* --- NOVENA SECCIÓN: Call to Action (CTA) --- */}
 <section
   style={{
-    marginTop: '4.5rem',
-    marginBottom: '4rem',
-    padding: '0 1.5rem',
-    maxWidth: '1240px',
-    marginLeft: 'auto',
-    marginRight: 'auto',
-    boxSizing: 'border-box',
-    overflowX: 'hidden',
+    background: 'linear-gradient(180deg, #0b0b0b 0%, #141414 100%)',
+    padding: '6rem 0',
+    position: 'relative',
+    textAlign: 'center',
+    overflow: 'hidden',
   }}
 >
+  {/* Elemento decorativo de fondo */}
   <div
     style={{
-      background:
-        'radial-gradient(circle at 50% 0%, rgba(217, 119, 54, 0.14) 0%, rgba(20, 20, 20, 0.98) 60%, #101010 100%)',
-      border: '1px solid rgba(255, 255, 255, 0.14)',
-      borderTop: '3px solid var(--orange, #d97736)',
-      borderRadius: '16px',
-      padding: 'clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3.5vw, 3rem)',
-      textAlign: 'center',
-      boxShadow: '0 16px 40px rgba(0, 0, 0, 0.6)',
-      boxSizing: 'border-box',
+      position: 'absolute',
+      top: '50%',
+      left: '50%',
+      transform: 'translate(-50%, -50%)',
+      width: '500px',
+      height: '500px',
+      background: 'radial-gradient(circle, rgba(217, 119, 54, 0.08) 0%, transparent 70%)',
+      pointerEvents: 'none',
     }}
-  >
+  />
+
+  <div style={{ maxWidth: '800px', margin: '0 auto', padding: '0 2rem', position: 'relative', zIndex: 1 }}>
+    <div
+      style={{
+        fontFamily: 'var(--font-heading)',
+        color: 'var(--orange, #d97736)',
+        fontSize: '0.85rem',
+        letterSpacing: '0.3em',
+        textTransform: 'uppercase',
+        marginBottom: '0.75rem',
+      }}
+    >
+      ——— Ready for action? ———
+    </div>
+
     <h2
       style={{
         fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
-        textTransform: 'uppercase',
-        color: 'var(--orange, #d97736)',
-        letterSpacing: '0.05em',
+        fontSize: 'clamp(2rem, 4vw, 3rem)',
+        color: '#fff',
+        fontWeight: 800,
         lineHeight: 1.2,
-        marginTop: 0,
-        marginBottom: '0.9rem',
-        wordBreak: 'break-word',
+        marginBottom: '1.5rem',
+        textTransform: 'uppercase',
       }}
     >
       Ready for your next motorcycle aAdventure?
     </h2>
 
-    <div
-      style={{
-        width: '72px',
-        height: '2px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 1.4rem auto',
-      }}
-    />
-
     <p
       style={{
         fontFamily: 'var(--font-body)',
-        fontSize: 'clamp(1rem, 1.55vw, 1.08rem)',
-        lineHeight: 1.78,
-        color: 'rgba(255, 255, 255, 0.88)',
-        maxWidth: '820px',
-        margin: '0 auto 2.25rem auto',
-        wordBreak: 'break-word',
+        fontSize: '1.1rem',
+        color: 'rgba(255, 255, 255, 0.75)',
+        lineHeight: 1.6,
+        maxWidth: '650px',
+        margin: '0 auto 2.5rem auto',
       }}
     >
-      Don&apos;t let transportation hold back your trip. Grab the handlebars of a reliable Honda 150 and experience the freedom, comfort, and excitement of San Miguel de Allende on two wheels with <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours.</a>
+      Don&apos;t let transportation hold back your trip. Grab the handlebars of a reliable Honda 150 and experience the freedom, comfort, and excitement of San Miguel de Allende on two wheels with Guey Tours.
     </p>
 
     <div
@@ -1414,16 +1414,17 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         style={{
           display: 'inline-block',
           background: 'var(--orange, #d97736)',
-          color: '#ffffff',
+          color: '#fff',
           fontFamily: 'var(--font-heading)',
-          fontSize: '1.05rem',
+          fontSize: '1rem',
           textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          fontWeight: 700,
-          padding: '1rem 2.25rem',
+          padding: '1rem 2.5rem',
           borderRadius: '50px',
           textDecoration: 'none',
-          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.35)',
+          letterSpacing: '0.08em',
+          fontWeight: 'bold',
+          boxShadow: '0 0 25px rgba(217, 119, 54, 0.4)',
+          transition: 'transform 0.2s, background 0.2s',
         }}
       >
         Reserve Your Honda 150 Today
@@ -1436,16 +1437,17 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         style={{
           display: 'inline-block',
           background: 'transparent',
-          color: '#ffffff',
+          color: '#fff',
           border: '1px solid rgba(255, 255, 255, 0.28)',
           fontFamily: 'var(--font-heading)',
-          fontSize: '1.05rem',
+          fontSize: '1rem',
           textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          fontWeight: 700,
-          padding: '1rem 2.25rem',
+          padding: '1rem 2.5rem',
           borderRadius: '50px',
           textDecoration: 'none',
+          letterSpacing: '0.08em',
+          fontWeight: 'bold',
+          transition: 'transform 0.2s, background 0.2s',
         }}
       >
         Contact Us on WhatsApp
@@ -1453,7 +1455,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     </div>
   </div>
 </section>
-{/* --- FIN SECCIÓN CTA: Ready for your next motorcycle adventure? --- */}
+{/* --- FIN NOVENA SECCIÓN: Call to Action (CTA) --- */}
+
 
           
 
