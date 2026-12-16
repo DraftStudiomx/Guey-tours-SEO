@@ -441,7 +441,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Hourly motorcycle rental
+          Full-Day motorcycle rental
         </h3>
 
         <p
@@ -455,7 +455,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          $500 MXN / hour
+          $1,200 MXN / all day
         </p>
 
         <p
@@ -468,7 +468,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
+          Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
         </p>
       </div>
 
@@ -501,7 +501,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Full-Day motorcycle rental
+          Hourly motorcycle rental
         </h3>
 
         <p
@@ -515,7 +515,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          $1,200 MXN / all day
+          $500 MXN / hour
         </p>
 
         <p
@@ -528,7 +528,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Full-day access from 10:00 a.m. to 5:00 p.m. to explore the entire city comfortably.
+          Ideal for quick errands, short sightseeing loops, and spontaneous afternoon rides.
         </p>
       </div>
 
@@ -624,333 +624,205 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           
 
 
-        {/* Inicio de section tres */}
-<section style={{
-  padding: '6rem 1.5rem 6rem 1.5rem',
-  marginTop: '3rem',
-  background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  overflow: 'hidden',
-  width: '100%'
-}}>
-  <div style={{
-    maxWidth: '1100px',
-    margin: '0 auto',
-    width: '100%',
-    boxSizing: 'border-box'
-  }}>
-    
-    {/* Título H2 en color naranja cobrizo exacto */}
-    <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2
-      }}>
-        {lang === 'es' 
-          ? 'Alquiler de vehículos todoterreno para explorar Guanajuato' 
-          : "Off road vehicle rental to explore Guanajuato"}
-      </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-    </div>
-
-    {/* Párrafo introductorio con bloque destacado */}
-    <div style={{
-      background: 'rgba(255, 255, 255, 0.02)',
-      borderLeft: '4px solid var(--orange, #d97736)',
-      borderRadius: '0 16px 16px 0',
-      padding: 'clamp(1.5rem, 3vw, 2.5rem) clamp(1.2rem, 2.5vw, 3rem)',
-      marginBottom: '3.5rem',
-      boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      backdropFilter: 'blur(10px)',
-      boxSizing: 'border-box'
-    }}>
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: '0 0 1.5rem 0'
-      }}>
-        {lang === 'es'
-          ? 'Para brindarle total libertad en la ruta, ofrecemos opciones premium de alquiler de vehículos todoterreno adaptadas a sus preferencias de conducción.'
-          : 'To give you complete freedom on the trail, we offer premium Off Road Vehicle Rental options tailored to your driving preferences.'}
-      </p>
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0
-      }}>
-        {lang === 'es'
-          ? 'Ya sea que quieras conducir solo, en pareja o con un grupo de amigos, tenemos la máquina ideal para tu viaje:'
-          : 'Whether you want to drive solo, as a couple, or with a group of friends, we have the ideal machine for your journey:'}
-      </p>
-    </div>
-
-    {/* Cuadrícula de opciones rediseñada con botones y mejor estructura */}
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-      gap: '2rem',
-      marginBottom: '4rem',
-      boxSizing: 'border-box',
-      width: '100%'
-    }}>
-      
-      {/* Tarjeta 1: ATV rentals (Con botón Ver más) */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        transition: 'transform 0.3s ease, border-color 0.3s ease',
-        boxSizing: 'border-box'
-      }}>
-        <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Opción 01' : 'Option 01'}
-          </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)'
-          }}>
-            {lang === 'es' ? 'Renta de ATV' : 'ATV rentals'}
-          </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: '0 0 2rem 0'
-          }}>
-            {lang === 'es' 
-              ? 'Perfecto para conductores solitarios o parejas que quieren un paseo ágil, potente y receptivo en los senderos.' 
-              : 'Perfect for solo riders or couples who want a nimble, powerful, and responsive ride on the trails.'}
-          </p>
-        </div>
-        <a href="https://www.gueytours.com/atv-rentals" style={{
-          display: 'inline-block',
-          textAlign: 'center',
-          background: 'transparent',
-          color: 'var(--orange, #d97736)',
-          border: '1px solid var(--orange, #d97736)',
-          padding: '0.75rem 1.5rem',
-          borderRadius: '8px',
-          textDecoration: 'none',
-          fontWeight: 'bold',
-          fontSize: '0.95rem',
-          transition: 'all 0.3s ease'
-        }}>
-          {lang === 'es' ? 'Ver más' : 'Learn more'}
-        </a>
-      </div>
-
-      {/* Tarjeta 2: Side by Side (Con botón Contáctanos) */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        transition: 'transform 0.3s ease, border-color 0.3s ease',
-        boxSizing: 'border-box'
-      }}>
-        <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Opción 02' : 'Option 02'}
-          </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)'
-          }}>
-            {lang === 'es' ? 'Vehículos Side by Side' : 'Side by Side vehicles'}
-          </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: '0 0 2rem 0'
-          }}>
-            {lang === 'es' 
-              ? 'Ideal para familias y grupos que quieren compartir la adrenalina juntos en un equipo cómodo y de alto rendimiento.' 
-              : 'Ideal for families and groups who want to share the adrenaline together in a high-powered, comfortable rig.'}
-          </p>
-        </div>
-        <a href="https://www.gueytours.com/contact" style={{
-          display: 'inline-block',
-          textAlign: 'center',
-          background: 'var(--orange, #d97736)',
-          color: '#fff',
-          padding: '0.75rem 1.5rem',
-          borderRadius: '8px',
-          textDecoration: 'none',
-          fontWeight: 'bold',
-          fontSize: '0.95rem',
-          transition: 'all 0.3s ease',
-          boxShadow: '0 4px 12px rgba(217, 119, 54, 0.4)'
-        }}>
-          {lang === 'es' ? 'Contáctanos' : 'Contact Us'}
-        </a>
-      </div>
-
-      {/* Tarjeta 3: RSZ rentals (Con botón Ver más) */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(217, 119, 54, 0.05) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.3)',
-        borderRadius: '16px',
-        padding: '2.5rem 2rem',
-        boxShadow: '0 10px 30px rgba(0,0,0,0.4)',
-        display: 'flex',
-        flexDirection: 'column',
-        justifyContent: 'space-between',
-        transition: 'transform 0.3s ease, border-color 0.3s ease',
-        boxSizing: 'border-box'
-      }}>
-        <div>
-          <span style={{
-            display: 'inline-block',
-            padding: '0.3rem 0.8rem',
-            background: 'rgba(217, 119, 54, 0.15)',
-            color: 'var(--orange, #d97736)',
-            borderRadius: '20px',
-            fontSize: '0.8rem',
-            fontWeight: 'bold',
-            textTransform: 'uppercase',
-            letterSpacing: '0.05em',
-            marginBottom: '1rem',
-            border: '1px solid rgba(217, 119, 54, 0.4)'
-          }}>
-            {lang === 'es' ? 'Opción 03' : 'Option 03'}
-          </span>
-          <h3 style={{
-            color: '#fff',
-            fontSize: '1.35rem',
-            margin: '0 0 1rem 0',
-            fontFamily: 'var(--font-heading)'
-          }}>
-            {lang === 'es' ? 'Renta de RSZ' : 'RSZ rentals'}
-          </h3>
-          <p style={{
-            color: 'rgba(255, 255, 255, 0.8)',
-            fontSize: '1rem',
-            lineHeight: 1.6,
-            margin: '0 0 2rem 0'
-          }}>
-            {lang === 'es' 
-              ? 'Construido para la velocidad, estabilidad y manejo de los caminos todo terreno más difíciles con facilidad.' 
-              : 'Built for speed, stability, and handling the toughest all-terrain paths with ease.'}
-          </p>
-        </div>
-        <a href="https://www.gueytours.com/rsz-rentals" style={{
-          display: 'inline-block',
-          textAlign: 'center',
-          background: 'transparent',
-          color: 'var(--orange, #d97736)',
-          border: '1px solid var(--orange, #d97736)',
-          padding: '0.75rem 1.5rem',
-          borderRadius: '8px',
-          textDecoration: 'none',
-          fontWeight: 'bold',
-          fontSize: '0.95rem',
-          transition: 'all 0.3s ease'
-        }}>
-          {lang === 'es' ? 'Ver más' : 'Learn more'}
-        </a>
-      </div>
-
-    </div>
-
-    {/* Tarjeta de cierre sobre la ventaja de Guey Tours */}
-    <div style={{
-      background: 'rgba(217, 119, 54, 0.07)',
-      border: '1px solid rgba(217, 119, 54, 0.4)',
+        {/* --- SECCIÓN 4: What's Included in your motorcycle rental --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background: '#121212',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange)',
       borderRadius: '16px',
-      padding: '2.5rem 3rem',
-      boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      textAlign: 'center',
-      boxSizing: 'border-box'
-    }}>
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0
-      }}>
-        <strong style={{ 
-          color: 'var(--orange, #d97736)', 
-          textTransform: 'uppercase', 
-          display: 'block', 
-          marginBottom: '0.8rem', 
-          letterSpacing: '0.08em', 
-          fontSize: '0.95rem' 
-        }}>
-          {lang === 'es' ? 'La Ventaja de Guey Tours' : 'The Guey Tours Advantage'}
-        </strong>
-        {lang === 'es'
-          ? 'Nuestro servicio de alquiler incluye equipo de seguridad de primera calidad, una explicación detallada sobre el funcionamiento y vehículos todoterreno perfectamente preparados para enfrentarse a la naturaleza.'
-          : 'Our rental service includes top-tier safety gear, a detailed operational briefing, and fully prepped off-road vehicles ready to take on the wilderness.'}
+      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div style={{ textAlign: 'center', maxWidth: '840px', margin: '0 auto 2.75rem auto' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.9rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        What's Included in your motorcycle rental?
+      </h2>
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange)',
+          margin: '0 auto 1.35rem auto',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Every motorcycle rental with us comes fully equipped so you can hit the road with total confidence:
       </p>
     </div>
 
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 270px), 1fr))',
+        gap: '1.5rem',
+        alignItems: 'stretch',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
+        style={{
+          background: '#171717',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderLeft: '3px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.6rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            textTransform: 'uppercase',
+            color: 'var(--orange)',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Helmet and Fuel Included:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Certified protective gear and a full tank ready to go from minute one.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#171717',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderLeft: '3px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.6rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            textTransform: 'uppercase',
+            color: 'var(--orange)',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Driving Instructions:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Clear, step-by-step orientation on handling and local traffic rules before you depart.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#171717',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderLeft: '3px solid var(--orange)',
+          borderRadius: '12px',
+          padding: '1.75rem 1.6rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.1rem, 1.5vw, 1.25rem)',
+            textTransform: 'uppercase',
+            color: 'var(--orange)',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.65rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Medical Expenses Insurance:
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Built-in coverage for your safety and peace of mind throughout your trip.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
-{/* Fin de section tres */}
+{/* --- FIN SECCIÓN 4: What's Included in your motorcycle rental --- */}
+
 
 
           
