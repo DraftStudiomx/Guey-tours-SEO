@@ -904,9 +904,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         }}
       >
         <img
-          src="/images/RUTA-DE-TU-IMAGEN.jpg"
-          alt="Why choose Guey Tours for your guided experiences?"
-          title="Why choose Guey Tours for your guided experiences?"
+          src="/images/SEO/Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende.webp"
+          alt="Photo of Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
+          title="Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
           style={{
             width: '100%',
             aspectRatio: '4 / 3',
