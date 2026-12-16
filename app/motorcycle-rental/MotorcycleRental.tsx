@@ -1111,346 +1111,228 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
           
 
-          {/* INICIO SECTION 4 */}
-<section style={{
-  padding: '6rem 1.5rem',
-  background: 'linear-gradient(180deg, #0b0b0b 0%, rgba(217, 119, 54, 0.04) 100%)',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative',
-  boxSizing: 'border-box',
-  overflow: 'hidden',
-  width: '100%'
-}}>
-  <div style={{
-    maxWidth: '900px',
-    margin: '0 auto',
-    width: '100%',
-    boxSizing: 'border-box'
-  }}>
-    
-    {/* Título H2 */}
-    <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2
-      }}>
-        {lang === 'es' 
-          ? 'Descubre Guanajuato desde una perspectiva diferente' 
-          : 'Discover Guanajuato from a different perspective'}
-      </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-    </div>
-
-    {/* Contenedor fluido con diseño sofisticado para los párrafos */}
-    <div style={{
-      background: 'rgba(255, 255, 255, 0.02)',
-      borderLeft: '4px solid var(--orange, #d97736)',
-      borderRadius: '0 16px 16px 0',
-      padding: 'clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 3rem)',
-      boxShadow: '0 15px 35px rgba(0,0,0,0.5)',
-      backdropFilter: 'blur(10px)',
-      boxSizing: 'border-box',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '1.8rem'
-    }}>
-      {/* Párrafo 1 */}
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0
-      }}>
-        {lang === 'es'
-          ? 'Aléjate de los autobuses turísticos llenos de gente y adéntrate de lleno en el lado salvaje de Guanajuato.'
-          : 'Step away from the crowded tour buses and dive straight into the wild side of Guanajuato.'}
-      </p>
-
-      {/* Párrafo 2 (Con el enlace en la frase solicitada) */}
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0
-      }}>
-        {lang === 'es' ? (
-          <>
-            Nuestros <a href="https://www.gueytours.com/san-miguel-de-allende-tours/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>Tours por San Miguel de Allende</a> te guían a través de cañones panorámicos, senderos montañosos históricos y antiguos pueblos rurales que pocos visitantes llegan a ver.
-          </>
-        ) : (
-          <>
-            Our <a href="https://www.gueytours.com/san-miguel-de-allende-tours/" style={{ color: 'var(--orange, #d97736)', textDecoration: 'none', fontWeight: 'bold' }}>San Miguel de Allende Tours</a> lead you through scenic canyons, historical mountain trails, and ancient rural villages that few visitors ever get to see.
-          </>
-        )}
-      </p>
-
-      {/* Párrafo 3 */}
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        margin: 0
-      }}>
-        {lang === 'es'
-          ? 'Esta aventura todoterreno te permite detenerte en miradores impresionantes, tomar fotografías increíbles y compartir momentos inolvidables con tus compañeros de viaje mientras navegas por paisajes históricos.'
-          : 'This off-road adventure lets you stop at breathtaking viewpoints, take amazing photos, and share unforgettable moments with your travel companions while navigating historic landscapes.'}
-      </p>
-    </div>
-
-  </div>
-</section>
-{/* FIN SECTION 4 */}
-
+        
 
           
 
-        {/* INICIO SECTION 5 */}
-<section style={{
-  padding: '6rem 2rem',
-  background: '#0b0b0b',
-  color: '#fff',
-  fontFamily: 'sans-serif',
-  position: 'relative'
-}}>
-  <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-    
-    {/* Título H2 y Párrafo Introductorio */}
-    <div style={{ textAlign: 'center', marginBottom: '4rem' }}>
-      <h2 style={{
-        fontFamily: 'var(--font-heading)',
-        fontSize: 'clamp(2.2rem, 4vw, 3rem)',
-        color: 'var(--orange, #d97736)',
-        textTransform: 'uppercase',
-        letterSpacing: '0.05em',
-        margin: '0 0 1rem 0',
-        lineHeight: 1.2
-      }}>
-        {lang === 'es' ? '¿Por qué tomar un tour todoterreno con Guey Tours?' : 'Why take an Off-Road tour with Guey Tours?'}
+       {/* --- SECCIÓN 6: Discover motorcycle adventure tours in Mexico --- */}
+<section
+  style={{
+    marginTop: '4.5rem',
+    padding: '0 1.5rem',
+    maxWidth: '1240px',
+    marginLeft: 'auto',
+    marginRight: 'auto',
+    boxSizing: 'border-box',
+    overflowX: 'hidden',
+  }}
+>
+  <div
+    style={{
+      background: '#111111',
+      border: '1px solid rgba(255, 255, 255, 0.12)',
+      borderTop: '3px solid var(--orange, #d97736)',
+      borderRadius: '16px',
+      padding: 'clamp(1.75rem, 3.5vw, 3rem)',
+      boxShadow: '0 14px 36px rgba(0, 0, 0, 0.55)',
+      boxSizing: 'border-box',
+    }}
+  >
+    <div style={{ textAlign: 'center', maxWidth: '860px', margin: '0 auto 2.75rem auto' }}>
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.8vw, 2.5rem)',
+          textTransform: 'uppercase',
+          color: 'var(--orange, #d97736)',
+          letterSpacing: '0.05em',
+          lineHeight: 1.2,
+          marginTop: 0,
+          marginBottom: '0.9rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        Discover motorcycle adventure tours in Mexico
       </h2>
-      <div style={{
-        width: '80px',
-        height: '3px',
-        background: 'var(--orange, #d97736)',
-        margin: '0 auto 2rem auto',
-        boxShadow: '0 0 12px var(--orange, #d97736)'
-      }} />
-      <p style={{
-        fontFamily: 'sans-serif',
-        fontStyle: 'normal',
-        fontWeight: '400',
-        color: 'rgba(255, 255, 255, 0.85)',
-        fontSize: '18px',
-        lineHeight: 1.8,
-        maxWidth: '800px',
-        margin: '0 auto'
-      }}>
-        {lang === 'es'
-          ? 'Elegirnos significa reservar con expertos locales que ponen tu seguridad y diversión en primer lugar:'
-          : 'Choosing us means booking with local experts who put your safety and enjoyment first:'}
+
+      <div
+        style={{
+          width: '72px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.35rem auto',
+        }}
+      />
+
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.78,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Want to take your experience beyond city limits? As specialists in{' '}
+        <a
+          href="https://www.gueytours.com/tours-guanajuato"
+          style={{
+            color: 'var(--orange, #d97736)',
+            textDecoration: 'underline',
+            fontWeight: 600,
+          }}
+        >
+          Tours Guanajuato
+        </a>{' '}
+        and{' '}
+        <a
+          href="https://www.gueytours.com/atv-rentals"
+          style={{
+            color: 'var(--orange, #d97736)',
+            textDecoration: 'underline',
+            fontWeight: 600,
+          }}
+        >
+          ATV Rentals
+        </a>
+        , we connect independent riders with thrilling motorcycle adventure tours across central Mexico.
       </p>
     </div>
 
-    {/* Contenedor de Tarjetas (Grid de 2x2) */}
-    <div style={{
-      display: 'grid',
-      gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
-      gap: '2rem',
-      justifyContent: 'center',
-      marginBottom: '4rem'
-    }}>
-      
-      {/* --- TARJETA 1: Local expertise (Destacada Color Naranja) --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Experiencia local' : 'Local expertise'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Nuestros guías conocen cada rincón de estas rutas todoterreno, garantizando un itinerario seguro y emocionante.'
-            : 'Our guides know every corner of these off-road routes, ensuring a safe and exciting itinerary.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 2: Top-tier fleet (Negra) --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Flota de primer nivel' : 'Top-tier fleet'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Mantenemos nuestros vehículos todo terreno con los más altos estándares mecánicos para un rendimiento óptimo.'
-            : 'We maintain our all-terrain vehicles to the highest mechanical standards for peak performance.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 3: Full support (Negra) --- */}
-      <div style={{
-        background: '#000',
-        border: '1px solid rgba(255, 255, 255, 0.15)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: '#fff',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Soporte completo' : 'Full support'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Brindamos orientación y asistencia continua durante todos tus tours de aventura.'
-            : 'We provide continuous guidance and assistance throughout your whole adventure tours.'}
-        </p>
-      </div>
-
-      {/* --- TARJETA 4: Personalized attention (Destacada Color Naranja) --- */}
-      <div style={{
-        background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.03) 0%, rgba(217, 119, 54, 0.08) 100%)',
-        border: '1px solid rgba(217, 119, 54, 0.4)',
-        borderRadius: '16px',
-        padding: '2.5rem',
-        display: 'flex',
-        flexDirection: 'column',
-        gap: '1.2rem',
-        boxShadow: '0 15px 35px rgba(0,0,0,0.6)'
-      }}>
-        <h3 style={{
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.4rem',
-          color: 'var(--orange, #d97736)',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          margin: 0,
-          borderBottom: '1px solid rgba(217, 119, 54, 0.2)',
-          paddingBottom: '0.8rem'
-        }}>
-          {lang === 'es' ? 'Atención personalizada' : 'Personalized attention'}
-        </h3>
-        <p style={{
-          color: 'rgba(255, 255, 255, 0.85)',
-          fontSize: '16px',
-          lineHeight: 1.6,
-          margin: 0
-        }}>
-          {lang === 'es'
-            ? 'Servicio amigable y bilingüe adaptado a viajeros internacionales que buscan diversión de alta calidad.'
-            : 'Friendly, bilingual service tailored to international travelers looking for high-quality fun.'}
-        </p>
-      </div>
-
-    </div>
-
-    {/* Botón de Llamado a la Acción (CTA) */}
-    <div style={{ textAlign: 'center' }}>
-      <a
-        href="https://api.whatsapp.com/send/?phone=5214151090021&text=Hi%21+I%27d+like+to+reserve+the+Honda+150+Motorbike.+Could+you+let+me+know+availability%3F&type=phone_number&app_absent=0"
-        target="_blank"
-        rel="noopener noreferrer"
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+        gap: '1.5rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
         style={{
-          display: 'inline-block',
-          background: 'var(--orange, #d97736)',
-          color: '#ffffff',
-          fontFamily: 'var(--font-heading)',
-          fontSize: '1.1rem',
-          textTransform: 'uppercase',
-          letterSpacing: '0.05em',
-          fontWeight: '700',
-          padding: '1rem 2.5rem',
-          borderRadius: '50px',
-          textDecoration: 'none',
-          boxShadow: '0 8px 20px rgba(217, 119, 54, 0.4)',
-          transition: 'all 0.3s ease'
+          background: '#161616',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '1.85rem 1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
         }}
       >
-        {lang === 'es' ? 'Reserva tu experiencia todoterreno ahora' : 'Book Your Off-Road Experience Now'}
-      </a>
-    </div>
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.65vw, 1.32rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Explore motorcycle routes
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Venture onto scenic countryside roads, historic trails, and rural paths that showcase the authentic beauty of the region.
+        </p>
+      </div>
 
+      <div
+        style={{
+          background: '#161616',
+          border: '1px solid rgba(255, 255, 255, 0.12)',
+          borderRadius: '14px',
+          padding: '1.85rem 1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.15rem, 1.65vw, 1.32rem)',
+            textTransform: 'uppercase',
+            color: '#fff',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Enjoy two-wheel adventures
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.84)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Our well-maintained adventure motorcycles give you the confidence to tackle diverse terrains while soaking in unforgettable landscapes.
+        </p>
+      </div>
+
+      <div
+        style={{
+          gridColumn: '1 / -1',
+          background: 'linear-gradient(180deg, rgba(255,255,255,0.03) 0%, rgba(217, 119, 54, 0.05) 100%)',
+          border: '1px solid rgba(217, 119, 54, 0.35)',
+          borderRadius: '14px',
+          padding: '2rem 1.85rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <p
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: 'clamp(1.2rem, 1.75vw, 1.4rem)',
+            textTransform: 'uppercase',
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            fontWeight: 700,
+            marginTop: 0,
+            marginBottom: '0.7rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Discover guided motorcycle tours
+        </p>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.75,
+            color: 'rgba(255, 255, 255, 0.86)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Prefer riding with an expert? Join our guided motorcycle tours led by bilingual local guides who know every curve, landmark, and hidden gem in motorcycle tours Mexico.
+        </p>
+      </div>
+    </div>
   </div>
 </section>
-{/* FIN SECTION 5 */}
+{/* --- FIN SECCIÓN 6: Discover motorcycle adventure tours in Mexico --- */}
+
 
 
           
