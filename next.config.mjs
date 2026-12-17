@@ -19,6 +19,11 @@ const nextConfig = {
         destination: '/',
         permanent: true,
       },
+      {
+        source: '/rentals/moto',
+        destination: '/motorcycle-rental',
+        statusCode: 301,
+      },
     ]
   },
 };
