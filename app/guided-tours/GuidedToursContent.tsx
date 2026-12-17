@@ -1295,10 +1295,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               }
             })
 
+            const badgeEl = box.querySelector('.tour-panel-badge')
             const numEl = box.querySelector('.tour-panel-num')
             const titleEl = box.querySelector('.tour-panel-title')
             const descEl = box.querySelector('.tour-panel-desc')
             const counterEl = box.querySelector('.tour-panel-counter')
+            if (badgeEl) badgeEl.textContent = step.label
             if (numEl) numEl.textContent = step.num
             if (titleEl) titleEl.textContent = step.title
             if (descEl) descEl.textContent = step.desc
@@ -1360,19 +1362,22 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: '1rem',
-          marginBottom: '1.1rem',
+          marginBottom: '1rem',
         }}
       >
         <span
+          className="tour-panel-badge"
           style={{
-            width: '42px',
-            height: '42px',
-            borderRadius: '10px',
-            background: 'rgba(217, 119, 54, 0.14)',
-            border: '1px solid rgba(217, 119, 54, 0.35)',
-            display: 'inline-block',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.82rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
           }}
-        />
+        >
+          STEP 01
+        </span>
 
         <span
           className="tour-panel-num"
