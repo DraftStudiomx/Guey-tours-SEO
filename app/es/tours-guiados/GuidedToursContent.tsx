@@ -5,7 +5,7 @@ import { useState } from 'react'
 import { MapPin, Mail, Phone, ExternalLink } from 'lucide-react'
 import Image from 'next/image'
 import Navbares from '@/components/Navbares'   // <-- NUEVO: Menú multilenguaje
-import FooterEs from '@/components/FooterEs'
+import FooterEs from '@/components/FooterEs'   // <-- NUEVO: footer multilenguaje
 
 export default function GuidedToursContent() {
   const lang: string = 'es'
