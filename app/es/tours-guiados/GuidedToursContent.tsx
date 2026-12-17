@@ -161,7 +161,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-       {/* --- SEGUNDA SECCIÓN --- */}
+       {/* --- SECCION 2 --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -173,7 +173,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  {/* Encabezado centrado y proporcionado */}
   <div style={{ textAlign: 'center', marginBottom: '2.75rem' }}>
     <h2
       style={{
@@ -188,7 +187,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Discover San Miguel de Allende with a local tour guide
+      Descubre San Miguel de Allende con un guía turístico local
     </h2>
 
     <div
@@ -212,7 +211,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Exploring a new destination feels completely different when you ride alongside people who truly call it home.
+      Explorar un nuevo destino es una experiencia completamente diferente cuando lo haces junto a personas para quienes ese lugar es realmente su hogar.
     </p>
 
     <p
@@ -226,9 +225,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Booking a local tour guide ensures you never miss the hidden viewpoints, cultural stories, and backroads that make{' '}
+      Contratar a un guía turístico local te garantiza que nunca te perderás los miradores ocultos, las historias culturales y los caminos secundarios que hacen que los{' '}
       <a
-        href="https://www.gueytours.com/tours-guanajuato"
+        href="https://www.gueytours.com/es/tours-en-guanajuato"
         style={{
           color: 'var(--orange, #d97736)',
           textDecoration: 'none',
@@ -236,13 +235,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           fontWeight: 600,
         }}
       >
-        Tours Guanajuato
+        Tours en Guanajuato
       </a>{' '}
-      so special.
+      sean tan especiales.
     </p>
   </div>
 
-  {/* Contenedor principal estilo Guía de Ruta */}
   <div
     style={{
       background: '#111111',
@@ -253,7 +251,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxSizing: 'border-box',
     }}
   >
-    {/* Fotografía panorámica superior de ancho completo */}
     <div
       style={{
         width: '100%',
@@ -262,9 +259,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       }}
     >
       <img
-        src="/images/SEO/Guided Tours 2 - Friends enjoying a private tour of San Miguel de Allende.webp"
-        alt="Photo of Guided Tours 2 - Friends enjoying a private tour of San Miguel de Allende"
-        title="Guided Tours 2 - Friends enjoying a private tour of San Miguel de Allende"
+        src="/images/SEO-ES/Tours guiados 2 - Amigos disfrutando el tour privado por San Miguel de Allende.webp"
+        alt="Fotografía sobre Tours guiados 2 - Amigos disfrutando el tour privado por San Miguel de Allende"
+        title="Tours guiados 2 - Amigos disfrutando el tour privado por San Miguel de Allende"
         style={{
           width: '100%',
           height: 'clamp(260px, 38vw, 410px)',
@@ -274,7 +271,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       />
     </div>
 
-    {/* Recorrido de guía en 3 paradas simétricas */}
     <div
       style={{
         display: 'grid',
@@ -282,7 +278,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         boxSizing: 'border-box',
       }}
     >
-      {/* Parada 01 */}
       <div
         style={{
           padding: 'clamp(1.75rem, 3vw, 2.35rem)',
@@ -343,7 +338,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Explore local landscapes and hidden places
+          Explora paisajes locales y lugares escondidos
         </h3>
 
         <p
@@ -356,11 +351,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Venture down scenic countryside trails, cross open valleys, and reach secluded spots that typical sightseeing buses simply cannot access.
+          Adéntrate en senderos rurales, cruza valles abiertos y llega a zonas naturales espectaculares a las que los recorridos convencionales no tienen acceso.
         </p>
       </div>
 
-      {/* Parada 02 */}
       <div
         style={{
           padding: 'clamp(1.75rem, 3vw, 2.35rem)',
@@ -421,7 +415,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Enjoy an authentic local experience
+          Disfruta de una experiencia local auténtica
         </h3>
 
         <p
@@ -434,11 +428,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Connect with the genuine spirit of the region through insider history, local traditions, and unscripted moments along the way.
+          Conecta con la esencia de nuestra tierra a través de relatos locales, tradiciones vivas y paradas estratégicas llenas de encanto.
         </p>
       </div>
 
-      {/* Parada 03 */}
       <div
         style={{
           padding: 'clamp(1.75rem, 3vw, 2.35rem)',
@@ -498,7 +491,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Discover more beyond traditional tourist routes
+          Descubre más allá de las rutas turísticas tradicionales
         </h3>
 
         <p
@@ -511,13 +504,14 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Skip the crowded plazas and experience the rugged outdoors with organized excursions built around real adventure.
+          Deja atrás las multitudes del centro y vive la emoción del aire libre con excursiones organizadas pensadas para disfrutar al máximo.
         </p>
       </div>
     </div>
   </div>
 </section>
-{/* --- FIN SEGUNDA SECCIÓN: */}
+{/* --- FIN SECCION 2 --- */}
+
 
 
 
