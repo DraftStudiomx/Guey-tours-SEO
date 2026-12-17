@@ -25,13 +25,22 @@ const WELCOME: Message = {
   content: "¡Hola! Hi there! 👋 I'm the Guey Tours assistant. Ask me anything about our ATV tours in San Miguel de Allende — routes, prices, vehicles, or how to book!",
 }
 
+const WELCOME_ES: Message = {
+  role: 'assistant',
+  content:
+    '¡Hola! 👋 Soy el asistente de Guey Tours. Pregúntame lo que quieras sobre nuestros tours en cuatrimoto y RZR en San Miguel de Allende: rutas, precios, vehículos o cómo reservar.',
+}
+
+
 // Routes where the chat widget should NOT appear (admin/CMS contexts)
 const HIDDEN_ROUTES = ['/studio', '/admin', '/structure', '/vision', '/presentation', '/desk', '/intent', '/tool', '/_studio']
 
 export default function ChatWidget() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
-  const [messages, setMessages] = useState<Message[]>([WELCOME])
+    const [messages, setMessages] = useState<Message[]>([
+    pathname?.startsWith('/es') ? WELCOME_ES : WELCOME,
+  ])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
   const [showGreeting, setShowGreeting] = useState(false)
@@ -145,9 +154,13 @@ export default function ChatWidget() {
               <img src="/ulises250w.png" alt="Ulises" style={{ width: 38, height: 38, borderRadius: '50%', objectFit: 'cover', border: '2px solid ' + T.accent }} />
               <div>
                 <div style={{ fontSize: 14, fontWeight: 600, color: T.text, lineHeight: 1.2 }}>Ulises</div>
-                <div style={{ fontSize: 11, color: T.accent }}>Guey Tours assistant</div>
-              </div>
-            </div>
+                            <div style={{ fontSize: 11, color: T.accent }}>
+        {pathname?.startsWith('/es') ? 'Asistente de Guey Tours' : 'Guey Tours assistant'}
+      </div>
+    </div>
+  </div>
+
+           
             <button
               onClick={() => setOpen(false)}
               style={{ background: 'none', border: 'none', cursor: 'pointer', color: T.textMuted, fontSize: 20, lineHeight: 1, padding: 0 }}
@@ -201,7 +214,12 @@ export default function ChatWidget() {
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={onKeyDown}
-              placeholder="Ask about tours, prices, booking…"
+              placeholder={
+  pathname?.startsWith('/es')
+    ? 'Pregunta por tours, precios o reservas…'
+    : 'Ask about tours, prices, booking…'
+}
+
               disabled={loading}
               style={{
                 flex: 1,
@@ -261,7 +279,10 @@ export default function ChatWidget() {
         }}
         onClick={() => { setShowGreeting(false); setOpen(true) }}
         >
-          Hi! I&apos;m Ulises, happy to help with any questions about our tours! Hablo español también 🇲🇽
+                    {pathname?.startsWith('/es')
+            ? '¡Hola! Soy Ulises, con gusto te ayudo con cualquier duda sobre nuestros tours 🇲🇽'
+            : "Hi! I'm Ulises, happy to help with any questions about our tours! Hablo español también 🇲🇽"}
+
           <div style={{
             position: 'absolute',
             bottom: -8,
