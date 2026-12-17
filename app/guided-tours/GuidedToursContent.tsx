@@ -1169,246 +1169,286 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     overflowX: 'hidden',
   }}
 >
-  {(() => {
-    const steps = [
-      {
-        num: '01',
-        title: 'Step 1 - Choose your adventure experience',
-        desc: 'Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.',
-      },
-      {
-        num: '02',
-        title: 'Step 2 - Meet your local guide',
-        desc: 'Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.',
-      },
-      {
-        num: '03',
-        title: 'Step 3 - Get ready for your outdoor adventure',
-        desc: 'Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.',
-      },
-      {
-        num: '04',
-        title: 'Step 4 - Explore the surrounding landscapes',
-        desc: 'Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!',
-      },
-    ]
+  <div
+    style={{
+      background: 'linear-gradient(155deg, #141414 0%, #0a0a0a 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.09)',
+      borderRadius: '18px',
+      padding: 'clamp(2rem, 4vw, 3.25rem)',
+      boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
+      boxSizing: 'border-box',
+    }}
+  >
+    {/* Encabezado */}
+    <div
+      style={{
+        textAlign: 'center',
+        maxWidth: '820px',
+        margin: '0 auto 2.75rem auto',
+      }}
+    >
+      <h2
+        style={{
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.85rem, 3.7vw, 2.55rem)',
+          color: 'var(--orange, #d97736)',
+          textTransform: 'uppercase',
+          letterSpacing: '0.05em',
+          lineHeight: 1.18,
+          marginTop: 0,
+          marginBottom: '1rem',
+          wordBreak: 'break-word',
+        }}
+      >
+        What to expect from your guided tour
+      </h2>
 
-    const GuidedCarousel = () => {
-      const [activeIndex, setActiveIndex] = React.useState(0)
-      const [isPaused, setIsPaused] = React.useState(false)
+      <div
+        style={{
+          width: '96px',
+          height: '2px',
+          background: 'var(--orange, #d97736)',
+          margin: '0 auto 1.35rem auto',
+          boxShadow: '0 0 10px var(--orange, #d97736)',
+        }}
+      />
 
-      React.useEffect(() => {
-        if (isPaused) return
-        const timer = window.setInterval(() => {
-          setActiveIndex((prev) => (prev + 1) % steps.length)
-        }, 4500)
-        return () => window.clearInterval(timer)
-      }, [isPaused])
+      <p
+        style={{
+          fontFamily: 'var(--font-body)',
+          fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
+          lineHeight: 1.75,
+          color: 'rgba(255, 255, 255, 0.88)',
+          margin: 0,
+          wordBreak: 'break-word',
+        }}
+      >
+        Booking with us is straightforward and stress-free. Here is how your guided tours unfold from start to finish:
+      </p>
+    </div>
 
-      const currentStep = steps[activeIndex]
-
-      return (
+    {/* Cuadricula simetrica 2x2 de pasos del tour guiado */}
+    <div
+      style={{
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))',
+        gap: '1.5rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      <div
+        style={{
+          background: '#0d0d0d',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '3px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
         <div
-          onMouseEnter={() => setIsPaused(true)}
-          onMouseLeave={() => setIsPaused(false)}
           style={{
-            background: 'linear-gradient(155deg, #141414 0%, #0a0a0a 100%)',
-            border: '1px solid rgba(255, 255, 255, 0.09)',
-            borderRadius: '18px',
-            padding: 'clamp(2rem, 4vw, 3.25rem)',
-            boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
-            boxSizing: 'border-box',
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.85rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            marginBottom: '0.5rem',
           }}
         >
-          <div
-            style={{
-              textAlign: 'center',
-              maxWidth: '820px',
-              margin: '0 auto 2.5rem auto',
-            }}
-          >
-            <h2
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.85rem, 3.7vw, 2.55rem)',
-                color: 'var(--orange, #d97736)',
-                textTransform: 'uppercase',
-                letterSpacing: '0.05em',
-                lineHeight: 1.18,
-                marginTop: 0,
-                marginBottom: '1rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              What to expect from your guided tour
-            </h2>
-
-            <div
-              style={{
-                width: '96px',
-                height: '2px',
-                background: 'var(--orange, #d97736)',
-                margin: '0 auto 1.35rem auto',
-                boxShadow: '0 0 10px var(--orange, #d97736)',
-              }}
-            />
-
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: 'clamp(1rem, 1.5vw, 1.08rem)',
-                lineHeight: 1.75,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                wordBreak: 'break-word',
-              }}
-            >
-              Booking with us is straightforward and stress-free. Here is how your guided tours unfold from start to finish:
-            </p>
-          </div>
-
-          <div
-            style={{
-              background: '#0d0d0d',
-              border: '1px solid rgba(217, 119, 54, 0.35)',
-              borderRadius: '14px',
-              padding: 'clamp(1.75rem, 3.5vw, 2.5rem)',
-              boxShadow: '0 14px 32px rgba(0, 0, 0, 0.55)',
-              boxSizing: 'border-box',
-            }}
-          >
-            <div
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: '1rem',
-                marginBottom: '1.25rem',
-                flexWrap: 'wrap',
-              }}
-            >
-              <span
-                style={{
-                  fontFamily: 'var(--font-heading)',
-                  fontSize: '1rem',
-                  fontWeight: 800,
-                  color: 'var(--orange, #d97736)',
-                  letterSpacing: '0.1em',
-                }}
-              >
-                {currentStep.num} / 04
-              </span>
-
-              <div style={{ display: 'flex', gap: '0.5rem' }}>
-                <button
-                  type="button"
-                  aria-label="Previous step"
-                  onClick={() =>
-                    setActiveIndex((prev) => (prev - 1 + steps.length) % steps.length)
-                  }
-                  style={{
-                    background: 'rgba(255, 255, 255, 0.04)',
-                    border: '1px solid rgba(255, 255, 255, 0.14)',
-                    borderRadius: '8px',
-                    color: '#ffffff',
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.9rem',
-                    fontWeight: 700,
-                    padding: '0.45rem 0.85rem',
-                    cursor: 'pointer',
-                  }}
-                >
-                  &lt;
-                </button>
-                <button
-                  type="button"
-                  aria-label="Next step"
-                  onClick={() => setActiveIndex((prev) => (prev + 1) % steps.length)}
-                  style={{
-                    background: 'var(--orange, #d97736)',
-                    border: '1px solid var(--orange, #d97736)',
-                    borderRadius: '8px',
-                    color: '#ffffff',
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '0.9rem',
-                    fontWeight: 700,
-                    padding: '0.45rem 0.85rem',
-                    cursor: 'pointer',
-                  }}
-                >
-                  &gt;
-                </button>
-              </div>
-            </div>
-
-            <h3
-              style={{
-                fontFamily: 'var(--font-heading)',
-                fontSize: 'clamp(1.3rem, 2.4vw, 1.75rem)',
-                color: '#ffffff',
-                textTransform: 'uppercase',
-                letterSpacing: '0.04em',
-                lineHeight: 1.25,
-                marginTop: 0,
-                marginBottom: '0.85rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              {currentStep.title}
-            </h3>
-
-            <p
-              style={{
-                fontFamily: 'var(--font-body)',
-                fontSize: '1.03rem',
-                lineHeight: 1.75,
-                color: 'rgba(255, 255, 255, 0.88)',
-                margin: 0,
-                marginBottom: '1.75rem',
-                minHeight: '3.5rem',
-                wordBreak: 'break-word',
-              }}
-            >
-              {currentStep.desc}
-            </p>
-
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(4, 1fr)',
-                gap: '0.6rem',
-              }}
-            >
-              {steps.map((step, idx) => {
-                const isActive = idx === activeIndex
-                return (
-                  <button
-                    key={step.num}
-                    type="button"
-                    onClick={() => setActiveIndex(idx)}
-                    style={{
-                      background: isActive
-                        ? 'var(--orange, #d97736)'
-                        : 'rgba(255, 255, 255, 0.06)',
-                      border: 'none',
-                      borderRadius: '999px',
-                      height: '7px',
-                      padding: 0,
-                      cursor: 'pointer',
-                      transition: 'background 0.25s ease',
-                    }}
-                    aria-label={step.title}
-                  />
-                )
-              })}
-            </div>
-          </div>
+          STEP 01
         </div>
-      )
-    }
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.6rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Step 1 - Choose your adventure experience
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.85)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
+        </p>
+      </div>
 
-    return <GuidedCarousel />
-  })()}
+      <div
+        style={{
+          background: '#0d0d0d',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '3px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.85rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            marginBottom: '0.5rem',
+          }}
+        >
+          STEP 02
+        </div>
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.6rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Step 2 - Meet your local guide
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.85)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#0d0d0d',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '3px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.85rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            marginBottom: '0.5rem',
+          }}
+        >
+          STEP 03
+        </div>
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.6rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Step 3 - Get ready for your outdoor adventure
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.85)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.
+        </p>
+      </div>
+
+      <div
+        style={{
+          background: '#0d0d0d',
+          border: '1px solid rgba(255, 255, 255, 0.08)',
+          borderTop: '3px solid var(--orange, #d97736)',
+          borderRadius: '14px',
+          padding: '1.75rem',
+          boxSizing: 'border-box',
+          minWidth: 0,
+        }}
+      >
+        <div
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '0.85rem',
+            fontWeight: 800,
+            color: 'var(--orange, #d97736)',
+            letterSpacing: '0.14em',
+            textTransform: 'uppercase',
+            marginBottom: '0.5rem',
+          }}
+        >
+          STEP 04
+        </div>
+        <h3
+          style={{
+            fontFamily: 'var(--font-heading)',
+            fontSize: '1.15rem',
+            color: '#ffffff',
+            textTransform: 'uppercase',
+            letterSpacing: '0.04em',
+            lineHeight: 1.3,
+            marginTop: 0,
+            marginBottom: '0.6rem',
+            wordBreak: 'break-word',
+          }}
+        >
+          Step 4 - Explore the surrounding landscapes
+        </h3>
+        <p
+          style={{
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.98rem',
+            lineHeight: 1.72,
+            color: 'rgba(255, 255, 255, 0.85)',
+            margin: 0,
+            wordBreak: 'break-word',
+          }}
+        >
+          Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!
+        </p>
+      </div>
+    </div>
+  </div>
 </section>
 {/* --- FIN SECCION 5 --- */}
 
