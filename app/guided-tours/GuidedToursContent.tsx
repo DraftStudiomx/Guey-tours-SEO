@@ -1171,11 +1171,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 >
   <div
     style={{
-      background: 'linear-gradient(155deg, #141414 0%, #0a0a0a 100%)',
-      border: '1px solid rgba(255, 255, 255, 0.09)',
-      borderRadius: '18px',
+      background:
+        'radial-gradient(circle at top center, rgba(217, 119, 54, 0.09) 0%, rgba(16, 16, 16, 0.98) 45%, #090909 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.1)',
+      borderRadius: '20px',
       padding: 'clamp(2rem, 4vw, 3.25rem)',
-      boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
+      boxShadow: '0 24px 55px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08)',
       boxSizing: 'border-box',
     }}
   >
@@ -1205,11 +1206,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          width: '96px',
+          width: '104px',
           height: '2px',
-          background: 'var(--orange, #d97736)',
+          background: 'linear-gradient(90deg, transparent, var(--orange, #d97736), transparent)',
           margin: '0 auto 1.35rem auto',
-          boxShadow: '0 0 10px var(--orange, #d97736)',
+          boxShadow: '0 0 12px rgba(217, 119, 54, 0.65)',
         }}
       />
 
@@ -1227,49 +1228,66 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    {/* Cuadricula simetrica 2x2 de pasos del tour guiado */}
+    {/* Bloques con volumen y profundidad en 2x2 simetrico */}
     <div
       style={{
         display: 'grid',
         gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))',
-        gap: '1.5rem',
+        gap: '1.65rem',
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
-          background: '#0d0d0d',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
+          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
+          border: '1px solid rgba(255, 255, 255, 0.09)',
           borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '14px',
-          padding: '1.75rem',
+          borderRadius: '16px',
+          padding: '1.85rem',
+          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
       >
         <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '0.85rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            letterSpacing: '0.14em',
-            textTransform: 'uppercase',
-            marginBottom: '0.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginBottom: '0.85rem',
           }}
         >
-          STEP 01
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.65rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1,
+              letterSpacing: '0.06em',
+              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
+            }}
+          >
+            01
+          </span>
+          <span
+            style={{
+              width: '48px',
+              height: '2px',
+              background: 'rgba(217, 119, 54, 0.45)',
+            }}
+          />
         </div>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
+            fontSize: '1.16rem',
             color: '#ffffff',
             textTransform: 'uppercase',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.6rem',
+            marginBottom: '0.65rem',
             wordBreak: 'break-word',
           }}
         >
@@ -1291,38 +1309,55 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: '#0d0d0d',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
+          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
+          border: '1px solid rgba(255, 255, 255, 0.09)',
           borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '14px',
-          padding: '1.75rem',
+          borderRadius: '16px',
+          padding: '1.85rem',
+          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
       >
         <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '0.85rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            letterSpacing: '0.14em',
-            textTransform: 'uppercase',
-            marginBottom: '0.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginBottom: '0.85rem',
           }}
         >
-          STEP 02
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.65rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1,
+              letterSpacing: '0.06em',
+              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
+            }}
+          >
+            02
+          </span>
+          <span
+            style={{
+              width: '48px',
+              height: '2px',
+              background: 'rgba(217, 119, 54, 0.45)',
+            }}
+          />
         </div>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
+            fontSize: '1.16rem',
             color: '#ffffff',
             textTransform: 'uppercase',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.6rem',
+            marginBottom: '0.65rem',
             wordBreak: 'break-word',
           }}
         >
@@ -1344,38 +1379,55 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: '#0d0d0d',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
+          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
+          border: '1px solid rgba(255, 255, 255, 0.09)',
           borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '14px',
-          padding: '1.75rem',
+          borderRadius: '16px',
+          padding: '1.85rem',
+          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
       >
         <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '0.85rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            letterSpacing: '0.14em',
-            textTransform: 'uppercase',
-            marginBottom: '0.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginBottom: '0.85rem',
           }}
         >
-          STEP 03
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.65rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1,
+              letterSpacing: '0.06em',
+              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
+            }}
+          >
+            03
+          </span>
+          <span
+            style={{
+              width: '48px',
+              height: '2px',
+              background: 'rgba(217, 119, 54, 0.45)',
+            }}
+          />
         </div>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
+            fontSize: '1.16rem',
             color: '#ffffff',
             textTransform: 'uppercase',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.6rem',
+            marginBottom: '0.65rem',
             wordBreak: 'break-word',
           }}
         >
@@ -1397,38 +1449,55 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          background: '#0d0d0d',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
+          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
+          border: '1px solid rgba(255, 255, 255, 0.09)',
           borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '14px',
-          padding: '1.75rem',
+          borderRadius: '16px',
+          padding: '1.85rem',
+          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
           boxSizing: 'border-box',
           minWidth: 0,
         }}
       >
         <div
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '0.85rem',
-            fontWeight: 800,
-            color: 'var(--orange, #d97736)',
-            letterSpacing: '0.14em',
-            textTransform: 'uppercase',
-            marginBottom: '0.5rem',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'space-between',
+            marginBottom: '0.85rem',
           }}
         >
-          STEP 04
+          <span
+            style={{
+              fontFamily: 'var(--font-heading)',
+              fontSize: '1.65rem',
+              fontWeight: 800,
+              color: 'var(--orange, #d97736)',
+              lineHeight: 1,
+              letterSpacing: '0.06em',
+              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
+            }}
+          >
+            04
+          </span>
+          <span
+            style={{
+              width: '48px',
+              height: '2px',
+              background: 'rgba(217, 119, 54, 0.45)',
+            }}
+          />
         </div>
         <h3
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.15rem',
+            fontSize: '1.16rem',
             color: '#ffffff',
             textTransform: 'uppercase',
             letterSpacing: '0.04em',
             lineHeight: 1.3,
             marginTop: 0,
-            marginBottom: '0.6rem',
+            marginBottom: '0.65rem',
             wordBreak: 'break-word',
           }}
         >
@@ -1451,6 +1520,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* --- FIN SECCION 5 --- */}
+
 
 
 
