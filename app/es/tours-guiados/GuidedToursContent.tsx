@@ -515,7 +515,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-{/* --- TERCERA SECCIÓN */}
+{/* --- SECCION 3 --- */}
 <section
   style={{
     marginTop: '4.5rem',
@@ -562,7 +562,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Private tour guide services for a personalized experience
+          Servicios de guía turístico privado para una experiencia personalizada
         </h2>
 
         <div
@@ -586,7 +586,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Looking for extra privacy and flexibility? Our private tour guide options are ideal for travelers who want a trip designed exclusively around their group.
+          Si buscas mayor privacidad, comodidad y libertad en tus tiempos, nuestro servicio de guía turístico privado es la opción ideal para adaptar el recorrido exactamente a lo que tú y tus acompañantes desean.
         </p>
       </div>
     </div>
@@ -640,7 +640,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Private tours for couples and families
+            Tours privados para parejas y familias
           </h3>
         </div>
 
@@ -654,7 +654,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Enjoy an intimate, unhurried pace tailored to your comfort level - perfect for romantic outings or family bonding.
+          Disfruta de un ritmo tranquilo y exclusivo, ideal para escapadas románticas o aventuras familiares inolvidables.
         </p>
       </div>
 
@@ -699,7 +699,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Personalized tours for groups
+            Recorridos personalizados para grupos
           </h3>
         </div>
 
@@ -713,7 +713,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Keep your entire crew together on custom personalized tours designed for friends, celebrations, and private gatherings.
+          Mantén a todo tu grupo unido en tours personalizados creados para amigos, celebraciones o viajes especiales.
         </p>
       </div>
 
@@ -758,7 +758,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Flexible experiences based on your interests
+            Experiencias flexibles según tus intereses
           </h3>
         </div>
 
@@ -772,7 +772,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             wordBreak: 'break-word',
           }}
         >
-          Want more photo stops, extra off-road terrain, or specific landmarks? We adapt the route to match your exact vibe.
+          ¿Prefieres más paradas para fotos, mayor adrenalina en terracería o visitar puntos específicos? Ajustamos la ruta a tu medida.
         </p>
       </div>
     </div>
@@ -800,12 +800,13 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           boxShadow: '0 8px 22px rgba(217, 119, 54, 0.35)',
         }}
       >
-        Plan your private tour
+        Planea tu tour privado
       </a>
     </div>
   </div>
 </section>
-{/* --- FIN TERCERA SECCIÓN */}
+{/* --- FIN SECCION 3 --- */}
+
 
 
           {/* --- SECCION 4 --- */}
@@ -830,7 +831,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxSizing: 'border-box',
     }}
   >
-    {/* Encabezado centrado */}
     <div
       style={{
         textAlign: 'center',
@@ -851,7 +851,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Why choose Guey Tours for your guided experiences?
+        ¿Por qué elegir Guey Tours para tus experiencias guiadas?
       </h2>
 
       <div
@@ -874,11 +874,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        We focus on quality, safety, and hospitality so you can relax and enjoy every mile of our guided experiences:
+        Nos enfocamos en brindarte calidad, seguridad y hospitalidad en cada kilómetro para que disfrutes nuestras experiencias guiadas con total tranquilidad:
       </p>
     </div>
 
-    {/* Marco panoramico simetrico */}
     <div
       style={{
         background: '#080808',
@@ -891,9 +890,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       }}
     >
       <img
-        src="/images/SEO/Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende.webp"
-        alt="Photo of Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
-        title="Guided Tours 3 - ATV Tour Through the Streets of San Miguel de Allende"
+        src="/images/SEO-ES/Tours guiados 3 - Paseo por calles de San Miguel de Allende en cuatrimotos.webp"
+        alt="Fotografía sobre Tours guiados 3 - Paseo por calles de San Miguel de Allende en cuatrimotos"
+        title="Tours guiados 3 - Paseo por calles de San Miguel de Allende en cuatrimotos"
         style={{
           width: '100%',
           height: 'clamp(250px, 36vw, 390px)',
@@ -904,7 +903,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       />
     </div>
 
-    {/* Cuadricula simetrica 2x2 de los 4 pilares */}
     <div
       style={{
         display: 'grid',
@@ -954,7 +952,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Knowledgeable Local Guides
+            Guías locales con amplio conocimiento de la región
           </h3>
           <p
             style={{
@@ -966,7 +964,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Our team knows every trail, shortcut, and historic landmark across San Miguel de Allende.
+            Nuestro equipo conoce cada brecha, atajo y punto histórico de San Miguel de Allende.
           </p>
         </div>
       </div>
@@ -1012,7 +1010,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            English-Speaking Tour Guides
+            Guías turísticos que hablan inglés
           </h3>
           <p
             style={{
@@ -1024,7 +1022,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Communicate effortlessly with bilingual professionals who ensure nothing gets lost in translation.
+            Contamos con guías bilingües (español e inglés) listos para atender a viajeros nacionales e internacionales con fluidez.
           </p>
         </div>
       </div>
@@ -1070,7 +1068,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Safety-Focused Adventures
+            Aventuras enfocadas en la seguridad
           </h3>
           <p
             style={{
@@ -1082,7 +1080,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Every outing includes top-notch protective gear, well-maintained vehicles, and medical insurance.
+            Todas nuestras salidas incluyen equipo de protección certificado, vehículos en excelente estado y seguro de gastos médicos.
           </p>
         </div>
       </div>
@@ -1128,7 +1126,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            Personalized Customer Service
+            Atención al cliente personalizada
           </h3>
           <p
             style={{
@@ -1140,7 +1138,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
               wordBreak: 'break-word',
             }}
           >
-            From your first message to your final stop, we treat you like a close friend.
+            Desde tu primer mensaje hasta el final del recorrido, te brindamos un trato cercano, amable y profesional.
           </p>
         </div>
       </div>
@@ -1148,6 +1146,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   </div>
 </section>
 {/* --- FIN SECCION 4 --- */}
+
 
 
 
@@ -1175,7 +1174,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       boxSizing: 'border-box',
     }}
   >
-    {/* Encabezado */}
     <div
       style={{
         textAlign: 'center',
@@ -1196,7 +1194,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        What to expect from your guided tour
+        ¿Qué puedes esperar de tu tour guiado?
       </h2>
 
       <div
@@ -1219,11 +1217,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Booking with us is straightforward and stress-free. Here is how your guided tours unfold from start to finish:
+        Reservar y vivir tu aventura con nosotros es muy sencillo. Así se desarrolla tu recorrido paso a paso:
       </p>
     </div>
 
-    {/* Barra superior de pasos STEP 01 - STEP 04 */}
     <div
       style={{
         display: 'grid',
@@ -1236,35 +1233,35 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       {[
         {
           idx: 0,
-          label: 'STEP 01',
+          label: 'PASO 01',
           num: '01',
           counter: '1 / 4',
-          title: 'Step 1 - Choose your adventure experience',
-          desc: 'Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.',
+          title: 'Paso 1 - Elige tu experiencia de aventura',
+          desc: 'Selecciona entre nuestras distintas rutas todoterreno la opción que mejor se adapte a tu itinerario y nivel de emoción.',
         },
         {
           idx: 1,
-          label: 'STEP 02',
+          label: 'PASO 02',
           num: '02',
           counter: '2 / 4',
-          title: 'Step 2 - Meet your local guide',
-          desc: 'Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.',
+          title: 'Paso 2 - Conoce a tu guía local',
+          desc: 'Llega a nuestro punto de encuentro, conoce a tu guía asignado y recibe tu casco y equipo de seguridad ajustado a tu medida.',
         },
         {
           idx: 2,
-          label: 'STEP 03',
+          label: 'PASO 03',
           num: '03',
           counter: '3 / 4',
-          title: 'Step 3 - Get ready for your outdoor adventure',
-          desc: 'Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.',
+          title: 'Paso 3 - Prepárate para tu aventura al aire libre',
+          desc: 'Te damos una explicación clara y práctica sobre el manejo del vehículo y las medidas de seguridad antes de arrancar.',
         },
         {
           idx: 3,
-          label: 'STEP 04',
+          label: 'PASO 04',
           num: '04',
           counter: '4 / 4',
-          title: 'Step 4 - Explore the surrounding landscapes',
-          desc: 'Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!',
+          title: 'Paso 4 Explora los paisajes de los alrededores',
+          desc: 'Sigue a tu guía por caminos rurales, monumentos históricos y miradores increíbles, ¡incluyendo fotografías de cortesía durante el trayecto!',
         },
       ].map((step) => (
         <button
@@ -1340,7 +1337,6 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       ))}
     </div>
 
-    {/* Panel principal del paso */}
     <div
       style={{
         background: '#0d0d0d',
@@ -1370,7 +1366,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             textTransform: 'uppercase',
           }}
         >
-          STEP 01
+          PASO 01
         </span>
 
         <span
@@ -1402,7 +1398,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Step 1 - Choose your adventure experience
+        Paso 1 - Elige tu experiencia de aventura
       </h3>
 
       <p
@@ -1419,10 +1415,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           wordBreak: 'break-word',
         }}
       >
-        Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
+        Selecciona entre nuestras distintas rutas todoterreno la opción que mejor se adapte a tu itinerario y nivel de emoción.
       </p>
 
-      {/* Fila inferior Previous / contador / Next -> */}
       <div
         style={{
           display: 'flex',
@@ -1454,7 +1449,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             cursor: 'pointer',
           }}
         >
-          Previous
+          Anterior
         </button>
 
         <span
@@ -1490,13 +1485,14 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
             cursor: 'pointer',
           }}
         >
-          Next &rarr;
+          Siguiente &rarr;
         </button>
       </div>
     </div>
   </div>
 </section>
 {/* --- FIN SECCION 5 --- */}
+
 
 
 
@@ -1552,7 +1548,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Book your guided adventure in San Miguel de Allende
+      Reserva tu próxima aventura guiada en San Miguel de Allende
     </h2>
 
     <div
@@ -1576,7 +1572,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Ready to trade ordinary sightseeing for an authentic outdoor journey? Let our local team show you the sights, trails, and landscapes most visitors never get to see.
+      Anímate a cambiar el turismo convencional por una verdadera experiencia al aire libre. Permite que nuestros guías locales te muestren los paisajes, caminos y secretos que hacen único a este destino.
     </p>
 
     <p
@@ -1590,7 +1586,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
         wordBreak: 'break-word',
       }}
     >
-      Reserve your spot on our guided tours today and make your trip to San Miguel de Allende truly unforgettable.
+      Aparta tu lugar en nuestros tours guiados y vive San Miguel de Allende como nunca antes.
     </p>
 
     <div
@@ -1620,11 +1616,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           transition: 'transform 0.2s, background 0.2s',
         }}
       >
-        Book your guided tour today
+        Reserva hoy tu tour guiado
       </a>
 
       <a
-        href="https://wa.me/5214151090021?text=Hi!%20I%27d%20like%20to%20book%20a%20guided%20tour%20in%20San%20Miguel%20de%20Allende.%20Could%20you%20let%20me%20know%20availability%3F"
+        href="https://wa.me/5214151090021?text=%C2%A1Hola!%20Me%20gustar%C3%ADa%20reservar%20un%20tour%20guiado%20en%20San%20Miguel%20de%20Allende.%20%C2%BFPodr%C3%ADan%20indicarme%20disponibilidad%3F"
         target="_blank"
         rel="noopener noreferrer"
         style={{
@@ -1643,12 +1639,13 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           transition: 'transform 0.2s, background 0.2s',
         }}
       >
-        Contact us on WhatsApp
+        Contáctanos por WhatsApp
       </a>
     </div>
   </div>
 </section>
-{/* --- FIN SECCION 6 CTA--- */}
+{/* --- FIN SECCION 6 CTA --- */}
+
 
 
           
