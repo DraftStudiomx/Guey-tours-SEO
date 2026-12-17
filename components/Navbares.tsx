@@ -104,6 +104,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'UTV', href: '/es/utv' },
     { label: 'Tours en cuatrimoto', href: '/es/tours-en-cuatrimoto' },
     { label: 'Renta de motocicletas', href: '/es/renta-de-motocicletas' },
+    { label: 'Tours Guiados', href: '/es/tours-guiados' },
   ] : [
     { label: 'ATV Rentals', href: '/atv-rentals' },
     { label: 'San Miguel de Allende', href: '/san-miguel-de-allende-tours' },
@@ -112,6 +113,7 @@ export default function Navbar({ esHref = '#', enHref = '#', lang: forceLang }: 
     { label: 'UTV', href: '/utv' },
     { label: 'ATV tours', href: '/tours-in-cuatrimoto' },
     { label: 'Motorcycle Rental', href: '/motorcycle-rental' },
+    { label: 'Guided Tours', href: '/guided-tours' },
   ]
 
   // Enlaces principales independientes y traducidos por idioma
