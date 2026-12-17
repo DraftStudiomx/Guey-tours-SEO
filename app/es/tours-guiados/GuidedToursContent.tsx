@@ -60,9 +60,9 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   overflow: 'hidden'
 }}>
   <img 
-    src="/images/SEO/Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende.webp" 
-    alt="Photo of Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende" 
-    title=" Guided Tours 1 - Family Smiling During Their Tour Experience in San Miguel de Allende"
+    src="/images/SEO-ES/Tours guiados 1 - Familia sonriendo por la experiencia de tours en San Miguel de Allende.webp" 
+    alt="Fotografía sobre Tours guiados 1 - Familia sonriendo por la experiencia de tours en San Miguel de Allende" 
+    title=" Tours guiados 1 - Familia sonriendo por la experiencia de tours en San Miguel de Allende"
     style={{
       position: 'absolute',
       top: 0,
@@ -93,7 +93,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     textTransform: 'uppercase',
     marginBottom: '0.5rem'
   }}>
-    --- Discover the Freedom of the Open Road ---
+    --- Descubre la libertad de la carretera abierta ---
   </div>
   
   <h1 style={{
@@ -105,7 +105,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     margin: '0 0 0.8rem 0',
     wordBreak: 'break-word',
   }}>
-    Guided tours in San Miguel de Allende
+    Tours guiados en San Miguel de Allende
   </h1>
 
   <div style={{
@@ -120,11 +120,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 {/* Sección de texto unificada y optimizada para móviles */}
 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.2rem', lineHeight: 1.7, fontSize: '1.1rem', color: 'rgba(255,255,255,0.85)' }}>
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    Want to see the real heart of Mexico beyond the standard tourist brochures? At <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours,</a> we invite you to discover San Miguel de Allende through unforgettable guided tours, dedicated personal attention, and exciting routes winding through natural landscapes and rural dirt roads. 
+    ¿Quieres conocer el verdadero corazón de Guanajuato más allá de las calles empedradas habituales? En <a href="https://www.gueytours.com/contact" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>Guey Tours</a> te invitamos a descubrir San Miguel de Allende mediante inolvidables tours guiados, atención cercana y recorridos diseñados para explorar paisajes naturales y caminos rurales llenos de historia.
   </p>
 
   <p style={{ margin: 0, wordBreak: 'break-word' }}>
-    Whether you want rugged outdoor exploration or flexible <a href="https://www.gueytours.com/atv-rentals" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>ATV Rentals,</a> we take you straight to the region's best-kept secrets.
+    Ya sea que busques aventuras al aire libre en terrenos difíciles o un servicio flexible de <a href="https://www.gueytours.com/es/renta-de-cuatrimoto" style={{ color: 'var(--orange)', fontWeight: 600, textDecoration: 'none' }}>renta de cuatrimotos,</a> te llevamos directamente a los secretos mejor guardados de la región.
   </p>
 </div>
 
@@ -155,7 +155,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       e.currentTarget.style.color = 'var(--orange, #d97736)';
     }}
   >
-    Book your experience
+    Reserva tu experiencia
   </a>
 </div>
 
