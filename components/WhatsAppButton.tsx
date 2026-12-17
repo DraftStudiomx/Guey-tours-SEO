@@ -1,11 +1,18 @@
 'use client'
 
+import { usePathname } from 'next/navigation'
+
 export default function WhatsAppButton() {
+  const pathname = usePathname()
+  const isEs = Boolean(pathname?.startsWith('/es'))
   const phoneNumber = '5214151090021'
 
-  const message = encodeURIComponent(
-    'Hi! I would like more information about Guey Tours.'
-  )
+  const rawMessage = isEs
+    ? '¡Hola! Me gustaría recibir más información sobre Guey Tours.'
+    : 'Hi! I would like more information about Guey Tours.'
+
+  const message = encodeURIComponent(rawMessage)
+
 
   return (
     <a
