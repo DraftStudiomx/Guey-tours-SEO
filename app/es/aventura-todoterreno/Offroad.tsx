@@ -231,7 +231,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           marginBottom: '1.5rem',
           wordBreak: 'break-word'
         }}>
-          {lang === 'es' ? 'Renta de Motorcycle' : 'Motorcycle rentals'}
+          Renta de motos
         </h3>
 
         <div>
@@ -339,8 +339,8 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           loop 
           muted 
           playsInline 
-          title={lang === 'es' ? 'Alquiler de RZR de Guey Tours para rutas todoterreno' : 'RZR Rentals from Guey Tours for off-road'}
-          aria-label={lang === 'es' ? 'Imagen de los RZR de alquiler de Guey Tours para conducción todoterreno, con fondo negro.' : 'Image of the RZR Rentals from Guey Tours for off-road with a black background'}
+          title={lang === 'es' ? 'RZR de alquiler de Guey Tours para rutas todoterreno' : 'Tours en RZR from Guey Tours for off-road'}
+          aria-label={lang === 'es' ? 'Imagen de los RZR de alquiler de Guey Tours para conducción todoterreno, con fondo negro.' : 'Image of the RZR Tours from Guey Tours for off-road with a black background'}
           style={{ width: '100%', height: '100%', objectFit: 'cover' }}
         >
           <source src="/images/SEO/RZR Rentals from Guey Tours for off-road.mp4" type="video/mp4" />
@@ -357,12 +357,12 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
           marginBottom: '1.5rem',
           wordBreak: 'break-word'
         }}>
-          {lang === 'es' ? 'Tours en RZR' : 'RZR tours'}
+          {lang === 'es' ? 'Renta de RSZ' : 'RZR tours'}
         </h3>
 
         <div>
           <a 
-            href="https://www.gueytours.com/rentals/defender" 
+            href="https://www.gueytours.com/es#tours" 
             style={{
               display: 'block',
               textAlign: 'center',
