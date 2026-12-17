@@ -1170,13 +1170,14 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   }}
 >
   <div
+    id="guided-tour-stepper"
+    data-step="0"
     style={{
-      background:
-        'radial-gradient(circle at top center, rgba(217, 119, 54, 0.09) 0%, rgba(16, 16, 16, 0.98) 45%, #090909 100%)',
-      border: '1px solid rgba(255, 255, 255, 0.1)',
-      borderRadius: '20px',
+      background: 'linear-gradient(155deg, #141414 0%, #0a0a0a 100%)',
+      border: '1px solid rgba(255, 255, 255, 0.09)',
+      borderRadius: '18px',
       padding: 'clamp(2rem, 4vw, 3.25rem)',
-      boxShadow: '0 24px 55px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.08)',
+      boxShadow: '0 20px 45px rgba(0, 0, 0, 0.65)',
       boxSizing: 'border-box',
     }}
   >
@@ -1185,7 +1186,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       style={{
         textAlign: 'center',
         maxWidth: '820px',
-        margin: '0 auto 2.75rem auto',
+        margin: '0 auto 2.5rem auto',
       }}
     >
       <h2
@@ -1206,11 +1207,11 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
       <div
         style={{
-          width: '104px',
+          width: '96px',
           height: '2px',
-          background: 'linear-gradient(90deg, transparent, var(--orange, #d97736), transparent)',
+          background: 'var(--orange, #d97736)',
           margin: '0 auto 1.35rem auto',
-          boxShadow: '0 0 12px rgba(217, 119, 54, 0.65)',
+          boxShadow: '0 0 10px var(--orange, #d97736)',
         }}
       />
 
@@ -1228,298 +1229,276 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
       </p>
     </div>
 
-    {/* Bloques con volumen y profundidad en 2x2 simetrico */}
+    {/* Barra superior de pasos STEP 01 - STEP 04 */}
     <div
       style={{
         display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 440px), 1fr))',
-        gap: '1.65rem',
+        gridTemplateColumns: 'repeat(4, minmax(0, 1fr))',
+        gap: '0.75rem',
+        marginBottom: '1.75rem',
+        boxSizing: 'border-box',
+      }}
+    >
+      {[
+        {
+          idx: 0,
+          label: 'STEP 01',
+          num: '01',
+          counter: '1 / 4',
+          title: 'Step 1 - Choose your adventure experience',
+          desc: 'Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.',
+        },
+        {
+          idx: 1,
+          label: 'STEP 02',
+          num: '02',
+          counter: '2 / 4',
+          title: 'Step 2 - Meet your local guide',
+          desc: 'Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.',
+        },
+        {
+          idx: 2,
+          label: 'STEP 03',
+          num: '03',
+          counter: '3 / 4',
+          title: 'Step 3 - Get ready for your outdoor adventure',
+          desc: 'Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.',
+        },
+        {
+          idx: 3,
+          label: 'STEP 04',
+          num: '04',
+          counter: '4 / 4',
+          title: 'Step 4 - Explore the surrounding landscapes',
+          desc: 'Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!',
+        },
+      ].map((step) => (
+        <button
+          key={step.label}
+          type="button"
+          className="tour-stepper-tab"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-stepper') as HTMLElement | null
+            if (!box) return
+            box.setAttribute('data-step', String(step.idx))
+
+            const tabs = box.querySelectorAll('.tour-stepper-tab')
+            tabs.forEach((tab, i) => {
+              const el = tab as HTMLElement
+              const bar = el.querySelector('.tour-stepper-bar') as HTMLElement | null
+              if (i <= step.idx) {
+                if (bar) bar.style.background = 'var(--orange, #d97736)'
+                el.style.color = i === step.idx ? 'var(--orange, #d97736)' : '#ffffff'
+              } else {
+                if (bar) bar.style.background = 'rgba(255, 255, 255, 0.14)'
+                el.style.color = 'rgba(255, 255, 255, 0.55)'
+              }
+            })
+
+            const numEl = box.querySelector('.tour-panel-num')
+            const titleEl = box.querySelector('.tour-panel-title')
+            const descEl = box.querySelector('.tour-panel-desc')
+            const counterEl = box.querySelector('.tour-panel-counter')
+            if (numEl) numEl.textContent = step.num
+            if (titleEl) titleEl.textContent = step.title
+            if (descEl) descEl.textContent = step.desc
+            if (counterEl) counterEl.textContent = step.counter
+          }}
+          style={{
+            background: 'transparent',
+            border: 'none',
+            padding: 0,
+            textAlign: 'left',
+            cursor: 'pointer',
+            color: step.idx === 0 ? 'var(--orange, #d97736)' : 'rgba(255, 255, 255, 0.55)',
+            fontFamily: 'var(--font-heading)',
+            minWidth: 0,
+          }}
+        >
+          <div
+            className="tour-stepper-bar"
+            style={{
+              height: '3px',
+              width: '100%',
+              background: step.idx === 0 ? 'var(--orange, #d97736)' : 'rgba(255, 255, 255, 0.14)',
+              borderRadius: '999px',
+              marginBottom: '0.6rem',
+              transition: 'background 0.2s ease',
+            }}
+          />
+          <span
+            style={{
+              fontSize: '0.82rem',
+              fontWeight: 700,
+              letterSpacing: '0.08em',
+              textTransform: 'uppercase',
+              display: 'block',
+              whiteSpace: 'nowrap',
+              overflow: 'hidden',
+              textOverflow: 'ellipsis',
+            }}
+          >
+            {step.label}
+          </span>
+        </button>
+      ))}
+    </div>
+
+    {/* Panel principal del paso */}
+    <div
+      style={{
+        background: '#0d0d0d',
+        border: '1px solid rgba(255, 255, 255, 0.08)',
+        borderRadius: '16px',
+        padding: 'clamp(1.75rem, 3.5vw, 2.5rem)',
         boxSizing: 'border-box',
       }}
     >
       <div
         style={{
-          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
-          border: '1px solid rgba(255, 255, 255, 0.09)',
-          borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '16px',
-          padding: '1.85rem',
-          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '1rem',
+          marginBottom: '1.1rem',
         }}
       >
-        <div
+        <span
           style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            marginBottom: '0.85rem',
+            width: '42px',
+            height: '42px',
+            borderRadius: '10px',
+            background: 'rgba(217, 119, 54, 0.14)',
+            border: '1px solid rgba(217, 119, 54, 0.35)',
+            display: 'inline-block',
           }}
-        >
-          <span
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.65rem',
-              fontWeight: 800,
-              color: 'var(--orange, #d97736)',
-              lineHeight: 1,
-              letterSpacing: '0.06em',
-              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            01
-          </span>
-          <span
-            style={{
-              width: '48px',
-              height: '2px',
-              background: 'rgba(217, 119, 54, 0.45)',
-            }}
-          />
-        </div>
-        <h3
+        />
+
+        <span
+          className="tour-panel-num"
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: '1.16rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
+            fontSize: '1.5rem',
+            fontWeight: 700,
+            color: 'rgba(255, 255, 255, 0.25)',
+            letterSpacing: '0.06em',
+            lineHeight: 1,
           }}
         >
-          Step 1 - Choose your adventure experience
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.85)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
-        </p>
+          01
+        </span>
       </div>
 
-      <div
+      <h3
+        className="tour-panel-title"
         style={{
-          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
-          border: '1px solid rgba(255, 255, 255, 0.09)',
-          borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '16px',
-          padding: '1.85rem',
-          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          fontFamily: 'var(--font-heading)',
+          fontSize: 'clamp(1.3rem, 2.3vw, 1.7rem)',
+          color: '#ffffff',
+          textTransform: 'uppercase',
+          letterSpacing: '0.04em',
+          lineHeight: 1.25,
+          marginTop: 0,
+          marginBottom: '0.65rem',
+          wordBreak: 'break-word',
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            marginBottom: '0.85rem',
-          }}
-        >
-          <span
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.65rem',
-              fontWeight: 800,
-              color: 'var(--orange, #d97736)',
-              lineHeight: 1,
-              letterSpacing: '0.06em',
-              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            02
-          </span>
-          <span
-            style={{
-              width: '48px',
-              height: '2px',
-              background: 'rgba(217, 119, 54, 0.45)',
-            }}
-          />
-        </div>
-        <h3
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.16rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
-          }}
-        >
-          Step 2 - Meet your local guide
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.85)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Arrive at our convenient starting point, meet your bilingual guide, and get fitted with certified helmets and safety gear.
-        </p>
-      </div>
+        Step 1 - Choose your adventure experience
+      </h3>
 
-      <div
+      <p
+        className="tour-panel-desc"
         style={{
-          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
-          border: '1px solid rgba(255, 255, 255, 0.09)',
-          borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '16px',
-          padding: '1.85rem',
-          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          fontFamily: 'var(--font-body)',
+          fontSize: '1rem',
+          lineHeight: 1.72,
+          color: 'rgba(255, 255, 255, 0.82)',
+          margin: 0,
+          paddingBottom: '1.75rem',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+          minHeight: '3.2rem',
+          wordBreak: 'break-word',
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            marginBottom: '0.85rem',
-          }}
-        >
-          <span
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.65rem',
-              fontWeight: 800,
-              color: 'var(--orange, #d97736)',
-              lineHeight: 1,
-              letterSpacing: '0.06em',
-              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            03
-          </span>
-          <span
-            style={{
-              width: '48px',
-              height: '2px',
-              background: 'rgba(217, 119, 54, 0.45)',
-            }}
-          />
-        </div>
-        <h3
-          style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.16rem',
-            color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
-          }}
-        >
-          Step 3 - Get ready for your outdoor adventure
-        </h3>
-        <p
-          style={{
-            fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.85)',
-            margin: 0,
-            wordBreak: 'break-word',
-          }}
-        >
-          Receive clear, step-by-step driving instructions and safety tips so you feel 100% confident before hitting the trail.
-        </p>
-      </div>
+        Pick from our diverse lineup of off-road routes and custom excursions that match your schedule and thrill level.
+      </p>
 
+      {/* Fila inferior Previous / contador / Next -> */}
       <div
         style={{
-          background: 'linear-gradient(160deg, #181818 0%, #0d0d0d 70%, #090909 100%)',
-          border: '1px solid rgba(255, 255, 255, 0.09)',
-          borderTop: '3px solid var(--orange, #d97736)',
-          borderRadius: '16px',
-          padding: '1.85rem',
-          boxShadow: '0 16px 34px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.06)',
-          boxSizing: 'border-box',
-          minWidth: 0,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '1rem',
+          paddingTop: '1.35rem',
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            marginBottom: '0.85rem',
+        <button
+          type="button"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-stepper') as HTMLElement | null
+            if (!box) return
+            const current = Number(box.getAttribute('data-step') || '0')
+            const prev = (current + 3) % 4
+            const tabs = box.querySelectorAll('.tour-stepper-tab')
+            ;(tabs[prev] as HTMLElement | undefined)?.click()
           }}
-        >
-          <span
-            style={{
-              fontFamily: 'var(--font-heading)',
-              fontSize: '1.65rem',
-              fontWeight: 800,
-              color: 'var(--orange, #d97736)',
-              lineHeight: 1,
-              letterSpacing: '0.06em',
-              textShadow: '0 0 18px rgba(217, 119, 54, 0.35)',
-            }}
-          >
-            04
-          </span>
-          <span
-            style={{
-              width: '48px',
-              height: '2px',
-              background: 'rgba(217, 119, 54, 0.45)',
-            }}
-          />
-        </div>
-        <h3
           style={{
-            fontFamily: 'var(--font-heading)',
-            fontSize: '1.16rem',
+            background: 'transparent',
+            border: '1px solid rgba(255, 255, 255, 0.18)',
+            borderRadius: '999px',
             color: '#ffffff',
-            textTransform: 'uppercase',
-            letterSpacing: '0.04em',
-            lineHeight: 1.3,
-            marginTop: 0,
-            marginBottom: '0.65rem',
-            wordBreak: 'break-word',
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.92rem',
+            fontWeight: 600,
+            padding: '0.55rem 1.15rem',
+            cursor: 'pointer',
           }}
         >
-          Step 4 - Explore the surrounding landscapes
-        </h3>
-        <p
+          Previous
+        </button>
+
+        <span
+          className="tour-panel-counter"
           style={{
             fontFamily: 'var(--font-body)',
-            fontSize: '0.98rem',
-            lineHeight: 1.72,
-            color: 'rgba(255, 255, 255, 0.85)',
-            margin: 0,
-            wordBreak: 'break-word',
+            fontSize: '0.92rem',
+            color: 'rgba(255, 255, 255, 0.65)',
           }}
         >
-          Follow your guide through scenic backroads, historic landmarks, and breathtaking natural viewpoints—complete with complimentary photos of your ride!
-        </p>
+          1 / 4
+        </span>
+
+        <button
+          type="button"
+          onClick={(e) => {
+            const box = e.currentTarget.closest('#guided-tour-stepper') as HTMLElement | null
+            if (!box) return
+            const current = Number(box.getAttribute('data-step') || '0')
+            const next = (current + 1) % 4
+            const tabs = box.querySelectorAll('.tour-stepper-tab')
+            ;(tabs[next] as HTMLElement | undefined)?.click()
+          }}
+          style={{
+            background: 'var(--orange, #d97736)',
+            border: '1px solid var(--orange, #d97736)',
+            borderRadius: '999px',
+            color: '#ffffff',
+            fontFamily: 'var(--font-body)',
+            fontSize: '0.92rem',
+            fontWeight: 600,
+            padding: '0.55rem 1.25rem',
+            cursor: 'pointer',
+          }}
+        >
+          Next &rarr;
+        </button>
       </div>
     </div>
   </div>
 </section>
 {/* --- FIN SECCION 5 --- */}
+
 
 
 
