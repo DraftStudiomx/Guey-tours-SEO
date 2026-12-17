@@ -1194,10 +1194,10 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
     ]
 
     const GuidedCarousel = () => {
-      const [activeIndex, setActiveIndex] = useState(0)
-      const [isPaused, setIsPaused] = useState(false)
+      const [activeIndex, setActiveIndex] = React.useState(0)
+      const [isPaused, setIsPaused] = React.useState(false)
 
-      useEffect(() => {
+      React.useEffect(() => {
         if (isPaused) return
         const timer = window.setInterval(() => {
           setActiveIndex((prev) => (prev + 1) % steps.length)
@@ -1411,6 +1411,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
   })()}
 </section>
 {/* --- FIN SECCION 5 --- */}
+
 
 
 
