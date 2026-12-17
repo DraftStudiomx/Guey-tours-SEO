@@ -73,7 +73,8 @@ export default function Navbar() {
     { label: lang === 'es' ? 'Tours Guanajuato' : 'Tours Guanajuato', href: '/tours-guanajuato' },
     { label: lang === 'es' ? 'UTV' : 'UTV', href: '/utv' },
     { label: lang === 'es' ? 'Tours in cuatrimoto' : 'ATV tours', href: '/tours-in-cuatrimoto' },
-    { label: lang === 'es' ? 'Renta de motocicletas' : 'Motorcycle Rental', href: '//motorcycle-rental' },
+    { label: lang === 'es' ? 'Renta de motocicletas' : 'Motorcycle Rental', href: '/motorcycle-rental' },
+    { label: lang === 'es' ? 'Tours Guiados' : 'Guided Tours', href: '/guided-tours' },
   ]
 
   const allNavLinks = [
