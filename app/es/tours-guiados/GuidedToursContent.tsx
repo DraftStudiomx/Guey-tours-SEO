@@ -1150,7 +1150,7 @@ const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 
 
-          {/* --- SECCION 5 --- */}
+          {/* -- SECCION 5 -- */}
 <section
   style={{
     marginTop: '4.5rem',
