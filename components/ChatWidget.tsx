@@ -25,21 +25,13 @@ const WELCOME: Message = {
   content: "¡Hola! Hi there! 👋 I'm the Guey Tours assistant. Ask me anything about our ATV tours in San Miguel de Allende — routes, prices, vehicles, or how to book!",
 }
 
-const WELCOME_ES: Message = {
-  role: 'assistant',
-  content: '¡Hola! 👋 Soy el asistente de Guey Tours. Pregúntame lo que quieras sobre nuestros tours en cuatrimoto y RZR en San Miguel de Allende: rutas, precios, vehículos o cómo reservar.',
-}
-
-
 // Routes where the chat widget should NOT appear (admin/CMS contexts)
 const HIDDEN_ROUTES = ['/studio', '/admin', '/structure', '/vision', '/presentation', '/desk', '/intent', '/tool', '/_studio']
 
 export default function ChatWidget() {
   const pathname = usePathname()
   const [open, setOpen] = useState(false)
-  const [messages, setMessages] = useState<Message[]>([
-  pathname?.startsWith('/es') ? WELCOME_ES : WELCOME,
-])
+  const [messages, setMessages] = useState<Message[]>([WELCOME])
   const [input, setInput] = useState('')
   const [loading, setLoading] = useState(false)
   const [showGreeting, setShowGreeting] = useState(false)
@@ -53,13 +45,6 @@ export default function ChatWidget() {
   useEffect(() => {
     if (open) setTimeout(() => inputRef.current?.focus(), 100)
   }, [open])
-
-    useEffect(() => {
-    if (pathname?.startsWith('/es') && messages.length === 1 && messages[0].role === 'assistant') {
-      setMessages([WELCOME_ES])
-    }
-  }, [pathname, messages])
-
 
   useEffect(() => {
     const timer = setTimeout(() => setShowGreeting(true), 5000)
