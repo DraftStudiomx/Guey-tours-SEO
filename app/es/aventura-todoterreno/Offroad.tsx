@@ -1,6 +1,6 @@
 'use client'
 
-import { useLang } from '@/lib/i18n'
+
 import { useState } from 'react'
 import { MapPin, Mail, Phone, ExternalLink } from 'lucide-react'
 import Image from 'next/image'
@@ -8,7 +8,7 @@ import Navbares from '@/components/Navbares'   // <-- NUEVO: Menú multilenguaje
 import FooterEs from '@/components/FooterEs' // <-- NUEVO: Footer en español
 
 export default function Offroad() {
-  const { lang } = useLang()
+  const lang: string = 'es'
 
   const [form, setForm] = useState({ name: '', email: '', message: '' })
   const [sent, setSent] = useState(false)
