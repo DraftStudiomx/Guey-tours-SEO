@@ -68,7 +68,7 @@ export default function ContactEs() {
               {[
                 {
                   icon: MapPin,
-                  label: t('contact.address'),
+                  label: 'Calle Barranca #25 Zona Centro, San Miguel de Allende, Guanajuato, Mexico',
                 },
                 {
                   icon: Mail,
