@@ -68,7 +68,7 @@ export default function ContactEs() {
               {[
                 {
                   icon: MapPin,
-                  label: 'Calle Refugio Sur #52, Colonia San Antonio, San Miguel de Allende, Guanajuato, Mexico',
+                  label: t('contact.address'),
                 },
                 {
                   icon: Mail,
