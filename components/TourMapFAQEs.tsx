@@ -61,7 +61,7 @@ export default function TourMapFAQEs() {
 
   return (
     <section
-      id="tour-map-faq"
+      id="faqs"
       style={{
         background: '#121212',
         padding: '6rem 0',
