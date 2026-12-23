@@ -100,7 +100,7 @@ const translations: Record<string, Record<Lang, string>> = {
   'contact.email': { en: 'Email Address', es: 'Correo Electrónico' },
   'contact.message': { en: 'Message', es: 'Mensaje' },
   'contact.send': { en: 'Send Message', es: 'Enviar Mensaje' },
-  'contact.address': { en: 'Calle Refugio Sur #52, Colonia San Antonio,San Miguel de Allende, Guanajuato, Mexico', es: 'Calle Refugio Sur #52, Colonia San Antonio,San Miguel de Allende, Guanajuato, Mexico' },
+  'contact.address': { en: 'Calle Barranca #25 Zona Centro, San Miguel de Allende, Guanajuato, Mexico', es: 'Calle Barranca #25 Zona Centro, San Miguel de Allende, Guanajuato, Mexico' },
   'contact.maps': { en: 'View on Google Maps', es: 'Ver en Google Maps' },
 
   // Footer
