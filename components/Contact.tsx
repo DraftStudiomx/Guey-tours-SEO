@@ -79,8 +79,8 @@ export default function Contact() {
                 },
                 {
                   icon: Phone,
-                  label: '+52 1 415 109 0021',
-                  href: 'tel:+5214151090021',
+                  label: '+52 415 109 0021',
+                  href: 'tel:+524151090021',
                 },
               ].map((item, i) => {
                 const Icon = item.icon
